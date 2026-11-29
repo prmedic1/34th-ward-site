@@ -3,7 +3,6 @@
  "updated_at": "2026-11-29",
  "shows": [
   {"title":"Brooklyn Britches & The Whispers","venue":"Tiny Tapp & Cafe","cat":"riverwalk","date":"2026-09-27","time":"5:00 PM","address":"55 W. Riverwalk South, the Loop","note":"Free live music","local":true,"url":"https://www.tinytapp.com/live-music"},
-  {"title":"The Walls Group (2nd show added)","venue":"City Winery Chicago","cat":"concert","date":"2026-11-29","time":"3:00 PM","address":"1200 W. Randolph St, West Loop","local":true,"url":"https://city-winery-gy5d.vivenushop.dev/event/the-walls-group-2nd-show-added-plykp9"},
   {"title":"The Walls Group","venue":"City Winery Chicago","cat":"concert","date":"2026-11-29","time":"7:00 PM","address":"1200 W. Randolph St, West Loop","local":true,"url":"https://city-winery-gy5d.vivenushop.dev/event/the-walls-group-pis12g"},
   {"title":"Angine de Poitrine with zouz","venue":"The Salt Shed","cat":"concert","date":"2026-11-29","time":"8:00 PM","address":"1357 N. Elston Ave, Goose Island","local":false,"url":"https://www.ticketmaster.com/angine-de-poitrine-with-zouz-chicago-illinois-11-29-2026/event/040064D2F2BDE720"},
   {"title":"Cousin Tiera","venue":"City Winery Chicago","cat":"concert","date":"2026-11-30","time":"7:30 PM","address":"1200 W. Randolph St, West Loop","local":true,"url":"https://city-winery-gy5d.vivenushop.dev/event/cousin-tiera-nfbfqi"},
