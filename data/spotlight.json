@@ -1,12 +1,12 @@
 {
  "_rotation_note": "The daily job picks the next business each morning - rotating among ward businesses with priority to spotlight requests from owners and newly opened spots. Keep yesterday's entries in history.",
  "current": {
-  "name": "Duck Duck Goat",
-  "address": "857 W. Fulton Market, Fulton Market",
-  "website": "https://www.duckduckgoatchicago.com/",
-  "image": "images/spotlight/duck-duck-goat.jpg?v=20260903",
-  "blurb": "Stephanie Izard's playful Chinese restaurant, with hand-pulled noodles, dim sum, and Peking duck in a bustling, mural-lined room.",
-  "date": "2026-11-28"
+  "name": "Avec",
+  "address": "615 W. Randolph St, West Loop",
+  "website": "https://www.avecrestaurant.com/",
+  "image": "images/spotlight/avec.jpg?v=2",
+  "blurb": "One of Restaurant Row's originals, a warm cedar-lined room serving Mediterranean small plates from a wood oven at long communal tables. The chorizo-stuffed dates are a Chicago rite of passage.",
+  "date": "2026-11-29"
  },
  "history": [
   {
@@ -1267,6 +1267,14 @@
    "website": "https://www.jazzyflowers.com/",
    "blurb": "A West Loop florist on Racine Avenue that has spent more than fifteen years turning out fresh, custom arrangements for gifts, weddings and events. Alongside bouquets the shop also sells potted houseplants, a handy stop for holiday tables and hostess gifts.",
    "image": "https://image.floranext.com/instances/jazzyflowers_com/widgets/i/m/img_3118_69b19bb087c0d.jpeg.webp?h=450&r=255&g=255&b=255"
+  },
+  {
+   "name": "Duck Duck Goat",
+   "address": "857 W. Fulton Market, Fulton Market",
+   "website": "https://www.duckduckgoatchicago.com/",
+   "image": "images/spotlight/duck-duck-goat.jpg?v=20260903",
+   "blurb": "Stephanie Izard's playful Chinese restaurant, with hand-pulled noodles, dim sum, and Peking duck in a bustling, mural-lined room.",
+   "date": "2026-11-28"
   }
  ]
 }
