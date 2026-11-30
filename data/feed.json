@@ -1,6 +1,78 @@
 {
- "generated_at": "2026-11-30T14:00:23.643Z",
+ "generated_at": "2026-11-30T15:49:01.685Z",
  "items": [
+  {
+   "id": "politico-20261130-bears-stadium-veto-session",
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "title": "Bears stadium deal on the table as veto session resumes",
+   "summary": "State lawmakers return to Springfield Tuesday through Thursday for the second week of veto session, with a proposal to keep the Bears in Illinois on the agenda. The plan would create a stadium authority for a publicly owned, privately financed stadium in either Chicago or Arlington Heights, while the team keeps exploring Hammond, Indiana. A deal is not guaranteed and could slip to January.",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "published_at": "2026-11-30T13:02:12Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "politico-20261130-circuit-clerk-cyber-incident",
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "title": "Cook County court clerk goes paper-only after cybersecurity incident",
+   "summary": "The Cook County Clerk of the Circuit Court reported a cybersecurity incident on Thursday that disrupted its online portal and case systems. Starting Monday the office is running paper-only operations while it investigates. Hearings will go ahead as scheduled, but litigants and attorneys should expect delays, and the office says there is no indication personal information was compromised.",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "published_at": "2026-11-30T13:02:11Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "politico-20261130-mayoral-petition-review",
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "title": "Mayoral ballot petition review continues ahead of Dec. 17 certification",
+   "summary": "The review of Chicago mayoral candidates' nominating petitions is ongoing, with challengers seeking to invalidate more than 25,000 of the nearly 32,000 signatures Mayor Brandon Johnson submitted. Candidates need 12,500 valid signatures to make the Feb. 23 ballot. Early findings are preliminary, the final call rests with the Chicago Electoral Board, and the ballot must be certified by Dec. 17.",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "published_at": "2026-11-30T13:02:10Z",
+   "flagged_for_review": true
+  },
+  {
+   "id": "axios-20261130-restaurant-break-ins",
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "title": "String of restaurant break-ins hits small businesses across Chicago",
+   "summary": "Burglars have smashed windows at a run of restaurants and bakeries in recent weeks, including Chiu Quon Bakery in Chinatown, Red Hot Ranch in Lakeview, Nepal House in the South Loop and several Clark Street spots in Lincoln Park. Citywide burglaries are down 6% this year, but up 9% over the latest 28 days compared with the same stretch in 2025. Police have arrested a suspect in some of the Clark Street and 95th Street cases.",
+   "url": "https://www.axios.com/local/chicago/2026/11/25/chicago-break-ins-hurt-local-restaurants-but-you-can-help",
+   "published_at": "2026-11-30T12:27:22Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "axios-20261130-ebike-rules-jan-1",
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "title": "New Illinois e-bike rules start Jan. 1: think twice before gifting one",
+   "summary": "Starting Jan. 1, any e-bike with a motor of 750 watts or more, or that can go faster than 28 mph, will be regulated like a motorcycle in Illinois, requiring a driver's license, title, registration and insurance. The same date, e-bikes, e-scooters and electric skateboards will be barred from sidewalks, and motor-driven cycles from bike paths and lanes. State officials and Lurie Children's doctors are urging parents to check before buying high-speed models for kids.",
+   "url": "https://www.axios.com/local/chicago/2026/11/25/illinois-officials-warn-against-high-speed-ebikes-for-kids-gifts",
+   "published_at": "2026-11-30T12:27:21Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "axios-20261130-snap-restaurant-program",
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "title": "Illinois' SNAP Restaurant Meals Program reaches 50 eateries",
+   "summary": "Illinois' Restaurant Meals Program, which lets certain SNAP recipients who have trouble cooking at home, such as older adults and people with disabilities, buy hot prepared meals, signed up its 50th restaurant last month. Newer participants include Fruitful Delight Smoothie & Juice Bar and Head West Sub Stop, though the Chicago list is still dominated by chains. The state is recruiting more restaurants to apply.",
+   "url": "https://www.axios.com/local/chicago/2026/11/24/llinois-snap-restaurant-program-expands",
+   "published_at": "2026-11-30T12:27:20Z",
+   "flagged_for_review": false
+  },
   {
    "id": "politico-20261129-spain-election-shift-right",
    "category": "newsletter",
@@ -2075,102 +2147,6 @@
    "summary": "A 49-year-old man was driving westbound in the 1900 block of West Fulton Street on the evening of Nov. 13, 2022, when he was hit by gunfire from an unknown person driving a gray, two-door Dodge Challenger.",
    "url": "https://www.cbsnews.com/chicago/video/vehicle-sought-in-connection-with-2022-near-west-side-homicide/",
    "published_at": "2026-11-09T22:15:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "category": "civic_org",
-   "source_id": "igwl",
-   "source_name": "Indivisible Greater West Loop",
-   "source_type": "email_newsletter",
-   "url": "https://www.indivisiblegwlchi.org",
-   "published_at": "2026-11-09T13:45:56.000Z",
-   "id": "igwl-20261109-rally-tech-in-schools-google-nov-11",
-   "flagged_for_review": false,
-   "title": "Rally on AI and Big Tech in public schools set for West Loop on Wednesday, Nov. 11",
-   "summary": "Illinois Families for Public Schools and Schools Beyond Screens are holding a rally on Wednesday, Nov. 11, to raise concerns about the growing role of AI and Big Tech in public education. Participants gather at 3 p.m. at Mary Bartelme Park, 115 S. Sangamon, then hold a rally and press conference at 4 p.m. outside Google's Chicago office at 309 N. Morgan. Organizers are calling for more transparency, student privacy protections, and a greater say for families and educators in school technology decisions."
-  },
-  {
-   "category": "civic_org",
-   "source_id": "igwl",
-   "source_name": "Indivisible Greater West Loop",
-   "source_type": "email_newsletter",
-   "url": "https://www.indivisiblegwlchi.org",
-   "published_at": "2026-11-09T13:45:56.000Z",
-   "id": "igwl-20261109-congress-call-actions",
-   "flagged_for_review": true,
-   "title": "Local Indivisible chapter urges calls to Congress as session resumes",
-   "summary": "Indivisible Greater West Loop is asking members to contact Senators Durbin and Duckworth to support an open process for choosing new Senate Democratic leadership. It is also asking members to urge their U.S. Representative to back articles of impeachment against Defense Secretary Pete Hegseth that Rep. Thomas Massie is pushing, which cite alleged abuses of power."
-  },
-  {
-   "id": "blockclub-20261109-long-awaited-gibsons-tavern-opens-nov-17",
-   "category": "business",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Long-Awaited Gibsons Tavern Opens Nov. 17 In Fulton Market",
-   "summary": "The newest outpost from Gibsons Restaurant Group will serve comfort food and upscale steakhouse fare in a vintage-inspired space.",
-   "url": "https://blockclubchicago.org/2026/11/09/long-awaited-gibsons-tavern-opens-nov-17-in-fulton-market/",
-   "published_at": "2026-11-09T13:45:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261109-alexi-giannoulias-launches-tv-ads-highli",
-   "category": "elected_official",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Alexi Giannoulias launches TV ads highlighting affordability and a $22 minimum wage by 2032",
-   "summary": "The former secretary of state rolled out two Chicago television ads that put affordability front and center, promising to raise the city minimum wage from $17 to $22 an hour by 2032. The ads also outline his platform on wages, housing, taxes and utility costs as he begins his mayoral campaign against Mayor Brandon Johnson.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-11-09T13:02:25.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261109-cook-county-state-s-attorney-bars-appris",
-   "category": "civic_org",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Cook County State’s Attorney bars Appriss from sharing data with ICE",
-   "summary": "A revised contract with Appriss Inc. now explicitly prohibits the vendor from disclosing personal information to federal immigration authorities, making Cook County one of the first jurisdictions to protect data from ICE use. The change follows a series of ICE arrests at county courthouses and aims to ensure all justice‑system participants can trust their information is safe.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-11-09T13:02:25.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261109-chicago-teachers-union-loses-majority-on",
-   "category": "civic_org",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Chicago Teachers Union loses majority on the elected Board of Education",
-   "summary": "CTU‑backed candidate Hilario Dominguez was defeated by centrist Jessica Biggs, reducing the union’s seats on the 20‑member board to nine or ten depending on pending races, down from 15 seats in January 2025. The loss raises questions about the union’s political influence over city schools.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-11-09T13:02:25.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "axios-20261109-o-hare-goes-nowhere-fast",
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "title": "O'Hare goes nowhere fast",
-   "summary": "United Airlines planes at O'Hare Airport in August. Marcin Golba/NurPhoto via Getty Images O'Hare Airport just had its busiest summer ever. But for passengers spending what feels like an eternity taxiing to the runway, it might have felt like the longest, too.",
-   "url": "https://www.axios.com/local/chicago",
-   "published_at": "2026-11-09T12:28:32.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261109-hundreds-gather-in-millennium-park-to-tr",
-   "category": "civic_org",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Hundreds gather in Millennium Park to try to push The Bean seven inches to the left",
-   "summary": "Hundreds of people gathered in downtown Chicago Sunday to try to push the Bean seven inches to the left.",
-   "url": "https://www.cbsnews.com/chicago/news/hundreds-millennium-park-push-the-bean-sunday/",
-   "published_at": "2026-11-09T11:13:30.000Z",
    "flagged_for_review": false
   }
  ]
