@@ -1,6 +1,30 @@
 {
- "generated_at": "2026-11-30T15:49:01.685Z",
+ "generated_at": "2026-12-01T04:25:40.006Z",
  "items": [
+  {
+   "id": "blockclub-20261130-lou-malnati-s-is-coming-to-the-magnifice",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "Lou Malnati's Is Coming To The Magnificent Mile",
+   "summary": "The pizza chain is planning to take over a long shuttered storefront along North Michigan Avenue.",
+   "url": "https://blockclubchicago.org/2026/11/30/lou-malnatis-is-coming-to-the-magnificent-mile/",
+   "published_at": "2026-11-30T22:48:11.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261130-3-little-pigs-has-new-home-in-old-post-o",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "3 Little Pigs Has New Home In Old Post Office Food Hall",
+   "summary": "Henry Cai’s new flagship location at From Here On features customer favorites like his triple-pork fried rice, salt-and-pepper fried chicken sandwich and Pocket Donuts.",
+   "url": "https://blockclubchicago.org/2026/11/30/mon-3-little-pigs-has-new-home-in-old-post-office-food-hall/",
+   "published_at": "2026-11-30T14:45:59.000Z",
+   "flagged_for_review": false
+  },
   {
    "id": "politico-20261130-bears-stadium-veto-session",
    "category": "newsletter",
@@ -2123,30 +2147,6 @@
    "summary": "Chicago parents concerned about AI will join activists across the nation tomorrow to protest \"Big Tech bullies in our schools. \" What happened: Google set off a firestorm - and then partially backtracked - last week when it announced it would take away Google search from any school that opts out of its AI products like Gemini. CPS, like many districts, has integrated Google technology deeply into its infrastructure.",
    "url": "https://www.axios.com/local/chicago",
    "published_at": "2026-11-10T12:29:14.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261109-chicago-police-seeking-vehicle-wanted-in",
-   "category": "civic_org",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Chicago police seeking vehicle wanted in connection with 2022 Near West Side homicide",
-   "summary": "CPD is searching for the vehicle involved in the homicide of a 49-year-old man on Nov. 13, 2022.",
-   "url": "https://www.cbsnews.com/chicago/news/vehicle-sought-in-connection-with-2022-near-west-side-homicide/",
-   "published_at": "2026-11-09T22:36:30.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261109-vehicle-sought-in-connection-with-2022-n",
-   "category": "civic_org",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Vehicle sought in connection with 2022 Near West Side homicide",
-   "summary": "A 49-year-old man was driving westbound in the 1900 block of West Fulton Street on the evening of Nov. 13, 2022, when he was hit by gunfire from an unknown person driving a gray, two-door Dodge Challenger.",
-   "url": "https://www.cbsnews.com/chicago/video/vehicle-sought-in-connection-with-2022-near-west-side-homicide/",
-   "published_at": "2026-11-09T22:15:00.000Z",
    "flagged_for_review": false
   }
  ]
