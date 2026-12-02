@@ -1,6 +1,78 @@
 {
- "generated_at": "2026-12-02T14:00:27.508Z",
+ "generated_at": "2026-12-02T15:57:14.482Z",
  "items": [
+  {
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "flagged_for_review": false,
+   "id": "politico-20261202-council-stadium-working-group",
+   "title": "City Council forms a sports and stadium working group as veto session talks continue",
+   "summary": "Chicago City Council members are forming a working group on sports and stadium development while Springfield lawmakers negotiate stadium legislation in the final days of the veto session. The group is pushing for site-neutral legislation that gives Chicago the same opportunities as suburban towns, protections for existing Soldier Field debt, and a broader stadium strategy that includes women's professional sports and soccer.",
+   "published_at": "2026-12-02T13:01:06Z"
+  },
+  {
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "flagged_for_review": false,
+   "id": "politico-20261202-cubs-first-pitch-77-communities",
+   "title": "Cubs to carry a ceremonial baseball through all 77 Chicago communities before the 2027 All-Star Game",
+   "summary": "Through a new initiative called \"Chicago's First Pitch,\" the Cubs plan to pass a ceremonial baseball through every one of Chicago's 77 community areas before it reaches Wrigley Field for the 2027 MLB All-Star Game. Chicagoans can nominate themselves or someone else to represent their neighborhood and help carry the ball.",
+   "published_at": "2026-12-02T13:01:05Z"
+  },
+  {
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "flagged_for_review": false,
+   "id": "politico-20261202-mayors-race-endorsements",
+   "title": "More union endorsements land in the mayor's race",
+   "summary": "Mayor Brandon Johnson has been endorsed by Workers United, an affiliate of the Service Employees International Union, and by American Postal Workers Union Local 0001. Separately, Axios reports the Chicago Federation of Labor plans to endorse Alexi Giannoulias, its first endorsement in a mayoral race in more than 20 years.",
+   "published_at": "2026-12-02T13:01:04Z"
+  },
+  {
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "id": "axios-20261202-scotus-cook-county-assault-weapons-ban",
+   "title": "Supreme Court hears challenge to Cook County's assault weapons ban today",
+   "summary": "The U.S. Supreme Court hears arguments today on whether Cook County's assault weapons ban, in place since 1993, is constitutional, alongside a similar case from Connecticut. A ruling striking down the county ban could also put Illinois' 2023 statewide ban at risk. A decision is expected before the court's term ends in summer 2027.",
+   "url": "https://www.axios.com/local/chicago/2026/12/01/supreme-court-cook-county-illinois-assault-weapons-ban",
+   "published_at": "2026-12-02T12:28:51Z"
+  },
+  {
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "id": "axios-20261202-chicago-gas-prices",
+   "title": "Chicago gas prices fall but stay above the national average",
+   "summary": "Regular unleaded in the Chicago metro area averages $3.77 a gallon, down more than $1 since October but still 30 cents above the national average. The Shell station at Jackson and Morgan in the West Loop charged $4.49 on Tuesday, 80 cents less than a week earlier. Indiana's gas tax holiday is set to expire Friday night, which would add more than 60 cents a gallon there.",
+   "url": "https://www.axios.com/local/chicago/2026/12/01/why-chicago-gas-prices-are-higher-even-as-prices-fall",
+   "published_at": "2026-12-02T12:28:50Z"
+  },
+  {
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "id": "axios-20261202-nye-navy-pier-free-tickets",
+   "title": "Free tickets out today for Navy Pier's televised New Year's Eve show",
+   "summary": "The Smashing Pumpkins will perform live from Navy Pier as Chicago's part of the ABC New Year's Eve broadcast, hosted locally by Druski. Free tickets, limited to two per person, become available at 10 a.m. today. Doors open at 6 p.m. Dec. 31, with the celebration starting at 7 p.m. at the Crystal Gardens.",
+   "url": "https://www.axios.com/local/chicago/2026/12/01/chicago-new-years-eve-2026-smashing-pumpkins-navy-pier-free-tickets-abc",
+   "published_at": "2026-12-02T12:28:49Z"
+  },
   {
    "id": "cbs-20261202-gun-owner-worries-his-weapons-stolen-fro",
    "category": "civic_org",
@@ -11,6 +83,31 @@
    "summary": "Andre Cunningham says four of his guns were stolen from his storage units at Extra Space in the South Loop on Wabash near Harrison. He says he wasn't notified and made the discovery himself.",
    "url": "https://www.cbsnews.com/chicago/news/weapons-stolen-south-loop-storage-facility/",
    "published_at": "2026-12-02T04:16:39.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "category": "newsletter",
+   "source_id": "skyline",
+   "source_name": "Skyline (Inside Publications)",
+   "source_type": "email_newsletter",
+   "id": "skyline-20261202-skyline-out",
+   "title": "The Dec. 2 Skyline is out",
+   "summary": "The Dec. 2 edition of Skyline is out. In his note to readers, editor Tom O'Gorman marks the start of Advent as a fresh season of faith and freedom, and wishes everyone a safe and cozy holiday season. The full issue is available from Inside Publications.",
+   "url": "https://insideonline.com",
+   "published_at": "2026-12-02T01:43:29Z",
+   "flagged_for_review": false
+  },
+  {
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "front_exclude": true,
+   "id": "politico-20261201-scotus-ar15-cases",
+   "title": "Supreme Court takes up AR-15 bans in landmark gun cases",
+   "summary": "The U.S. Supreme Court hears arguments Wednesday on whether the Second Amendment protects the right to own AR-15-style rifles, in challenges to bans in Connecticut and Cook County. Eleven states have their own assault weapons bans after the federal ban lapsed in 2004. Gun-rights advocates argue the rifles are too common to be considered \"unusual\" weapons that can be banned.",
+   "url": "https://www.politico.com/newsletters/politico-forecast",
+   "published_at": "2026-12-01T23:09:07Z",
    "flagged_for_review": false
   },
   {
@@ -2039,78 +2136,6 @@
    "summary": "The popular floating hot tubs, which debuted in 2023, take up to six people on a 90-minute river excursion. Reservations are now open.",
    "url": "https://blockclubchicago.org/2026/11/11/hot-tub-boats-return-to-the-chicago-river-just-byob/",
    "published_at": "2026-11-11T21:44:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261111-3-hour-waits-for-matcha-here-s-the-tea-o",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "3-Hour Waits For Matcha? Here’s The Tea On Chicago’s Obsession",
-   "summary": "The trendy tea drink has enjoyed a surge in demand in recent years thanks in part to social media, with long lines at pop-ups and stores like Nichi, Match-A and Noble Fat.",
-   "url": "https://blockclubchicago.org/2026/11/11/3-hour-waits-for-matcha-heres-the-tea-on-chicagos-obsession/",
-   "published_at": "2026-11-11T14:36:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261111-chicago-executives-announce-40-million-n",
-   "category": "business",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Chicago executives announce $40 million North Lawndale investment and hiring push for South and West side neighborhoods",
-   "summary": "At a City Club of Chicago luncheon, Hyatt CEO Mark Hoplamazian said 29% of the company’s new Chicago hires this year came from the South and West sides, while Financial Investments Corp CEO Jennifer Steans detailed a $40 million North Lawndale project that includes a hospital laundry operation employing 300 workers with plans to grow to 450. ComEd CEO Gil Quiniones added that the utility has invested nearly $6 billion in small and midsize businesses across the region since 2017. The executives argued that investing in underserved communities creates jobs, strengthens local economies and benefits businesses.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-11-11T13:01:48.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261111-afge-local-789-endorses-mayor-brandon-jo",
-   "category": "elected_official",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "AFGE Local 789 endorses Mayor Brandon Johnson for re‑election",
-   "summary": "The American Federation of Government Employees Local 789 has officially endorsed incumbent Mayor Brandon Johnson in the upcoming Chicago mayoral race, signaling labor support for his administration as the campaign heads into its final stretch.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-11-11T13:01:48.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261111-potential-cascade-of-vacancies-if-gov-pr",
-   "category": "elected_official",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Potential cascade of vacancies if Gov. Pritzker runs for president",
-   "summary": "If Gov. JB Pritzker were to win the presidency, he would resign and Lt. Gov. Christian Mitchell would become governor, leaving the lieutenant‑governor post vacant for the rest of the term. The article outlines how a similar chain reaction could affect the Secretary of State office, a Chicago mayoral win by Alexi Giannoulias, a mayoral bid by Rep. Mike Quigley, and possible openings for Treasurer Mike Frerichs, Cook County Treasurer Maria Pappas, and other county officials, each triggering appointments and special‑election rules.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-11-11T13:01:48.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261111-city-club-executives-tout-40-million-nor",
-   "category": "business",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "City Club executives tout $40 million North Lawndale investment and new hiring practices",
-   "summary": "At a City Club of Chicago luncheon, Hyatt CEO Mark Hoplamazian said 29 percent of the hotel chain’s new Chicago hires this year came from the South and West sides, while Financial Investments Corp. CEO Jennifer Steans announced a $40 million investment in a North Lawndale project that includes a hospital laundry employing 300 workers with plans to expand to 450. ComEd CEO Gil Quiniones added that the utility has invested nearly $6 billion in small and midsize businesses since 2017 and partners with community colleges to train workers for high‑pay line‑worker jobs.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-11-11T13:01:48.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261111-self-sanitizing-public-bathroom-opening-",
-   "category": "business",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Self-sanitizing public bathroom opening in West Town on Wednesday",
-   "summary": "A self-cleaning public bathroom is opening in West Town on Wednesday morning.",
-   "url": "https://www.cbsnews.com/chicago/news/self-sanitizing-public-bathroom-opening-west-town/",
-   "published_at": "2026-11-11T12:15:48.000Z",
    "flagged_for_review": false
   }
  ]
