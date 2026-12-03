@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-03T14:00:29.226Z",
+ "generated_at": "2026-12-03T16:15:47.035Z",
  "items": [
+  {
+   "id": "blockclub-20261203-how-the-goodman-made-a-christmas-carol-m",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "How The Goodman Made ‘A Christmas Carol’ More Inclusive Than Ever",
+   "summary": "This year’s production incorporates American Sign Language and other languages, dialects and cultural traditions. There are multiple accessible performances, and a deaf actor plays the role of Mr. Fezziwig.",
+   "url": "https://blockclubchicago.org/2026/12/03/how-the-goodman-made-a-christmas-carol-more-inclusive-than-ever/",
+   "published_at": "2026-12-03T15:05:00.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261203-meet-the-marshall-field-s-fans-determine",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "Meet The Marshall Field’s Fans Determined To Bring The Iconic Brand Back",
+   "summary": "A group of Field's enthusiasts led by Dunning resident Jim McKay say they're finally making progress in their 20-year quest to restore the beloved name long associated with Chicago and State Street.",
+   "url": "https://blockclubchicago.org/2026/12/03/meet-the-marshall-fields-fans-determined-to-bring-iconic-brand-back/",
+   "published_at": "2026-12-03T14:20:12.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261203-26-things-to-do-in-chicago-this-weekend-",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "26 Things To Do In Chicago This Weekend: Tree Lightings, Winter Wonderlands And More",
+   "summary": "Holiday markets, free jazz, a bike race, movie nights and a menorah lighting ceremony are also on deck.",
+   "url": "https://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this-weekend-tree-lightings-winter-wonderlands-and-more/",
+   "published_at": "2026-12-03T14:00:00.000Z",
+   "flagged_for_review": false
+  },
   {
    "id": "cbs-20261203-customers-at-south-loop-storage-facility",
    "category": "business",
@@ -2100,18 +2136,6 @@
    "summary": "The proposal includes a 75,000-seat domed stadium, more than 5,000 homes and plans to replace up to 1,000 Prairie Shores apartments.",
    "url": "https://blockclubchicago.org/2026/11/12/developers-unveil-10-billion-plan-for-bears-stadium-100-acre-project-in-bronzeville/",
    "published_at": "2026-11-12T20:40:01.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261112-27-things-to-do-in-chicago-this-weekend-",
-   "category": "business",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "27 Things To Do In Chicago This Weekend: Fa La La Holiday Market, Art Book Fair And More",
-   "summary": "The Words of Wonder Literary Festival, the Logan Square Farmers Market Surplus Sunday and a soup party are also on deck.",
-   "url": "https://blockclubchicago.org/2026/11/12/27-things-to-do-in-chicago-this-weekend-fa-la-la-holiday-market-art-book-fair-and-more/",
-   "published_at": "2026-11-12T14:05:42.000Z",
    "flagged_for_review": false
   }
  ]
