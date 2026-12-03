@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-02T15:57:14.482Z",
+ "generated_at": "2026-12-03T14:00:29.226Z",
  "items": [
+  {
+   "id": "cbs-20261203-customers-at-south-loop-storage-facility",
+   "category": "business",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "Customers at South Loop storage facility say items were stolen from unit, sold at nearby shop",
+   "summary": "Eric, a Chicago dentist, and his colleague Kelly say they believe the man broke into their storage unit at the Extra Space storage facility, stealing pricey dental equipment and sentimental items.",
+   "url": "https://www.cbsnews.com/chicago/news/south-loop-storage-facility-burglary/",
+   "published_at": "2026-12-03T04:40:31.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "cbs-20261203-more-items-stolen-from-units-at-south-lo",
+   "category": "business",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "More items stolen from units at South Loop storage facility",
+   "summary": "Three large storage bins packed with records were allegedly sold to a shop in the South Loop by a man who broke into the storage facility wearing a shirt that read \"I identify as a problem.\"",
+   "url": "https://www.cbsnews.com/chicago/video/more-items-stolen-from-units-at-south-loop-storage-facility/",
+   "published_at": "2026-12-03T04:33:00.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261202-protesters-move-from-broadview-to-downto",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "Protesters Move From Broadview To Downtown As ICE Shifts Weekend Operations, Organizers Say",
+   "summary": "More detainees are being brought to ICE’s Downtown field office instead of the controversial Broadview facility, drawing weekly protests that organizers say will continue indefinitely.",
+   "url": "https://blockclubchicago.org/2026/12/02/protesters-move-from-broadview-to-downtown-as-ice-shifts-weekend-operations-organizers-say/",
+   "published_at": "2026-12-02T14:32:00.000Z",
+   "flagged_for_review": false
+  },
   {
    "category": "newsletter",
    "source_id": "politico",
@@ -2076,66 +2112,6 @@
    "summary": "The Words of Wonder Literary Festival, the Logan Square Farmers Market Surplus Sunday and a soup party are also on deck.",
    "url": "https://blockclubchicago.org/2026/11/12/27-things-to-do-in-chicago-this-weekend-fa-la-la-holiday-market-art-book-fair-and-more/",
    "published_at": "2026-11-12T14:05:42.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261112-poll-shows-strong-support-for-amtrak-rai",
-   "category": "business",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Poll shows strong support for Amtrak rail maintenance facility and Justin Ishbia’s South Loop development, city council hearing set for Nov. 19",
-   "summary": "A Chicago Federation of Labor poll of 800 adults found 60% of respondents favor the $900 million Amtrak rail maintenance facility and 70% back Justin Ishbia’s massive South Loop Railyards development, which could include a new White Sox stadium. Awareness of the projects is low, with only 11% having heard a lot about the Amtrak facility. Ald. Nicole Lee (11th) will bring Amtrak and Ishbia representatives before a Nov. 19 City Council hearing, citing a 59‑page federal environmental assessment that concluded limited neighborhood effects. The Federal Railroad Administration plans community meetings on Dec. 2‑3 to consider further review.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-11-12T13:01:21.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261112-chicago-installs-first-self-cleaning-pub",
-   "category": "civic_org",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Chicago installs first self‑cleaning public toilet, championed by Ald. Daniel La Spata",
-   "summary": "Ald. Daniel La Spata (1st) championed the launch of Chicago’s first self‑cleaning public toilet, marking the city’s initial step toward building a network of public bathrooms. The new facility is intended to improve sanitation and accessibility for pedestrians and cyclists across the city.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-11-12T13:01:21.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "axios-20261112-petition-challenges-kick-off",
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "title": "Petition challenges kick off",
-   "summary": "The election season bloodsport known as petition objections began this week with accusations flying and rare challenges to a sitting mayor. This quadrennial process could greatly narrow the field of mayoral and aldermanic candidates. How it works: Mayoral candidates need 12,500 valid signatures from registered voters who have not signed petitions for anyone else to enter the race.",
-   "url": "https://www.axios.com/local/chicago",
-   "published_at": "2026-11-12T12:28:47.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "wardwatch-20261112-greektown-chicago-hosts-festive-holiday-",
-   "category": "civic_org",
-   "source_id": "wardwatch",
-   "source_name": "Ward Watch",
-   "source_type": "web_feed",
-   "title": "Greektown Chicago Hosts Festive Holiday Events - Lawndale News",
-   "summary": "Greektown Chicago Hosts Festive Holiday Events Lawndale News",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNTRhZnluZktJR19kMjBGTEYxQ0R1bHVLRjVnRVA1aGRtWE9JdXRMZTdXc2Y2SmtCX1JrU3RXOGMtZlQwU0YwMVBrVVk5N1pmazNfUnFzUmp2OG1pYmx1cjNRS3ZPMEN3TkhoTS1VZWw3bzl6dG9HbHVlQS1YNGxRTHZCajlXb3lsQ25n?oc=5",
-   "published_at": "2026-11-12T12:14:03.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261111-hot-tub-boats-return-to-the-chicago-rive",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Hot Tub Boats Return To The Chicago River - Just BYOB",
-   "summary": "The popular floating hot tubs, which debuted in 2023, take up to six people on a 90-minute river excursion. Reservations are now open.",
-   "url": "https://blockclubchicago.org/2026/11/11/hot-tub-boats-return-to-the-chicago-river-just-byob/",
-   "published_at": "2026-11-11T21:44:00.000Z",
    "flagged_for_review": false
   }
  ]
