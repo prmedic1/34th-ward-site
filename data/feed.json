@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T16:15:47.035Z",
+ "generated_at": "2026-12-03T17:30:30.515Z",
  "items": [
   {
    "id": "blockclub-20261203-how-the-goodman-made-a-christmas-carol-m",
@@ -38,6 +38,78 @@
    "flagged_for_review": false
   },
   {
+   "id": "politico-20261203-bears-stadium-authority-bill",
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "title": "Bears stadium authority bill up in Springfield on the last day of veto session",
+   "summary": "HB 881, introduced Wednesday night, would let Chicago and other large Cook County municipalities set up a stadium authority to own a privately financed facility. It would keep options open for the Bears in both Chicago and Arlington Heights as the team also weighs Northwest Indiana. Thursday, Dec. 3 is the final scheduled day of the fall session, and Senate passage would send it to the House.",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "published_at": "2026-12-03T13:01:48Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "politico-20261203-cfl-endorses-giannoulias",
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "title": "Chicago Federation of Labor endorses Giannoulias for mayor",
+   "summary": "The Chicago Federation of Labor, which represents about 300 unions and roughly 500,000 workers, endorsed Secretary of State Alexi Giannoulias for mayor on Wednesday. It is the group's first mayoral endorsement since 2003. Mayor Brandon Johnson keeps the backing of the Chicago Teachers Union and Workers United, and candidate Susana Mendoza said the federation decided without a substantive discussion of pensions, jobs or the city's finances.",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "published_at": "2026-12-03T13:01:47Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "politico-20261203-data-center-moratorium",
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "title": "State lawmakers propose pausing new data centers until rate protections are in place",
+   "summary": "A proposed Data Center Moratorium Act would halt construction of new data centers, and expansion of existing ones, until electricity rate structures are approved to shield consumers from higher energy costs. The governor has already paused new state tax incentives for data centers, but that does not stop construction. The bill would make consumer protections a prerequisite for further development.",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "published_at": "2026-12-03T13:01:46Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "axios-20261203-broadview-six-hearing",
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "title": "Federal judge weighs special prosecutor in Broadview Six case",
+   "summary": "The U.S. Attorney for the Northern District of Illinois and three assistant U.S. attorneys testified Wednesday before U.S. District Judge April M. Perry, who is considering whether to appoint a special prosecutor to look into possible criminal contempt. The case involved six protesters outside the Broadview immigration facility; charges were dropped in May. The hearing ended without a ruling, which could come in the coming weeks.",
+   "url": "https://www.axios.com/local/chicago",
+   "published_at": "2026-12-03T12:28:28Z",
+   "flagged_for_review": true
+  },
+  {
+   "id": "axios-20261203-endco-memorial-planning",
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "title": "Chicago startup aims to be a one-stop shop for funeral planning",
+   "summary": "The Endings Company (EndCo), launched in early November, is a Chicago-based marketplace of vetted vendors and venues for memorial planning, from burial or cremation to where to hold a service. Families pay nothing; vendors pay to be featured. The median funeral with viewing and burial costs $8,300 in 2026, per the National Funeral Directors Association.",
+   "url": "https://www.axios.com/local/chicago",
+   "published_at": "2026-12-03T12:28:27Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "axios-20261203-buffett-chicago-ties",
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "title": "Warren Buffett's Chicago ties, from Wrigley Field to the Marmon deal",
+   "summary": "Some formative moments in Warren Buffett's life happened in Chicago, Axios reports. He attended his first Major League game at Wrigley Field in 1939, and in 2007 Berkshire Hathaway agreed to a $4.5 billion deal for a 60% stake in the Pritzker family's Chicago-based Marmon Group.",
+   "url": "https://www.axios.com/local/chicago",
+   "published_at": "2026-12-03T12:28:26Z",
+   "flagged_for_review": false
+  },
+  {
    "id": "cbs-20261203-customers-at-south-loop-storage-facility",
    "category": "business",
    "source_id": "cbs",
@@ -59,6 +131,55 @@
    "summary": "Three large storage bins packed with records were allegedly sold to a shop in the South Loop by a man who broke into the storage facility wearing a shirt that read \"I identify as a problem.\"",
    "url": "https://www.cbsnews.com/chicago/video/more-items-stolen-from-units-at-south-loop-storage-facility/",
    "published_at": "2026-12-03T04:33:00.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "politico-20261202-uk-eu-reset-vote",
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "title": "British lawmakers get first vote Monday on the UK-EU reset deal",
+   "summary": "Parliament takes its first formal vote Monday on the reset deal Britain struck with the EU on Nov. 20. It would scrap most post-Brexit checks on British food and drink exports and let 100,000 young adults from each side live and work in the other for up to three years. Talk of eventually rejoining the EU is already reopening old Brexit divisions.",
+   "url": "https://www.politico.com/newsletters/politico-forecast",
+   "published_at": "2026-12-02T23:59:25Z",
+   "flagged_for_review": false,
+   "front_exclude": true
+  },
+  {
+   "id": "wlco-20261202-randolph-row-holiday-stroll",
+   "category": "civic_org",
+   "source_id": "wlco",
+   "source_name": "West Loop Community Organization",
+   "source_type": "email_newsletter",
+   "title": "Randolph Row Holiday Stroll set for Thursday, Dec. 10",
+   "summary": "The annual Randolph Row Holiday Stroll runs Thursday, Dec. 10 from 3 to 8 p.m., with participating West Loop shops offering deals and festive activities. Highlights include $5 slices at Prince St. Pizza, buy-one-get-one doughnuts at Voodoo Doughnut, open bachata and salsa lessons at Latin Rhythms Academy at 5 and 6 p.m., and crafts and snacks at the West Loop Branch library.",
+   "url": "https://www.westloop.org",
+   "published_at": "2026-12-02T21:57:55Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "wlco-20261202-chicago-artisan-market-holiday",
+   "category": "civic_org",
+   "source_id": "wlco",
+   "source_name": "West Loop Community Organization",
+   "source_type": "email_newsletter",
+   "title": "Chicago Artisan Market holiday edition returns Dec. 13 at 401 N. Morgan",
+   "summary": "About 120 Chicago artisans in food, fashion, home goods and art will be at the Chicago Artisan Market holiday market on Sunday, Dec. 13 from 11 a.m. to 5 p.m. at 401 N. Morgan St. WLCO members, friends and family can use the code WLCOholiday online for free tickets.",
+   "url": "https://chicagoartisanmarket.com/tickets/",
+   "published_at": "2026-12-02T21:57:54Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "wlco-20261202-toys-for-tots-fulton",
+   "category": "civic_org",
+   "source_id": "wlco",
+   "source_name": "West Loop Community Organization",
+   "source_type": "email_newsletter",
+   "title": "Toys for Tots drive and free coffee Saturday at 2105 W. Fulton",
+   "summary": "Midwest Performance Cars hosts a holiday party and Toys for Tots drive on Saturday, Dec. 5 from 8 a.m. to noon at 2105 W. Fulton St. Bring a toy and get a free cappuccino, latte or coffee; toys can also be dropped off now at any Midwest Performance Cars location.",
+   "url": "https://www.midwestperformancecars.com",
+   "published_at": "2026-12-02T21:57:53Z",
    "flagged_for_review": false
   },
   {
