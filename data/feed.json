@@ -1,6 +1,30 @@
 {
- "generated_at": "2026-12-04T19:32:42.954Z",
+ "generated_at": "2026-12-04T21:47:53.039Z",
  "items": [
+  {
+   "id": "blockclub-20261204-chef-grant-achatz-to-close-next-his-fult",
+   "category": "business",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "Chef Grant Achatz To Close Next, His Fulton Market Restaurant, After 2027",
+   "summary": "The Alinea chef wrote in an Instagram post that 2027 will be the \"final chapter\" of his Michelin-starred restaurant after 16 years.",
+   "url": "https://blockclubchicago.org/2026/12/04/chef-grant-achatz-to-close-next-his-fulton-market-restaurant-after-2027/",
+   "published_at": "2026-12-04T14:06:36.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261204-grant-achatz-plans-3-new-chicago-restaur",
+   "category": "business",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "Grant Achatz Plans 3 New Chicago Restaurants As Alinea Restaurant Group Evolves",
+   "summary": "The renowned chef also teased big changes - and a possible move - at Alinea, his two-Michelin-star Lincoln Park restaurant.",
+   "url": "https://blockclubchicago.org/2026/12/04/grant-achatz-plans-3-new-chicago-restaurants-as-alinea-restaurant-group-evolves/",
+   "published_at": "2026-12-04T20:03:53.000Z",
+   "flagged_for_review": false
+  },
   {
    "category": "newsletter",
    "source_id": "politico",
@@ -2053,18 +2077,6 @@
    "summary": "Two people were injured and a vehicle crashed into a building Saturday morning in the Loop after a driver ran a red light, Chicago police said.",
    "url": "https://abc7chicago.com/post/chicago-crash-2-injured-vehicle-crashes-building-wells-washington-loop-driver-runs-red-light-police-say/20040757/",
    "published_at": "2026-11-15T14:00:23.940Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261113-chicago-s-thanksgiving-parade-will-start",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Chicago's Thanksgiving Parade Will Start Earlier This Year. Here’s What To Know",
-   "summary": "The parade steps off at 7:45 a.m. - an hour earlier than in recent years - with former Bears great Charles \"Peanut\" Tillman leading and a new Cookie Monster balloon.",
-   "url": "https://blockclubchicago.org/2026/11/13/chicagos-thanksgiving-parade-will-start-earlier-this-year-heres-what-to-know/",
-   "published_at": "2026-11-13T20:46:36.000Z",
    "flagged_for_review": false
   }
  ]
