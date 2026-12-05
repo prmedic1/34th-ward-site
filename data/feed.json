@@ -1,6 +1,18 @@
 {
- "generated_at": "2026-12-05T14:00:24.072Z",
+ "generated_at": "2026-12-05T21:41:52.146Z",
  "items": [
+  {
+   "id": "blockclub-20261204-undocumented-illinois-students-scramble-",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "Undocumented Illinois Students Scramble To Pay For College After Sudden Loss Of Aid",
+   "summary": "After a federal ruling blocked state financial aid and discounted tuition rates for undocumented students, one student was left owing thousands this semester and is uncertain if he can afford to stay in school next year.",
+   "url": "https://blockclubchicago.org/2026/12/04/undocumented-illinois-students-scramble-to-pay-for-college-after-sudden-loss-of-aid/",
+   "published_at": "2026-12-04T21:18:24.000Z",
+   "flagged_for_review": false
+  },
   {
    "id": "cbs-20261205-d-amato-s-bakery-in-chicago-fails-health",
    "category": "business",
