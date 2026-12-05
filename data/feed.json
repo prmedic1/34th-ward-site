@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-04T21:47:53.039Z",
+ "generated_at": "2026-12-05T14:00:24.072Z",
  "items": [
+  {
+   "id": "cbs-20261205-d-amato-s-bakery-in-chicago-fails-health",
+   "category": "business",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "D'Amato's Bakery in Chicago fails health inspection over dogs \"licking breads\"",
+   "summary": "The owners of a family-owned bakery in West Town were speaking out on Friday after going viral for failing a city health inspection this week.",
+   "url": "https://www.cbsnews.com/chicago/news/damatos-bakery-failed-health-inspection-dogs-licking-bread/",
+   "published_at": "2026-12-05T05:14:07.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "cbs-20261205-family-run-business-d-amato-s-bakery-spe",
+   "category": "business",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "Family-run business D'Amato's Bakery speaks out after failing health inspection",
+   "summary": "The owners of a family-owned bakery in West Town were speaking out on Friday after going viral for failing a city health inspection this week.",
+   "url": "https://www.cbsnews.com/chicago/video/family-run-business-damatos-bakery-speaks-out-after-failing-health-inspection/",
+   "published_at": "2026-12-05T04:59:00.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261205-taco-lulu-pulling-its-new-video-gambling",
+   "category": "business",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "Taco Lulu Pulling Its New Video Gambling Machines After Burglary: A Short-Lived Experiment'",
+   "summary": "Masked burglars smashed machines and stole thousands of dollars from the West Loop restaurant Wednesday, its owner said. The business was also targeted on Thanksgiving.",
+   "url": "https://blockclubchicago.org/2026/12/04/taco-lulu-pulling-its-new-video-gambling-machines-after-burglary-a-short-lived-experiment/",
+   "published_at": "2026-12-05T00:23:09.000Z",
+   "flagged_for_review": false
+  },
   {
    "id": "blockclub-20261204-chef-grant-achatz-to-close-next-his-fult",
    "category": "business",
