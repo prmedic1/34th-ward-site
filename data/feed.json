@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-10T04:52:31.014Z",
+ "generated_at": "2026-12-10T14:00:32.115Z",
  "items": [
+  {
+   "id": "cbs-20261210-record-store-returns-stolen-vinyls-taken",
+   "category": "business",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "Record store returns stolen vinyls taken from South Loop storage facility to owner",
+   "summary": "The suspected thief, wearing a shirt that read \"I identify as a problem,\" sold off three storage bins' worth of records.",
+   "url": "https://www.cbsnews.com/chicago/news/vinyl-records-stolen-from-south-loop-storage-facility-recovered/",
+   "published_at": "2026-12-10T05:05:45.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "cbs-20261210-record-store-returns-vinyls-stolen-from-",
+   "category": "business",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "Record store returns vinyls stolen from South Loop storage facility",
+   "summary": "The suspected thief, wearing a shirt that read \"I identify as a problem,\" sold off three storage bins' worth of records to the shop after stealing them from the Extra Space storage facility on Wabash in the South Loop.",
+   "url": "https://www.cbsnews.com/chicago/video/record-store-returns-vinyls-stolen-from-south-loop-storage-facility/",
+   "published_at": "2026-12-10T05:02:00.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261210-29-things-to-do-in-chicago-this-weekend-",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "29 Things To Do In Chicago This Weekend: A Drive-Thru Light Show, Holiday Markets Galore And More",
+   "summary": "You can also attend a drag brunch, a winter solstice celebration, art shows and more.",
+   "url": "https://blockclubchicago.org/2026/12/10/29-things-to-do-in-chicago-this-weekend-a-drive-thru-light-show-holiday-markets-galore-and-more/",
+   "published_at": "2026-12-10T13:35:00.000Z",
+   "flagged_for_review": false
+  },
   {
    "category": "newsletter",
    "source_id": "axios",
@@ -2027,139 +2063,6 @@
    "summary": "Tentana Kahar will perform Sunday in the fall concert of the elite ensemble’s premier group.",
    "url": "https://blockclubchicago.org/2026/11/19/this-12-year-old-violinist-will-make-symphony-center-debut-as-youth-orchestras-youngest-member/",
    "published_at": "2026-11-19T14:50:18.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261119-ald-pat-dowell-facing-2-challengers-in-3",
-   "category": "elected_official",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Ald. Pat Dowell Facing 2 Challengers In 3rd Ward Race",
-   "summary": "South Loop resident Raheem Uqdah, a Democratic Socialist, and Bronzeville native Qushona Harris are also contenders for the 3rd Ward seat.",
-   "url": "https://blockclubchicago.org/2026/11/19/ald-pat-dowell-facing-2-challengers-in-3rd-ward-race/",
-   "published_at": "2026-11-19T13:35:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "id": "politico-20261119-council-millionaires-tax-shotspotter",
-   "title": "City Council backs a statewide millionaires tax and revives gunshot-detection contract",
-   "summary": "At a special meeting Wednesday, the Chicago City Council voted unanimously to support a statewide millionaires tax. Members also voted to require the city to move forward with a contract for gunshot-detection technology and approved an independent investigation into how the city's finances were presented. S&P Global Ratings has warned Chicago it is at risk of another credit downgrade.",
-   "published_at": "2026-11-19T13:01:15.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "id": "politico-20261119-plant-retirements-data-centers",
-   "title": "State proposes keeping 11 oil and gas plants open longer as data center demand grows",
-   "summary": "The Illinois Power Agency and EPA proposed delaying the retirement of 11 oil and gas power plants by up to three years past their 2030 and 2031 shutdown dates under the 2021 Clean and Equitable Jobs Act, citing grid reliability and utility bills. Coal plant closure dates are unchanged. A September state analysis estimated Illinois' power supply must more than double by 2045, largely because of hyperscale data centers. The Illinois Commerce Commission must approve the change next year.",
-   "published_at": "2026-11-19T13:01:15.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "id": "politico-20261119-sacks-burnham-award",
-   "title": "Business leader backs millionaires tax while criticizing City Hall's tone",
-   "summary": "Accepting the Chicagoland Chamber of Commerce's Burnham Award before 700-plus guests at the Hyatt Regency, GCM Grosvenor CEO Michael Sacks said he supports a millionaires tax, tied to the base income tax rate, with revenue shared with Chicago and a lockbox on how it is spent. He also sharply criticized the mayor's leadership style, comparing it to President Trump's.",
-   "published_at": "2026-11-19T13:01:15.000Z",
-   "flagged_for_review": true
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "id": "politico-20261119-delgado-speaker-bid",
-   "title": "State Rep. Eva-Dina Delgado enters race for Illinois House Speaker",
-   "summary": "State Rep. Eva-Dina Delgado, an assistant majority leader representing Chicago's 3rd District, announced she is running to succeed House Speaker Emanuel \"Chris\" Welch. She is pitching her experience as a co-budgeteer who helped broker the state's transit overhaul and clean energy legislation. Before joining the House in 2019, she held government affairs roles at the CTA and Peoples Gas.",
-   "published_at": "2026-11-19T13:01:15.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "url": "https://www.axios.com/local/chicago",
-   "id": "axios-20261119-sky-ride-tap-closing",
-   "title": "Sky Ride Tap, a 93-year-old Loop dive bar, closes at year's end",
-   "summary": "Sky Ride Tap, the Loop dive bar known for its throwback signage on Van Buren near Dearborn, will close at the end of 2026 after 93 years. It joins a list of longtime Chicago-area businesses shutting down this year, including the 66-year-old American Sale chain, which is liquidating its seven suburban stores but plans to stay open into early 2027.",
-   "published_at": "2026-11-19T12:28:57.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "url": "https://www.axios.com/local/chicago",
-   "id": "axios-20261119-council-review-cfo-departure",
-   "title": "City Council orders review of CFO's abrupt resignation",
-   "summary": "The City Council voted 45 in favor of reviewing the Nov. 13 resignation of chief financial officer Ashlee Gabrysch, who said staying in the role would compromise her integrity after disputing how much of the deficit was being closed with structural revenue (the administration said 76%, she calculated 56%). The administration countered with calls to investigate her handling of a $75 million pension payment. S&P put the city's credit rating on notice the same day.",
-   "published_at": "2026-11-19T12:28:57.000Z",
-   "flagged_for_review": true
-  },
-  {
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "url": "https://www.axios.com/local/chicago",
-   "id": "axios-20261119-rashid-johnson-mca",
-   "title": "Rashid Johnson retrospective opens at the MCA",
-   "summary": "\"Rashid Johnson: A Poem for Deep Thinkers,\" a mid-career retrospective of the Chicago-raised artist, is now open at the Museum of Contemporary Art. Highlights include \"Antoine's Oregon,\" a massive plant-covered structure that hides a working organ, and the debut of the video \"Home: A Poem.\" The show runs through April 25, 2027.",
-   "published_at": "2026-11-19T12:28:57.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261118-bally-s-says-560-million-in-new-loans-wi",
-   "category": "business",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Bally’s Says $560 Million In New Loans Will Help Secure Spring Opening For Chicago Casino",
-   "summary": "The funding comes as Bally's pushes forward on the $1.8 billion project amid mounting debt, construction setbacks and millions in losses.",
-   "url": "https://blockclubchicago.org/2026/11/18/ballys-says-560m-in-new-loans-will-help-secure-spring-opening-for-chicago-casino/",
-   "published_at": "2026-11-18T23:18:55.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/politico-forecast",
-   "front_exclude": true,
-   "id": "politico-20261118-shenzhen-three-way-summit",
-   "title": "Trump, Xi and Putin meet for first three-way summit in Shenzhen",
-   "summary": "POLITICO Forecast reports President Trump arrived in Shenzhen ahead of the first-ever trilateral meeting with Chinese President Xi Jinping and Russian President Vladimir Putin, where he hopes to reach a nuclear non-proliferation agreement. The Kremlin said no more than an hour has been set aside for the meeting. European leaders worry about concessions to Russia on Ukraine.",
-   "published_at": "2026-11-18T21:54:42.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "category": "newsletter",
-   "source_id": "skyline",
-   "source_name": "Skyline (Inside Publications)",
-   "source_type": "email_newsletter",
-   "url": "https://insideonline.com",
-   "id": "skyline-20261118-skyline-out",
-   "title": "The Nov. 18 Skyline is out",
-   "summary": "The new edition of Skyline is out. Editor Tom O'Gorman's note to readers is brief: he hopes you will enjoy the issue. The full issue is available from Inside Publications.",
-   "published_at": "2026-11-18T19:08:36.000Z",
    "flagged_for_review": false
   }
  ]

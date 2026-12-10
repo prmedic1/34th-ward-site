@@ -1322,11 +1322,11 @@
  },
  {
   "date": "2026-12-10",
-  "total": 2480,
-  "visitors": null,
-  "views": 6,
-  "article_total": null,
-  "article_views": null,
+  "total": 2482,
+  "visitors": 1491,
+  "views": 8,
+  "article_total": 491,
+  "article_views": 3,
   "ayala_total": 68,
   "ayala_views": 0,
   "verdict": "good"
