@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-10T14:00:32.115Z",
+ "generated_at": "2026-12-10T15:55:06.918Z",
  "items": [
+  {
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "id": "axios-20261210-divvy-sidewalk-scooters",
+   "url": "https://www.axios.com/local/chicago/2026/12/10/alders-delay-divvy-contract-extension-over-sidewalk-riding",
+   "published_at": "2026-12-10T12:27:24Z",
+   "title": "Sidewalk scooter complaints stall the Divvy contract extension",
+   "summary": "A proposed five-year Divvy/Lyft extension running 2028 to 2033 was delayed again this week over illegal sidewalk scooter riding, which alders call one of their top complaints. The deal would give a 50% discount on non-member rides that start or end in South and West Side neighborhoods and keep discounted annual memberships of $99 to $143.90 through 2027. The city says Lyft will start escalating enforcement next year, and a vote could come at next week's City Council meeting."
+  },
+  {
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "id": "axios-20261210-cj-hendry-fulton-market",
+   "url": "https://flowershop.art/",
+   "published_at": "2026-12-10T12:27:23Z",
+   "title": "Artist CJ Hendry opens a pop-up in Fulton Market through Dec. 21",
+   "summary": "Australian artist CJ Hendry's pop-up opens today in Fulton Market and runs through Dec. 21, according to Axios Chicago. Details and hours are on the project's Flower Shop site."
+  },
+  {
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "id": "axios-20261210-gerber-hart-new-home",
+   "url": "https://www.axios.com/local/chicago/2026/12/10/chicago-gerber-hart-lgbtq-archive-rogers-park-move",
+   "published_at": "2026-12-10T12:27:22Z",
+   "title": "Gerber/Hart LGBTQ+ library seeks community input on a new home",
+   "summary": "The Gerber/Hart Library and Archives, one of the country's largest LGBTQ+ archives, is moving from its Rogers Park space and wants room to grow while staying free. It is hosting a community meeting at 9 a.m. Saturday, Dec. 12, at 6500 N. Clark St. Founded in 1981, the library lends materials, opens its archives for research and hosts the annual Queer History Symposium."
+  },
+  {
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "id": "axios-20261210-holly-dolly-pop-up",
+   "url": "https://www.axios.com/local/chicago/2026/12/09/chicago-holly-dolly-honky-tonk-wrigleyville-christmas-bar",
+   "published_at": "2026-12-10T12:27:21Z",
+   "title": "Dolly Parton-themed holiday pop-up runs at Big Star Wrigleyville through Jan. 4",
+   "summary": "Holly Dolly Honky Tonk at Big Star Wrigleyville, 3640 N. Clark St., serves a glitter-topped Holly Dolly Margarita ($15), a $9 shot-and-Tecate combo and a Sonoran hot dog ($10). It sits across the street from Wrigleyville's Christkindlmarket and runs through Jan. 4."
+  },
+  {
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "flagged_for_review": false,
+   "id": "politico-20261210-quantum-summit",
+   "published_at": "2026-12-10T13:02:34Z",
+   "title": "Chicago Quantum Summit draws 1,100 as local firms announce new research work",
+   "summary": "The three-day Q2B26 x Chicago Quantum Summit wraps up today at the Marriott Marquis and McCormick Place, drawing about 1,100 company leaders, researchers, investors and officials. Chicago-based memQ announced a research collaboration with Nvidia, the University of Oxford and Illinois Institute of Technology, and chose Infleqtion technology for a quantum networking testbed at Hyde Park Labs. The Illinois Economic Development Corporation and Chicago Quantum Exchange will also announce a Google.org grant aimed at opening tech job pathways to more than 18,800 Illinois residents."
+  },
+  {
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "flagged_for_review": false,
+   "id": "politico-20261210-council-quorum-ig",
+   "published_at": "2026-12-10T13:02:33Z",
+   "title": "Inspector general finds City Council committees often met and voted without a quorum",
+   "summary": "The City Council's inspector general found that more than 70% of committee meetings last July operated without a quorum, and that accurate attendance and voting records were not consistently kept. The findings were reported by the Sun-Times and highlighted in Illinois Playbook and Axios Chicago."
+  },
+  {
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "flagged_for_review": false,
+   "id": "politico-20261210-lighthouse-museum",
+   "published_at": "2026-12-10T13:02:32Z",
+   "title": "Deal could turn Chicago's 133-year-old harbor lighthouse into a public museum",
+   "summary": "The U.S. Department of the Interior moved to transfer ownership of Chicago's deteriorating 133-year-old lighthouse to a nonprofit group that wants to turn it into a museum, the Sun-Times reported."
+  },
+  {
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "flagged_for_review": false,
+   "id": "politico-20261210-order-of-lincoln",
+   "published_at": "2026-12-10T13:02:31Z",
+   "title": "Order of Lincoln 2027 honorees include Common and the band Chicago",
+   "summary": "The state announced the 2027 recipients of the Order of Lincoln, Illinois' highest honor for professional achievement and public service. Honorees are Sen. Dick Durbin, civic leader A. Steven Crown, former astronaut Sandra Magnus, Discovery Partners Institute CEO Gene Robinson, actor Harry Lennix, singer Common and the rock band Chicago."
+  },
   {
    "id": "cbs-20261210-record-store-returns-stolen-vinyls-taken",
    "category": "business",
@@ -2039,30 +2135,6 @@
    "summary": "After neighbors raised concerns about noise from Soul City Church's existing auditorium at a community meeting on its proposed expansion, the design team proposed a suspended acoustic ceiling below the auditorium roof to reduce noise heard outside. The noise plan must be included in the church's application before city planning bodies consider the expansion.",
    "url": "https://www.ward34.org/",
    "published_at": "2026-11-19T22:23:09.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261119-26-things-to-do-in-chicago-this-weekend-",
-   "category": "business",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "26 Things To Do In Chicago This Weekend: Tree Lightings, Mag Mile Lights Festival And More",
-   "summary": "The opening of Zoo Lights, a printmaking festival, holiday markets, tailgate parties and more are also on deck.",
-   "url": "https://blockclubchicago.org/2026/11/19/26-things-to-do-in-chicago-this-weekend-tree-lightings-friendsgivings-magnificent-mile-lights-festival-and-more/",
-   "published_at": "2026-11-19T15:05:42.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261119-this-12-year-old-violinist-will-make-sym",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "This 12-Year-Old Violinist Will Make Symphony Center Debut As Youth Orchestra’s Youngest Member",
-   "summary": "Tentana Kahar will perform Sunday in the fall concert of the elite ensemble’s premier group.",
-   "url": "https://blockclubchicago.org/2026/11/19/this-12-year-old-violinist-will-make-symphony-center-debut-as-youth-orchestras-youngest-member/",
-   "published_at": "2026-11-19T14:50:18.000Z",
    "flagged_for_review": false
   }
  ]
