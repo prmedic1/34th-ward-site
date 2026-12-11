@@ -1,6 +1,30 @@
 {
- "generated_at": "2026-12-10T15:55:06.918Z",
+ "generated_at": "2026-12-11T06:55:59.130Z",
  "items": [
+  {
+   "id": "cbs-20261211-photographer-lloyd-degrane-brings-light-",
+   "category": "civic_org",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "Photographer Lloyd DeGrane brings light to underground Chicago on Lower Wacker Drive",
+   "summary": "With the click of a shutter, a Chicago man shows a way of life most of us never see.",
+   "url": "https://www.cbsnews.com/chicago/news/eye-on-chicago-phogographer-lloyd-degrane-lower-wacker-drive/",
+   "published_at": "2026-12-11T04:25:51.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "cbs-20261211-chicago-photographer-shines-light-on-lif",
+   "category": "civic_org",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "Chicago photographer shines light on life of homeless on Lower Wacker Drive",
+   "summary": "With the click of a shutter, a Chicago man shows a way of life most of us never see. Photojournalist and documentarian Lloyd DeGrane tells stories through his camera.",
+   "url": "https://www.cbsnews.com/chicago/video/chicago-photographer-shines-light-on-life-of-homeless-on-lower-wacker-drive/",
+   "published_at": "2026-12-11T04:18:00.000Z",
+   "flagged_for_review": false
+  },
   {
    "category": "newsletter",
    "source_id": "axios",
@@ -2086,55 +2110,6 @@
    "summary": "The Illinois Commerce Commission approved $40.3 million of Peoples Gas' rate increase request, less than a third of what the utility originally sought. Peoples Gas is the natural gas utility for Chicago homes and businesses. Details are in WTTW's coverage.",
    "url": "https://www.axios.com/local/chicago",
    "published_at": "2026-11-20T12:28:54.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261119-europe-unity-ukraine",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Europe's leaders project unity on Ukraine after the Shenzhen summit",
-   "summary": "Dozens of members of the Europe-led \"Coalition of the Willing\" met in Berlin to show unified support for Ukraine after the U.S., China and Russia held a three-way summit in Shenzhen. European Council President Antonio Costa said Europe has \"a strong negotiating team, a unified voice and a clear goal.\" POLITICO reports concern that France's presidential runoff next May could weaken that support.",
-   "url": "https://www.politico.com/newsletters/politico-forecast",
-   "published_at": "2026-11-19T22:47:04.000Z",
-   "flagged_for_review": false,
-   "front_exclude": true
-  },
-  {
-   "id": "conway-20261119-coat-turkey-giveaway",
-   "category": "elected_official",
-   "source_id": "conway",
-   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
-   "source_type": "email_newsletter",
-   "title": "Free coat and turkey giveaway Saturday at Teamster City",
-   "summary": "The 34th Ward office is holding a coat and turkey giveaway on Saturday, Nov. 21 at 9:30 a.m. at Teamster City, 1645 W. Jackson Blvd. Coats and turkeys are available while supplies last. Volunteers are still needed to help run the event.",
-   "url": "https://www.ward34.org/",
-   "published_at": "2026-11-19T22:23:09.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "conway-20261119-thanksgiving-recycling-parade",
-   "category": "elected_official",
-   "source_id": "conway",
-   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
-   "source_type": "email_newsletter",
-   "title": "Thanksgiving week: recycling changes and parade street closures",
-   "summary": "City offices and the 34th Ward office close Nov. 26-27. Streets and Sanitation (Zones 2 and 4) will skip recycling pickup on Thursday, Nov. 26, while LRS zones move Friday pickup to Saturday. The Chicago Thanksgiving Parade steps off at Ida B. Wells Dr. and State St. at 7:45 a.m. on Nov. 26, with rolling closures from 4 a.m. to 2 p.m., and State Street between Washington and Randolph closes at 10 a.m. on Wednesday, Nov. 25.",
-   "url": "https://www.ward34.org/",
-   "published_at": "2026-11-19T22:23:09.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "conway-20261119-soul-city-church-noise-plan",
-   "category": "elected_official",
-   "source_id": "conway",
-   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
-   "source_type": "email_newsletter",
-   "title": "Soul City Church expansion to include noise mitigation for neighbors",
-   "summary": "After neighbors raised concerns about noise from Soul City Church's existing auditorium at a community meeting on its proposed expansion, the design team proposed a suspended acoustic ceiling below the auditorium roof to reduce noise heard outside. The noise plan must be included in the church's application before city planning bodies consider the expansion.",
-   "url": "https://www.ward34.org/",
-   "published_at": "2026-11-19T22:23:09.000Z",
    "flagged_for_review": false
   }
  ]
