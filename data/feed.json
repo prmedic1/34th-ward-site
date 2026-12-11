@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-11T06:55:59.130Z",
+ "generated_at": "2026-12-11T14:00:25.127Z",
  "items": [
+  {
+   "id": "blockclub-20261211-cta-will-test-new-gates-to-stop-growing-",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "CTA Will Test New Gates To Stop Growing Number Of Fare Evaders",
+   "summary": "As fare evasion has spiked across the CTA in recent years, a pilot program will aim to test new fare gate systems at up to 10 stations in 2027.",
+   "url": "https://blockclubchicago.org/2026/12/11/cta-will-test-new-gates-to-stop-growing-number-of-fare-evaders/",
+   "published_at": "2026-12-11T13:51:00.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261211-warm-weather-slowed-the-start-of-chicago",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "Warm Weather Slowed The Start Of Chicago’s Ice Skating Season, But Outdoor Rinks Open Friday",
+   "summary": "Although higher temperatures and rain caused temporary closures at some rinks this year, all of the city's rinks are now slated to be open. Here's where to skate outdoors this season.",
+   "url": "https://blockclubchicago.org/2026/12/11/warm-weather-slowed-the-start-of-chicagos-ice-skating-season-but-outdoor-rinks-open-friday/",
+   "published_at": "2026-12-11T13:44:00.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261211-portillo-s-opening-flagship-location-on-",
+   "category": "business",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "Portillo's Opening Flagship Location On Michigan Avenue Tuesday",
+   "summary": "The new location is the hot dog chain's first without a drive-thru and its fourth in the city, with more on the way.",
+   "url": "https://blockclubchicago.org/2026/12/11/portillos-opening-flagship-location-on-michigan-avenue-tuesday/",
+   "published_at": "2026-12-11T13:11:00.000Z",
+   "flagged_for_review": false
+  },
   {
    "id": "cbs-20261211-photographer-lloyd-degrane-brings-light-",
    "category": "civic_org",
@@ -2026,90 +2062,6 @@
    "summary": "As the holiday season gets underway, the 35th annual Magnificent Mile Lights Festival kicks off on Saturday morning in downtown Chicago.",
    "url": "https://www.cbsnews.com/chicago/video/magnificent-mile-lights-festival-set-for-saturday/",
    "published_at": "2026-11-21T04:18:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261120-sp-creditwatch-chicago",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "S&P puts Chicago's credit rating on watch for a possible downgrade",
-   "summary": "S&P Global Ratings has placed Chicago under review for a possible credit downgrade, putting fresh attention on City Hall's fiscal management as it works to close an $882 million budget gap. Civic Federation President Joe Ferguson warned that \"dysfunction matters,\" pointing to strained relations between the mayor and the City Council. A rating decision could come within 90 days, about a week before the Feb. 23 mayoral election.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-11-20T12:57:52.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261120-ann-williams-speaker-bid",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "State Rep. Ann Williams joins the race for Illinois House Speaker",
-   "summary": "Chicago Democrat Ann Williams, who has served in the Illinois House since 2011, is running to replace House Speaker Emanuel \"Chris\" Welch. She is pitching herself as a consensus builder who can work across the caucus. The leadership contest has gained momentum after 26 House Democrats called for new leadership.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-11-20T12:57:52.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261120-loop-the-cart-mascot",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Illinois Senate names \"Loop the Cart\" the official state recycling mascot",
-   "summary": "The Illinois Senate on Wednesday approved a resolution sponsored by Sen. Julie Morrison naming \"Loop the Cart\" the state's official recycling mascot. The resolution also recognizes the Chicago Metro Recycling Education and Outreach collaboration and its \"Feed The Cart\" campaign. The House is expected to take up a companion measure after Thanksgiving, which would make Illinois the first state with a legislatively designated recycling mascot.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-11-20T12:57:52.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261120-cook-county-budget",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Cook County Board passes $9.76 billion budget",
-   "summary": "The Cook County Board of Commissioners easily passed the county's $9.76 billion budget, according to the Chicago Tribune. The vote wraps up the county's budget process for the coming year while the City of Chicago's own budget fight continues.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-11-20T12:57:52.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "wca-20261120-holiday-party-toiletries-drive",
-   "category": "business",
-   "source_id": "wca",
-   "source_name": "The WCA Weekly",
-   "source_type": "email_newsletter",
-   "title": "WCA holiday party Dec. 8 doubles as a toiletries drive for the 12th District",
-   "summary": "The West Central Association holds its holiday party Tuesday, Dec. 8 from 5 to 8 p.m. at Blind Barber, a ticketed event for members and guests. Guests are invited to bring new, unopened toiletries for the Chicago Police 12th District's hygiene drive for unhoused people and veterans, including soap, toothpaste, toothbrushes, deodorant, wipes and socks.",
-   "url": "https://www.wcachicago.org/",
-   "published_at": "2026-11-20T12:31:59.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "axios-20261120-hemp-thc-restrictions-upheld",
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "title": "Federal judge lets Illinois keep enforcing its hemp THC restrictions",
-   "summary": "U.S. District Judge Martha Pacold declined Thursday to temporarily block Illinois' new hemp law, which took effect Nov. 12 and treats products with more than 0.4 milligrams of total THC per container as cannabis sold only in licensed dispensaries. Some THC beverage makers have already stopped selling in Illinois or moved operations out of state. The hemp businesses are considering an appeal.",
-   "url": "https://www.axios.com/local/chicago",
-   "published_at": "2026-11-20T12:28:54.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "axios-20261120-peoples-gas-rate-increase",
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "title": "Regulators approve about a third of Peoples Gas' requested rate increase",
-   "summary": "The Illinois Commerce Commission approved $40.3 million of Peoples Gas' rate increase request, less than a third of what the utility originally sought. Peoples Gas is the natural gas utility for Chicago homes and businesses. Details are in WTTW's coverage.",
-   "url": "https://www.axios.com/local/chicago",
-   "published_at": "2026-11-20T12:28:54.000Z",
    "flagged_for_review": false
   }
  ]
