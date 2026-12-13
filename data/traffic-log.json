@@ -1355,13 +1355,13 @@
  },
  {
   "date": "2026-12-13",
-  "total": 2493,
-  "visitors": 1498,
-  "views": 2,
+  "total": 2495,
+  "visitors": 1500,
+  "views": 4,
   "article_total": 491,
   "article_views": 0,
   "ayala_total": 69,
   "ayala_views": 1,
-  "verdict": "bad"
+  "verdict": "usual"
  }
 ]
