@@ -183,12 +183,17 @@
     "week": "2026-11-30",
     "date": "2026-11-30",
     "name": "Armando Chacon"
+   },
+   {
+    "week": "2026-12-07",
+    "date": "2026-12-07",
+    "name": "Stephanie Fedor"
    }
   ],
   "current": {
-   "week": "2026-12-07",
-   "date": "2026-12-07",
-   "name": "Stephanie Fedor"
+   "week": "2026-12-14",
+   "date": "2026-12-14",
+   "name": "Ilsa Conover"
   }
  }
 }
