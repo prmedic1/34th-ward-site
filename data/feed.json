@@ -1,6 +1,78 @@
 {
- "generated_at": "2026-12-15T14:00:30.814Z",
+ "generated_at": "2026-12-15T16:22:09.201Z",
  "items": [
+  {
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "id": "politico-20261215-cloud-tax-poll",
+   "title": "Poll: 72% of Chicago voters oppose raising the \"cloud tax\"",
+   "summary": "New polling from the civic group One Future Illinois finds 72% of Chicago voters oppose the proposed increase in the personal property lease transaction tax, known as the \"cloud tax,\" with 17% in support. Voters ranked collecting outstanding debts, eliminating vacant city jobs and adopting the EY efficiency report recommendations as preferred ways to raise revenue. The city must approve a balanced 2027 budget by Dec. 31 or risk a shutdown affecting more than 30,000 city workers.",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "published_at": "2026-12-15T13:02:42Z"
+  },
+  {
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "id": "politico-20261215-sports-betting-tax-letter",
+   "title": "State lawmakers urge City Council to reject a city sports betting tax",
+   "summary": "Twenty-three Illinois House members, led by the chairs of the House Gaming and Revenue committees, sent aldermen a letter opposing the proposed city tax on sports betting. They argue the city is overstepping state authority and that the tax could push the effective rate on sportsbooks to 70%, driving bettors to untaxed prediction markets and illegal sites. Their letter estimates the state could lose more than $435 million a year in tax revenue.",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "published_at": "2026-12-15T13:02:41Z"
+  },
+  {
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "id": "politico-20261215-mayoral-forum-jan28",
+   "title": "Chicago mayoral candidate forum set for Jan. 28",
+   "summary": "WCPT radio and Columbia College Chicago will co-host a forum for Chicago mayoral candidates on Jan. 28, 2027. The forum comes ahead of the February 2027 municipal election.",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "published_at": "2026-12-15T13:02:40Z"
+  },
+  {
+   "category": "business",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "id": "axios-20261215-all-well-michelin",
+   "title": "West Loop's All Well earns its first Michelin star",
+   "summary": "All Well in the West Loop was the only Chicago restaurant to earn its first Michelin star in the 2026 guide, according to WTTW. It joins the city's roster of starred restaurants, many of which are clustered in and around the West Loop.",
+   "url": "https://www.wttw.com/playlist/2026/12/14/chicago-michelin-stars-2026",
+   "published_at": "2026-12-15T12:27:18Z"
+  },
+  {
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "id": "axios-20261215-nonunion-salary-freeze",
+   "title": "Aldermen propose freezing nonunion city salaries to save $7.5 million",
+   "summary": "A group of 28 City Council members proposed freezing salaries for nonunion city workers next year, including aldermen's own pay, to save about $7.5 million. The proposal is the latest counteroffer in the ongoing negotiations over the 2027 city budget, which must pass by Dec. 31.",
+   "url": "https://www.chicagotribune.com/2026/12/14/chicago-budget/",
+   "published_at": "2026-12-15T12:27:17Z"
+  },
+  {
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "id": "axios-20261215-cook-county-tif-report",
+   "title": "Cook County has triple the TIF districts of the 10 next-largest counties combined",
+   "summary": "A new report from the Cook County Treasurer's office finds the county has three times as many tax increment financing (TIF) districts as the nation's 10 other most populous counties combined. TIF districts redirect growth in property tax revenue to development within the district, which affects how much flows to schools and other taxing bodies.",
+   "url": "https://www.cbsnews.com/chicago/news/cook-county-treasurer-tax-increment-financing-districts/",
+   "published_at": "2026-12-15T12:27:16Z"
+  },
   {
    "id": "blockclub-20261215-build-a-lego-spaceship-to-the-moon-at-ad",
    "category": "civic_org",
