@@ -1,6 +1,18 @@
 {
- "generated_at": "2026-12-15T11:08:21.852Z",
+ "generated_at": "2026-12-15T14:00:30.814Z",
  "items": [
+  {
+   "id": "blockclub-20261215-build-a-lego-spaceship-to-the-moon-at-ad",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "Build A LEGO Spaceship To The Moon At Adler Planetarium’s Artemis Exhibit",
+   "summary": "The traveling exhibition exploring NASA’s Artemis missions to the moon is coming to Chicago in May. Tickets will go on sale in the spring.",
+   "url": "https://blockclubchicago.org/2026/12/15/build-a-lego-spaceship-to-the-moon-at-adler-planetariums-artemis-exhibit/",
+   "published_at": "2026-12-15T13:44:00.000Z",
+   "flagged_for_review": false
+  },
   {
    "category": "civic_org",
    "source_id": "igwl",
@@ -2014,115 +2026,6 @@
    "url": "https://blockclubchicago.org/2026/11/24/u2-announces-september-concert-at-soldier-field/",
    "published_at": "2026-11-24T17:56:00.000Z",
    "flagged_for_review": false
-  },
-  {
-   "id": "abc7-20261124-amtrak-to-redevelop-14th-street-yard-in-",
-   "category": "civic_org",
-   "source_id": "abc7",
-   "source_name": "ABC7 Chicago",
-   "source_type": "web_feed",
-   "title": "Amtrak to redevelop 14th Street Yard in blow to White Sox stadium plans",
-   "summary": "Amtrak will focus on redeveloping its 14th Street Rail Yard instead of building a new facility in Bridgeport, blocking plans for a White Sox stadium in the South Loop.",
-   "url": "https://abc7chicago.com/post/amtrak-redevelop-14th-street-yard-blocking-white-sox-stadium-plans-south-loop/20074475/",
-   "published_at": "2026-11-24T14:00:25.615Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261124-soul-train-awards-make-chicago-debut-mar",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Soul Train Awards Make Chicago Debut, Marking City’s Role In Shaping Black Music",
-   "summary": "BET recently taped the awards ceremony at the Harris Theater, bringing the franchise back to the city where the dance show began. The awards air Friday on BET and CBS.",
-   "url": "https://blockclubchicago.org/2026/11/24/soul-train-awards-make-chicago-debut-marking-citys-role-in-shaping-black-music/",
-   "published_at": "2026-11-24T13:57:13.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261124-30-pop-ups-and-bars-in-chicago-to-get-yo",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "30+ Pop-Ups And Bars In Chicago To Get You In The Holiday Spirit",
-   "summary": "From Wrigleyville to River North, there are plenty of ways to feel festive while supporting local businesses and pop-ups.",
-   "url": "https://blockclubchicago.org/2026/11/24/30-pop-ups-and-bars-in-chicago-to-get-you-in-the-holiday-spirit/",
-   "published_at": "2026-11-24T13:04:48.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261124-cps-150m-funding-cliff",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "CPS warns some new hires could be reversed if $150 million in state money doesn't arrive by December",
-   "summary": "Chicago Public Schools is counting on $150 million in state revenue for this fiscal year that its board budgeted in July without confirmation from the General Assembly. CPS leaders lobbied in Springfield last week and say that if the money does not come through next month, the district will pull back some positions it filled. The district is also asking the state to forgive a $32.8 million balance it attributes to a state calculation error, and says state aid now covers only about a quarter of its special education costs.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-11-24T13:02:15.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261124-gop-town-halls",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Illinois Republicans skip a 2027 convention in favor of 17 town halls",
-   "summary": "The Illinois Republican Party's State Central Committee voted Monday against holding a 2027 convention and instead plans 17 town halls next year, one in each congressional district. Members also rejected changing the committee's map structure, which is based on congressional districts. The moves follow midterm losses across the state, particularly in the suburbs.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-11-24T13:02:15.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261124-why-a-plan-to-help-chicago-s-blighted-ne",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Why A Plan To Help Chicago’s Blighted Neighborhoods Fell Short",
-   "summary": "An examination by the New York Times shows how a tax incentive program that transformed Downtown has left some poorer neighborhoods overlooked and neglected.",
-   "url": "https://blockclubchicago.org/2026/11/24/why-a-plan-to-help-chicagos-blighted-neighborhoods-fell-short/",
-   "published_at": "2026-11-24T13:00:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "axios-20261124-mayoral-petition-challenge",
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "title": "Mayor's ballot spot hinges on a slim margin in petition challenge",
-   "summary": "Preliminary city data shows Mayor Brandon Johnson on track to survive Willie Wilson's challenge to his nominating petitions, but election officials have sustained 70-72% of the objections reviewed so far, which could leave him within about 1,100 signatures of the threshold. The challenge also alleges copied and duplicated petition pages, which the Johnson campaign disputes. The Chicago Board of Elections holds its first post-challenge meeting today.",
-   "url": "https://www.axios.com/local/chicago/2026/11/23/mayor-brandon-johnson-ballot-signatures-",
-   "published_at": "2026-11-24T12:27:23.000Z",
-   "flagged_for_review": true
-  },
-  {
-   "id": "axios-20261124-sihek-bird-reintroduction",
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "title": "Brookfield Zoo helps return an extinct-in-the-wild bird to the Pacific",
-   "summary": "Brookfield Zoo Chicago and The Nature Conservancy are reintroducing sihek, a Guam kingfisher last seen in the wild in 1988, to Palmyra Atoll in the South Pacific. The zoo has stewarded a population of a little over 100 birds for almost 40 years after about five were brought there in the late 1980s. The groups plan the release by the end of the year.",
-   "url": "https://www.axios.com/local/chicago/2026/11/19/chicago-conservation-sihek-guam-kingfisher-palmyra-atoll",
-   "published_at": "2026-11-24T12:27:23.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261123-europe-far-right-2029",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Europe's far-right bloc sets its sights on the 2029 EU elections",
-   "summary": "Leaders of the Patriots for Europe group in the European Parliament say their first priority is helping allied parties win national elections over the next 12 months, starting with Spain's general election this Sunday. After that, the group aims to unite Europe's three right-wing parliamentary blocs ahead of the 2029 EU Parliament election, the same year Germany is scheduled to vote.",
-   "url": "https://www.politico.com/newsletters/forecast",
-   "published_at": "2026-11-23T22:39:22.000Z",
-   "flagged_for_review": false,
-   "front_exclude": true
   }
  ]
 }
