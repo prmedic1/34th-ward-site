@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-15T16:22:09.201Z",
+ "generated_at": "2026-12-16T06:53:17.420Z",
  "items": [
+  {
+   "id": "cbs-20261216-hundreds-attend-grand-opening-of-portill",
+   "category": "business",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "Hundreds attend grand opening of Portillo’s in the Loop",
+   "summary": "The new location near Michigan and Wacker, with all of the staples from hot dogs to Italian beefs to shakes.",
+   "url": "https://www.cbsnews.com/chicago/video/hundreds-attend-grand-opening-of-portillos-in-the-loop/",
+   "published_at": "2026-12-16T05:01:00.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261215-andersonville-s-understudy-books-debuts-",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "Andersonville’s Understudy Books Debuts Outpost At Chicago Shakespeare Theater",
+   "summary": "The Nest opened last month at Navy Pier, offering theater-related literature - and a wide range of merch focused on Shakespeare.",
+   "url": "https://blockclubchicago.org/2026/12/15/andersonvilles-understudy-books-debuts-outpost-at-chicago-shakespeare-theater/",
+   "published_at": "2026-12-15T14:19:00.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261210-30-pop-ups-and-bars-in-chicago-to-get-yo",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "30+ Pop-Ups And Bars In Chicago To Get You In The Holiday Spirit",
+   "summary": "From Wrigleyville to Pilsen, here are plenty of ways to feel festive while supporting local businesses and pop-ups.",
+   "url": "https://blockclubchicago.org/2026/12/10/30-pop-ups-and-bars-in-chicago-to-get-you-in-the-holiday-spirit/",
+   "published_at": "2026-12-10T22:44:00.000Z",
+   "flagged_for_review": false
+  },
   {
    "category": "newsletter",
    "source_id": "politico",
@@ -2000,103 +2036,6 @@
    "summary": "The Chicago metro area had 3,382 reported residential cooking fires in 2025, about half of all home fires, and cooking fires nationally jump 320% on Thanksgiving compared with a typical Thursday. Urgent care providers also report a spike in hand cuts and burns over the holiday and recommend finger guards when using sharp knives.",
    "url": "https://www.axios.com/local/chicago/2026/11/24/thanksgiving-kitchen-fires-injuries-chicago-safety",
    "published_at": "2026-11-25T12:27:25.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261124-amtrak-calls-off-bridgeport-maintenance-",
-   "category": "civic_org",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Amtrak calls off Bridgeport maintenance yard plan after Federal Railroad Administration pulls funds",
-   "summary": "Many Bridgeport residents are celebrating after a major reversal for a plan that would have moved an Amtrak maintenance facility into their neighborhood and cleared the way for a new Chicago White Sox stadium in the South Loop.",
-   "url": "https://www.cbsnews.com/chicago/news/feds-withdraw-funding-amtrak-chicago-maintenance-yard/",
-   "published_at": "2026-11-24T23:10:31.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261124-cop31-collapse-europe-rethink",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Europe wants to overhaul U.N. climate talks after COP31 collapse",
-   "summary": "The annual U.N. climate summit ended Sunday without an agreement after nations could not unanimously back a phase-out of fossil fuels. European officials now want to rework the COP process before next year's summit in Ethiopia, possibly replacing the unanimity rule with some form of qualified majority voting.",
-   "url": "https://www.politico.com/newsletters/politico-forecast",
-   "published_at": "2026-11-24T22:59:26.000Z",
-   "flagged_for_review": false,
-   "front_exclude": true
-  },
-  {
-   "id": "cbs-20261124-amtrak-pulls-plan-for-bridgeport-mainten",
-   "category": "civic_org",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Amtrak pulls plan for Bridgeport maintenance yard in major victory for neighbors who opposed it",
-   "summary": "Many Bridgeport residents are celebrating after a major reversal for a plan that would have moved an Amtrak maintenance facility into their neighborhood and cleared the way for a new Chicago White Sox stadium in the South Loop.",
-   "url": "https://www.cbsnews.com/chicago/video/amtrak-pulls-plan-for-bridgeport-maintenance-yard-in-major-victory-for-neighbors-who-opposed-it/",
-   "published_at": "2026-11-24T22:07:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261124-amtrak-scraps-bridgeport-rail-yard-plan-",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Amtrak Scraps Bridgeport Rail Yard Plan, Throwing Sox Owner’s Plan For New Stadium Into Doubt",
-   "summary": "Amtrak’s decision to redevelop its 14th Street rail yard instead of building a facility in Bridgeport has dealt a blow to White Sox minority owner Justin Ishbia’s plan to move the team's stadium there.",
-   "url": "https://blockclubchicago.org/2026/11/24/amtrak-scraps-bridgeport-rail-yard-plan-throwing-sox-owners-plan-for-new-stadium-into-doubt/",
-   "published_at": "2026-11-24T21:41:21.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261124-chicago-thanksgiving-day-parade-street-c",
-   "category": "civic_org",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Chicago Thanksgiving Day Parade street closures start Wednesday morning in the Loop",
-   "summary": "Chicago's Thanksgiving Day Parade steps off Thursday morning in the Loop, but street closures in preparation start Wednesday and last until Thursday afternoon.",
-   "url": "https://www.cbsnews.com/chicago/news/chicago-thanksgiving-day-parade-street-closures/",
-   "published_at": "2026-11-24T21:03:41.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "skyline-20261124-skyline-out",
-   "category": "newsletter",
-   "source_id": "skyline",
-   "source_name": "Skyline (Inside Publications)",
-   "source_type": "email_newsletter",
-   "title": "The Nov. 25 Skyline is out",
-   "summary": "The Thanksgiving edition of Skyline is out. In his note to readers, editor Tom O'Gorman reflects on the first Thanksgiving as a national pause that helps heal a wounded national conscience, and wishes everyone a happy Thanksgiving. The full issue is available from Inside Publications.",
-   "url": "https://insideonline.com",
-   "published_at": "2026-11-24T19:42:24.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261124-druski-to-host-chicago-s-portion-of-dick",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Druski To Host Chicago’s Portion Of ‘Dick Clark’s New Year’s Rockin’ Eve’ At Navy Pier",
-   "summary": "Free tickets to the nationally televised celebration will be released in two rounds at 10 a.m. Wednesday and Dec. 2.",
-   "url": "https://blockclubchicago.org/2026/11/24/druski-to-host-chicagos-portion-of-dick-clarks-new-years-rockin-eve-at-navy-pier/",
-   "published_at": "2026-11-24T19:37:09.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261124-u2-announces-september-concert-at-soldie",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "U2 Announces September Concert At Soldier Field",
-   "summary": "U2 will play in Chicago as part of its first U.S. tour in years. Presale begins on Dec. 3.",
-   "url": "https://blockclubchicago.org/2026/11/24/u2-announces-september-concert-at-soldier-field/",
-   "published_at": "2026-11-24T17:56:00.000Z",
    "flagged_for_review": false
   }
  ]
