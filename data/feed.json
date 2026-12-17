@@ -1,6 +1,91 @@
 {
- "generated_at": "2026-12-17T14:00:24.419Z",
+ "generated_at": "2026-12-17T16:36:28.018Z",
  "items": [
+  {
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "flagged_for_review": false,
+   "id": "politico-20261217-inauguration-chicago-celebration",
+   "published_at": "2026-12-17T13:02:12Z",
+   "title": "Governor adds a Chicago celebration to Jan. 10-15 inauguration week",
+   "summary": "Inauguration week runs Jan. 10-15, with a community service event, an interfaith service and the Jan. 11 swearing-in at the Illinois State Fairgrounds Coliseum in Springfield. A new Chicago celebration on the evening of Jan. 15 will close out the festivities, with proceeds going to Feeding Illinois and the Illinois Governor's Mansion Association. Tickets for the Springfield ceremony go on sale Dec. 18 at ilinauguration27.com."
+  },
+  {
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "flagged_for_review": false,
+   "id": "politico-20261217-jackson-park-rename-comment",
+   "published_at": "2026-12-17T13:02:11Z",
+   "title": "Public comment open through Jan. 24 on renaming Jackson Park",
+   "summary": "The Chicago Park District has opened a public comment period on dropping Jackson Park's 1881 dedication to President Andrew Jackson, citing his history of enslaving people and forcibly removing Indigenous nations. The proposal would rename the South Side park for the late Rev. Jesse Jackson, and his family issued a statement Wednesday backing the effort. Residents can weigh in until Jan. 24."
+  },
+  {
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "url": "https://www.politico.com/newsletters/illinois-playbook",
+   "flagged_for_review": false,
+   "id": "politico-20261217-teachers-endorse-johnson",
+   "published_at": "2026-12-17T13:02:10Z",
+   "title": "Teachers' unions line up behind the mayor's reelection bid",
+   "summary": "The Illinois Federation of Teachers and Cook County College Teachers Union Local 1600 are set to endorse Mayor Brandon Johnson on Thursday, Dec. 17. Johnson, a former teacher and Chicago Teachers Union organizer, was also backed by educators in his first run. Separately, Illinois pension funding has topped 50% for the first time since the 2008 financial crisis."
+  },
+  {
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "url": "https://www.politico.com/newsletters/forecast",
+   "flagged_for_review": false,
+   "id": "politico-20261217-lutnick-nvidia-hearing",
+   "front_exclude": true,
+   "published_at": "2026-12-17T00:04:01Z",
+   "title": "Commerce Secretary faces Senate questions on chip exports and Nvidia",
+   "summary": "Senators are set to question Commerce Secretary Howard Lutnick on Thursday about U.S. chip export policy and his ties to Nvidia, after an attempt to attach export limits to a defense bill collapsed this week. POLITICO Forecast says the hearing could shape whether Congress tries again to restrict chip exports in the new year. Also on Thursday's agenda: interest rate decisions from the European Central Bank and Bank of England."
+  },
+  {
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "id": "axios-20261217-divvy-budget-ballot-delays",
+   "published_at": "2026-12-17T12:28:55Z",
+   "url": "https://www.axios.com/local/chicago/2026/12/16/divvy-contract-gets-delayed-further-in-chicago-",
+   "title": "Divvy contract, city budget and mayoral ballot all hit delays",
+   "summary": "The City Council sent the Divvy contract extension back to committee Wednesday, even after an amendment requiring sidewalk-riding scooters to slow to 4 mph, so members can weigh how it shrinks competitor Lime's footprint. With the year-end budget deadline near, the mayor said new budget proposals would come \"in short order\" without giving specifics. The Chicago Board of Elections also will not release a finalized mayoral ballot this week because more than a dozen candidate challenges are still pending."
+  },
+  {
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "id": "axios-20261217-vrdolyak-dies",
+   "published_at": "2026-12-17T12:28:54Z",
+   "url": "https://chicago.suntimes.com/city-hall/2026/12/16/ed-vrdolyak-chicago-city-council-harold-washington-obit",
+   "title": "Former alderman Ed Vrdolyak, central figure in the 1980s 'Council Wars,' dies at 88",
+   "summary": "Former Ald. Ed Vrdolyak died Wednesday at 88. In the 1980s he led the City Council bloc that opposed Harold Washington, Chicago's first Black mayor, in the standoff known as the Council Wars. He last held public office in 1987."
+  },
+  {
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "id": "axios-20261217-danny-davis-exit-interview",
+   "published_at": "2026-12-17T12:28:53Z",
+   "url": "https://www.axios.com/local/chicago/2026/12/16/danny-davis-exit-interview-congress-retirement-chicago",
+   "title": "Retiring West Side congressman looks back on 46 years in office",
+   "summary": "U.S. Rep. Danny Davis, 85, who represents the West Side and Loop area, is retiring after 30 years in Congress and 46 in elected office. He told Axios his proudest accomplishment is the Second Chance Act, which helps formerly incarcerated people reenter society. His biggest regret is a 1998 vote for federal housing reforms that sped the demolition of public housing."
+  },
   {
    "id": "blockclub-20261217-26-things-to-do-in-chicago-this-weekend-",
    "category": "civic_org",
@@ -1963,30 +2048,6 @@
    "summary": "Suzanne Le Mignot’s dear friend Nancy Timmers captured a spectacular winter sky sunset in Buchanan, Michigan, on Friday evening, while Shane Hinton shows us a vibrant Christmas light display in the West Loop.",
    "url": "https://www.cbsnews.com/chicago/video/a-winter-sky-sunset-in-michigan-holiday-lights-in-the-west-loop-what-caught-my-eye/",
    "published_at": "2026-11-29T15:43:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261126-the-2026-chicago-thanksgiving-parade-ste",
-   "category": "civic_org",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "The 2026 Chicago Thanksgiving Parade steps off in The Loop",
-   "summary": "Watch the 2026 Chicago Thanksgiving Parade live with hosts Audrina Sinclair and Chef Blaque Shelton.",
-   "url": "https://www.cbsnews.com/chicago/video/the-2026-chicago-thanksgiving-parade-steps-off-in-the-loop/",
-   "published_at": "2026-11-26T14:08:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "abc7-20261126-chicago-thanksgiving-parade-set-to-march",
-   "category": "civic_org",
-   "source_id": "abc7",
-   "source_name": "ABC7 Chicago",
-   "source_type": "web_feed",
-   "title": "Chicago Thanksgiving Parade set to march through the Loop",
-   "summary": "Chicago's Thanksgiving Parade steps off Thursday morning.",
-   "url": "https://abc7chicago.com/post/chicago-thanksgiving-parade-2026-set-march-down-state-street-loop/20084529/",
-   "published_at": "2026-11-26T14:00:26.540Z",
    "flagged_for_review": false
   }
  ]
