@@ -1,6 +1,18 @@
 {
- "generated_at": "2026-12-16T22:01:11.479Z",
+ "generated_at": "2026-12-17T14:00:24.419Z",
  "items": [
+  {
+   "id": "blockclub-20261217-26-things-to-do-in-chicago-this-weekend-",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "26 Things To Do In Chicago This Weekend: Bears Watch Parties, Holiday Performances And More",
+   "summary": "There's also a sing-along at the Bean, a tree lighting in Austin and plenty of holiday markets and pop-ups.",
+   "url": "https://blockclubchicago.org/2026/12/17/25-things-to-do-in-chicago-this-weekend-bears-watch-parties-holiday-performances-and-more/",
+   "published_at": "2026-12-17T13:20:00.000Z",
+   "flagged_for_review": false
+  },
   {
    "id": "blockclub-20261216-depaul-s-1st-downtown-home-is-officially",
    "category": "civic_org",
@@ -1976,31 +1988,6 @@
    "url": "https://abc7chicago.com/post/chicago-thanksgiving-parade-2026-set-march-down-state-street-loop/20084529/",
    "published_at": "2026-11-26T14:00:26.540Z",
    "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261126-how-to-watch-the-2026-chicago-thanksgivi",
-   "category": "civic_org",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "How to watch the 2026 Chicago Thanksgiving Parade on TV, streaming and YouTube",
-   "summary": "The 92nd annual parade steps off Thursday morning in the Loop. CBS Chicago will air it live from 8 to 10 a.m. on TV, the CBS News Chicago streaming channel and YouTube.",
-   "url": "https://www.cbsnews.com/chicago/news/chicago-thanksgiving-parade-how-to-watch-live-tv-streaming-youtube/",
-   "published_at": "2026-11-26T13:52:37.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261125-us-proposes-new-tariffs-14-partners",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "U.S. proposes new tariffs on the EU, China, Japan and 11 other partners",
-   "summary": "U.S. officials laid out plans Wednesday to raise tariffs on more than a dozen trading partners, including a proposed 20% rate on imports from China and 15% on goods from the European Union. The move seeks to restore duties the U.S. Supreme Court struck down earlier this year. The U.K. would stay at the 10% rate it agreed to last year.",
-   "url": "https://www.politico.com/newsletters/politico-forecast",
-   "published_at": "2026-11-25T22:25:29.000Z",
-   "flagged_for_review": false,
-   "front_exclude": true
   }
  ]
 }
