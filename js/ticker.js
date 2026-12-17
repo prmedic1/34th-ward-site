@@ -1,5 +1,6 @@
 (function () {
-  const DATA_V = '20260708a';
+  const DATA_V = '20261217a';
+  const TODAY_CHI = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Chicago' });
   const REFRESH_MS = 15 * 60 * 1000; // refresh scores, weather, and drive times every 15 minutes
   const header = document.querySelector('.site-header');
   if (!header) return;
@@ -113,7 +114,7 @@
     const news = fetch('data/feed.json?d=' + DATA_V)
       .then((r) => r.json())
       .then((d) => {
-        d.items.slice(0, 3).forEach((it) => {
+        d.items.filter((it) => !it.flagged_for_review && !(it.event_date && it.event_date < TODAY_CHI)).slice(0, 3).forEach((it) => {
           items.push(escapeTicker(it.title));
         });
       })

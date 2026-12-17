@@ -36,7 +36,9 @@ These are JSON snapshots in `data/` that only change when the ingestion pipeline
 ### Daily refresh routine (what the scheduled agent does each morning)
 1. Pull the latest newsletters from Gmail (chicagojustice@gmail.com) and rebuild `feed.json`,
    applying the editorial rules (no Conway spotlight, no stale/expired items, hold person+allegation
-   items for review).
+   items for review). Every event-type item gets an `event_date` (YYYY-MM-DD, last day of the
+   event); `js/app.js`, `js/source.js` and `js/ticker.js` hide it after that date, and
+   `scripts/refresh-news.mjs` / `refresh-newsletters.mjs` delete it.
 2. Rotate the Business Spotlight; refresh Kalshi odds; re-snapshot the happy-hour sheet.
 3. Bump the `?v=`/`?d=` cache tokens if code changed.
 4. `git commit -am "Daily refresh <date>" && git push` → Netlify redeploys automatically.

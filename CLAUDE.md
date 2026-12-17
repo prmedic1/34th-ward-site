@@ -7,6 +7,7 @@
 # The standards
 - Brand: sky blue #14bef1, red #da1933, deep blue #0a5a78, flag-white #f7f9fa, Wrigley-green ticker. NO yellow anywhere. NO em dashes in any site content — use hyphens or commas instead.
 - Everything published must be current and verified: no past-date events, no unverified deals, no stale information. When in doubt, leave it out.
+- Past events come down. Any feed item about an event, pop-up, closure, sign-up or ticket window MUST carry "event_date": "YYYY-MM-DD" (the LAST day it happens) in data/feed.json. The site hides it the day after, and the refresh scripts delete it. Never add an event whose date has already passed, and on every content refresh remove any event item that has passed, including ones without an event_date.
 - A robot commits updates to this site daily, so before pushing changes always run git pull --rebase first (this pulls in the robot's changes so yours don't collide).
 - After deploying, verify with one small file check — not repeated large downloads (that burned through a hosting plan once already).
 - When CSS, JavaScript, or data files change, bump the cache-busting versions (the ?v= numbers on assets and the DATA_V value in the js files) so readers' browsers pick up the change.

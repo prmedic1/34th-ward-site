@@ -11,7 +11,8 @@
    "id": "politico-20261217-inauguration-chicago-celebration",
    "published_at": "2026-12-17T13:02:12Z",
    "title": "Governor adds a Chicago celebration to Jan. 10-15 inauguration week",
-   "summary": "Inauguration week runs Jan. 10-15, with a community service event, an interfaith service and the Jan. 11 swearing-in at the Illinois State Fairgrounds Coliseum in Springfield. A new Chicago celebration on the evening of Jan. 15 will close out the festivities, with proceeds going to Feeding Illinois and the Illinois Governor's Mansion Association. Tickets for the Springfield ceremony go on sale Dec. 18 at ilinauguration27.com."
+   "summary": "Inauguration week runs Jan. 10-15, with a community service event, an interfaith service and the Jan. 11 swearing-in at the Illinois State Fairgrounds Coliseum in Springfield. A new Chicago celebration on the evening of Jan. 15 will close out the festivities, with proceeds going to Feeding Illinois and the Illinois Governor's Mansion Association. Tickets for the Springfield ceremony go on sale Dec. 18 at ilinauguration27.com.",
+   "event_date": "2027-01-15"
   },
   {
    "category": "newsletter",
@@ -23,7 +24,8 @@
    "id": "politico-20261217-jackson-park-rename-comment",
    "published_at": "2026-12-17T13:02:11Z",
    "title": "Public comment open through Jan. 24 on renaming Jackson Park",
-   "summary": "The Chicago Park District has opened a public comment period on dropping Jackson Park's 1881 dedication to President Andrew Jackson, citing his history of enslaving people and forcibly removing Indigenous nations. The proposal would rename the South Side park for the late Rev. Jesse Jackson, and his family issued a statement Wednesday backing the effort. Residents can weigh in until Jan. 24."
+   "summary": "The Chicago Park District has opened a public comment period on dropping Jackson Park's 1881 dedication to President Andrew Jackson, citing his history of enslaving people and forcibly removing Indigenous nations. The proposal would rename the South Side park for the late Rev. Jesse Jackson, and his family issued a statement Wednesday backing the effort. Residents can weigh in until Jan. 24.",
+   "event_date": "2027-01-24"
   },
   {
    "category": "newsletter",
@@ -160,18 +162,6 @@
   },
   {
    "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "flagged_for_review": false,
-   "id": "politico-20261216-johnson-ad-west-loop-townhall",
-   "title": "Mayor's reelection campaign releases new ad; West Loop nurses town hall tonight",
-   "summary": "Mayor Brandon Johnson's reelection campaign released a new ad focused on pushing back against federal immigration enforcement and criticizing billionaires. Johnson is also scheduled to speak at 6:30 p.m. Wednesday, Dec. 16, at a St. Mary's Nurses Union town hall at the Crowne Plaza Chicago in the West Loop.",
-   "published_at": "2026-12-16T13:03:07Z"
-  },
-  {
-   "category": "newsletter",
    "source_id": "axios",
    "source_name": "Axios Chicago",
    "source_type": "email_newsletter",
@@ -288,7 +278,8 @@
    "title": "Chicago mayoral candidate forum set for Jan. 28",
    "summary": "WCPT radio and Columbia College Chicago will co-host a forum for Chicago mayoral candidates on Jan. 28, 2027. The forum comes ahead of the February 2027 municipal election.",
    "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-12-15T13:02:40Z"
+   "published_at": "2026-12-15T13:02:40Z",
+   "event_date": "2027-01-28"
   },
   {
    "category": "business",
@@ -348,7 +339,8 @@
    "id": "igwl-20261214-food-depository-jan-8",
    "published_at": "2026-12-14T13:46:04Z",
    "title": "West Loop Indivisible group plans a Jan. 8 Food Depository volunteer shift and a January book club",
-   "summary": "Indivisible Greater West Loop opens 2027 with a volunteer shift at the Greater Chicago Food Depository on Friday, Jan. 8, from 12:45 to 3:30 p.m., repackaging bulk donations for local families. Its book club will discuss \"The Bluest Eye\" in person on Jan. 13. The group is pausing its weekly newsletter until Jan. 4 and will survey members in the new year on 2027 priorities."
+   "summary": "Indivisible Greater West Loop opens 2027 with a volunteer shift at the Greater Chicago Food Depository on Friday, Jan. 8, from 12:45 to 3:30 p.m., repackaging bulk donations for local families. Its book club will discuss \"The Bluest Eye\" in person on Jan. 13. The group is pausing its weekly newsletter until Jan. 4 and will survey members in the new year on 2027 priorities.",
+   "event_date": "2027-01-13"
   },
   {
    "category": "civic_org",
@@ -465,23 +457,12 @@
    "source_id": "axios",
    "source_name": "Axios Chicago",
    "source_type": "email_newsletter",
-   "title": "Holiday sing-alongs: \"White Christmas\" at the Music Box and \"Songs of Good Cheer\" this weekend",
-   "summary": "The Music Box Theatre's 43rd annual \"White Christmas\" Sing-A-Long, paired with screenings of \"It's a Wonderful Life,\" runs at various times through Dec. 24, with tickets $13 to $20. The 28th annual \"Songs of Good Cheer\" caroling concerts at the Old Town School of Folk Music continue through Sunday, Dec. 13 ($71 to $73), with a portion of proceeds going to the Greater Chicago Food Depository.",
+   "title": "\"White Christmas\" sing-along runs at the Music Box through Dec. 24",
+   "summary": "The Music Box Theatre's 43rd annual \"White Christmas\" Sing-A-Long, paired with screenings of \"It's a Wonderful Life,\" runs at various times through Dec. 24, with tickets $13 to $20.",
    "url": "https://www.axios.com/local/chicago",
    "published_at": "2026-12-10T20:30:57Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "axios-20261210-weekend-holiday-markets",
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "title": "Weekend holiday markets and a free cookie swap around the city",
-   "summary": "Design at 329 in Pilsen hosts more than 20 vendors Saturday and Sunday from noon to 6pm. The TRC Community Marketplace: Holiday Edition, featuring Black-owned businesses, runs Saturday, Dec. 12, from 11am to 4pm at the historic former Wabash YMCA in Bronzeville. Chicago Bake Club's free Holiday Cookie Swap is Sunday, Dec. 13, from 2 to 4:30pm at the Lincoln Park Library branch; bring cookies to share.",
-   "url": "https://www.axios.com/local/chicago",
-   "published_at": "2026-12-10T20:30:56Z",
-   "flagged_for_review": false
+   "flagged_for_review": false,
+   "event_date": "2026-12-24"
   },
   {
    "id": "cbs-20261212-how-a-chicago-photographer-helped-change",
@@ -493,18 +474,6 @@
    "summary": "Photographer Lloyd DeGrane hasn't just chronicled lives of the homeless on Lower Wacker Drive, he has helped change them; one in particular. Mike Ferguson is now a manager at a drug treatment facility. He and DeGrane have been friends for years, but when they met, Ferguson's life was very different.",
    "url": "https://www.cbsnews.com/chicago/video/how-a-chicago-photographer-helped-change-one-homeless-mans-life/",
    "published_at": "2026-12-12T04:22:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261211-jazz-got-me-here-brings-tiny-desk-vibes-",
-   "category": "business",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Jazz Got Me Here Brings Tiny Desk' Vibes To Drip Collective",
-   "summary": "The band founded by saxophonist Kenneth Leftridge Jr. has a monthly residency at the West Loop cafe that's quickly caught on with fans. The next pop-up is Sunday.",
-   "url": "https://blockclubchicago.org/2026/12/11/jazz-got-me-here-brings-tiny-desk-vibes-to-drip-collective/",
-   "published_at": "2026-12-11T14:46:00.000Z",
    "flagged_for_review": false
   },
   {
@@ -541,7 +510,8 @@
    "summary": "Wrigleyville's Western-themed Stolen Saddle has turned into the Santa Baby Bar, with about a dozen decorated photo spots. Holiday cocktails run $19 to $60, with nachos, a giant pretzel and festive sliders on the menu. The pop-up runs through Jan. 3.",
    "url": "https://www.axios.com/local/chicago/2026/12/11/chicago-holiday-pop-up-bars-santa-baby-at-stolen-saddle-",
    "published_at": "2026-12-11T12:28:52Z",
-   "flagged_for_review": false
+   "flagged_for_review": false,
+   "event_date": "2027-01-03"
   },
   {
    "id": "axios-20261211-herb-stone-chinatown",
@@ -625,7 +595,8 @@
    "summary": "Harrison Street is fully closed from Racine to Throop through Jan. 6, 2027, for sewer connection work. Eastbound drivers detour via Ashland, Roosevelt and Racine; westbound drivers via Racine, Roosevelt and Ashland.",
    "url": "https://www.ward34.org/",
    "published_at": "2026-12-10T23:06:52Z",
-   "flagged_for_review": false
+   "flagged_for_review": false,
+   "event_date": "2027-01-06"
   },
   {
    "id": "conway-20261210-winter-wonderland",
@@ -637,19 +608,8 @@
    "summary": "The 12th Police District hosts a free Winter Wonderland community festival on Saturday, Dec. 19, from 11 a.m. to 2 p.m. at the Union Park Gymnasium, 1541 W. Lake St. Expect food, music, games, prizes and a Care Corner for remembering loved ones.",
    "url": "https://www.ward34.org/",
    "published_at": "2026-12-10T23:06:51Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "conway-20261210-santa-old-st-pats",
-   "category": "elected_official",
-   "source_id": "conway",
-   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
-   "source_type": "email_newsletter",
-   "title": "Free photos with Santa from Old St. Pat's on Sunday, Dec. 13",
-   "summary": "The Old St. Pat's Family Advisory Board hosts a free morning with Santa on Sunday, Dec. 13, from 10:30 a.m. to 12:30 p.m. in Room 10 of the FXW School Building, 120 S. Desplaines. Treats and crafts are included, and professional photos are available for purchase.",
-   "url": "https://www.ward34.org/",
-   "published_at": "2026-12-10T23:06:50Z",
-   "flagged_for_review": false
+   "flagged_for_review": false,
+   "event_date": "2026-12-19"
   },
   {
    "id": "conway-20261210-tree-recycling",
@@ -661,7 +621,8 @@
    "summary": "Streets and Sanitation and the Park District will take natural holiday trees Jan. 9-23, 2027, from 7 a.m. to 11 p.m., at 27 sites citywide. The nearest drop-offs are Grant Park (900 S. Columbus) and Sheridan Park (910 S. Aberdeen). Remove all lights, ornaments, stands and bags first.",
    "url": "https://www.ward34.org/",
    "published_at": "2026-12-10T23:06:49Z",
-   "flagged_for_review": false
+   "flagged_for_review": false,
+   "event_date": "2027-01-23"
   },
   {
    "id": "wca-20261211-elizabeth-sidewalk-closure",
@@ -673,18 +634,6 @@
    "summary": "With vertical construction underway on a 33-story tower at 410 N. Elizabeth St., the west-side sidewalk on Elizabeth between Kinzie and Hubbard closes starting the week of Dec. 14. Pedestrians should use the east-side sidewalk.",
    "url": "https://www.wcachicago.org/",
    "published_at": "2026-12-11T12:31:58Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "wca-20261211-artisan-market-morgan-mfg",
-   "category": "business",
-   "source_id": "wca",
-   "source_name": "The WCA Weekly",
-   "source_type": "email_newsletter",
-   "title": "Chicago Artisan Market holds its final holiday market Sunday at Morgan MFG",
-   "summary": "Chicago Artisan Market wraps up the year on Sunday, Dec. 13, at Morgan MFG in Fulton Market, with more than 115 artisans selling food, fashion, home goods and art. WCA readers can use code WCAholiday for two free general admission tickets.",
-   "url": "https://www.wcachicago.org/",
-   "published_at": "2026-12-11T12:31:57Z",
    "flagged_for_review": false
   },
   {
@@ -793,7 +742,8 @@
    "url": "https://flowershop.art/",
    "published_at": "2026-12-10T12:27:23Z",
    "title": "Artist CJ Hendry opens a pop-up in Fulton Market through Dec. 21",
-   "summary": "Australian artist CJ Hendry's pop-up opens today in Fulton Market and runs through Dec. 21, according to Axios Chicago. Details and hours are on the project's Flower Shop site."
+   "summary": "Australian artist CJ Hendry's pop-up opens today in Fulton Market and runs through Dec. 21, according to Axios Chicago. Details and hours are on the project's Flower Shop site.",
+   "event_date": "2026-12-21"
   },
   {
    "category": "newsletter",
@@ -817,7 +767,8 @@
    "url": "https://www.axios.com/local/chicago/2026/12/09/chicago-holly-dolly-honky-tonk-wrigleyville-christmas-bar",
    "published_at": "2026-12-10T12:27:21Z",
    "title": "Dolly Parton-themed holiday pop-up runs at Big Star Wrigleyville through Jan. 4",
-   "summary": "Holly Dolly Honky Tonk at Big Star Wrigleyville, 3640 N. Clark St., serves a glitter-topped Holly Dolly Margarita ($15), a $9 shot-and-Tecate combo and a Sonoran hot dog ($10). It sits across the street from Wrigleyville's Christkindlmarket and runs through Jan. 4."
+   "summary": "Holly Dolly Honky Tonk at Big Star Wrigleyville, 3640 N. Clark St., serves a glitter-topped Holly Dolly Margarita ($15), a $9 shot-and-Tecate combo and a Sonoran hot dog ($10). It sits across the street from Wrigleyville's Christkindlmarket and runs through Jan. 4.",
+   "event_date": "2027-01-04"
   },
   {
    "category": "newsletter",
@@ -949,7 +900,8 @@
    "url": "https://www.axios.com/local/chicago/2026/12/07/chicago-black-dance-conference-festival-2027-harris-theater-tickets",
    "published_at": "2026-12-09T12:27:19Z",
    "title": "World's largest Black dance festival comes to Harris Theater Jan. 20-24",
-   "summary": "The International Association of Blacks in Dance is holding its annual festival and conference in Chicago Jan. 20-24 with the Black Dance Legacy Project and Deeply Rooted Dance Theater. More than 100 companies are expected, including Alvin Ailey American Dance Theater, with Deeply Rooted, Hubbard Street and Muntu performing at Harris Theater. Tickets for the Jan. 20-23 shows start at $77."
+   "summary": "The International Association of Blacks in Dance is holding its annual festival and conference in Chicago Jan. 20-24 with the Black Dance Legacy Project and Deeply Rooted Dance Theater. More than 100 companies are expected, including Alvin Ailey American Dance Theater, with Deeply Rooted, Hubbard Street and Muntu performing at Harris Theater. Tickets for the Jan. 20-23 shows start at $77.",
+   "event_date": "2027-01-24"
   },
   {
    "category": "newsletter",
@@ -1279,30 +1231,6 @@
    "flagged_for_review": false
   },
   {
-   "id": "igwl-20261207-louisiana-runoff-phonebanks",
-   "category": "civic_org",
-   "source_id": "igwl",
-   "source_name": "Indivisible Greater West Loop",
-   "source_type": "email_newsletter",
-   "title": "Virtual phone banks this week for Louisiana's final two House runoffs",
-   "summary": "Louisiana holds runoff elections for its 5th and 6th congressional districts on Saturday, Dec. 12, the last House races of 2026. IGWL is pointing members to virtual phone banks with Indivisible (Dec. 9, 5:30-7:30 PM CT), the DCCC (Dec. 8-11, 5-7 PM CT) and Grassroots Dems (Dec. 9-10, 5-7 PM CT), with more sessions on Dec. 12. No experience is needed and training is provided.",
-   "url": "https://www.indivisiblegwlchi.org",
-   "published_at": "2026-12-07T13:45:59Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "igwl-20261207-2027-planning-book-club",
-   "category": "civic_org",
-   "source_id": "igwl",
-   "source_name": "Indivisible Greater West Loop",
-   "source_type": "email_newsletter",
-   "title": "IGWL starts 2027 planning, with a national strategy launch Dec. 10 and book club Dec. 9",
-   "summary": "Indivisible Greater West Loop is building its 2027 strategy and will survey members in the new year. Indivisible National launches its new Indivisible Guide and strategic plan in a virtual event Thursday, Dec. 10, and the IGWL Book Club meets in person Dec. 9 to discuss its December selection, \"Jesus and John Wayne.\"",
-   "url": "https://www.indivisiblegwlchi.org",
-   "published_at": "2026-12-07T13:45:58Z",
-   "flagged_for_review": false
-  },
-  {
    "id": "blockclub-20261204-undocumented-illinois-students-scramble-",
    "category": "civic_org",
    "source_id": "blockclub",
@@ -1393,18 +1321,6 @@
    "source_type": "email_newsletter",
    "url": "https://www.politico.com/newsletters/illinois-playbook",
    "flagged_for_review": false,
-   "id": "politico-20261204-obama-democracy-forum",
-   "title": "Obama Presidential Center hosts its first Democracy Forum Dec. 9-11",
-   "summary": "The Obama Presidential Center will host its first Democracy Forum Dec. 9-11, themed \"Powering Democracy With Trust.\" Speakers include Gov. JB Pritzker, Utah Gov. Spencer Cox, Pennsylvania Gov. Josh Shapiro, London Mayor Sadiq Khan and U.S. Sen.-elect James Talarico. Sessions will focus on rebuilding trust in democratic institutions and how technology is reshaping work.",
-   "published_at": "2026-12-04T12:58:11Z"
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "flagged_for_review": false,
    "id": "politico-20261204-quinlan-reform-plan",
    "title": "Mayoral candidate William Quinlan releases a City Hall reform plan",
    "summary": "Mayoral candidate William Quinlan released a government reform plan aimed at making City Hall more accountable. It would expand campaign contribution limits for businesses seeking city contracts, add term limits for the mayor and City Council, make council members full-time officials and strengthen the city's independent financial analysis office.",
@@ -1444,7 +1360,8 @@
    "url": "https://www.graystonetavernchicago.com/",
    "title": "Lakeview sports bar turns into a Hanukkah pop-up through Jan. 3",
    "summary": "The Graystone Tavern in Lakeview has become 8 Crazy Nights, a Hanukkah-themed holiday pop-up, through Jan. 3. The menu includes matzo ball soup ($8), latkes topped with brisket ($12) and mini bagels with lox ($14), plus holiday cocktails from $14.",
-   "published_at": "2026-12-04T12:28:40Z"
+   "published_at": "2026-12-04T12:28:40Z",
+   "event_date": "2027-01-03"
   },
   {
    "category": "business",
@@ -1477,46 +1394,10 @@
    "source_type": "email_newsletter",
    "url": "https://www.ward34.org/",
    "flagged_for_review": false,
-   "id": "conway-20261203-canal-street-weekend-closures",
-   "title": "Canal Street closed between Adams and Madison the next two weekends",
-   "summary": "Canal Street will be fully closed between Adams and Madison from Friday, Dec. 4 at 8 p.m. until Monday, Dec. 7 at 5 a.m. for steel removal, with another closure the weekend of Dec. 11. Northbound traffic detours west on Adams, north on Jefferson and back east on Washington. Monroe Street at Canal is local access only, with parking access to 500 W. Monroe kept open.",
-   "published_at": "2026-12-03T20:48:40Z"
-  },
-  {
-   "category": "elected_official",
-   "source_id": "conway",
-   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
-   "source_type": "email_newsletter",
-   "url": "https://www.ward34.org/",
-   "flagged_for_review": false,
-   "id": "conway-20261203-bartelme-tree-menorah-lighting",
-   "title": "Mary Bartelme Park tree and menorah lighting Saturday, Dec. 5",
-   "summary": "The Mary Bartelme Park Advisory Council holds its 16th annual holiday event Saturday, Dec. 5, 3:30-5:30 p.m. at the park, 115 S. Sangamon. The afternoon ends with the lighting of the Christmas tree and menorah.",
-   "published_at": "2026-12-03T20:48:39Z"
-  },
-  {
-   "category": "elected_official",
-   "source_id": "conway",
-   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
-   "source_type": "email_newsletter",
-   "url": "https://www.ward34.org/",
-   "flagged_for_review": false,
    "id": "conway-20261203-nita-ride-safe-app",
    "title": "New Ride Safe app lets transit riders report safety concerns without a call",
    "summary": "The Northern Illinois Transit Authority (NITA) launched its Ride Safe app for reporting safety concerns on any CTA, Metra or Pace train, bus or platform. Reports are routed to the right responders and the app is meant for time-sensitive issues that need a prompt response.",
    "published_at": "2026-12-03T20:48:38Z"
-  },
-  {
-   "category": "elected_official",
-   "source_id": "conway",
-   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
-   "source_type": "email_newsletter",
-   "url": "https://www.ward34.org/",
-   "flagged_for_review": false,
-   "id": "conway-20261203-old-st-pats-santa",
-   "title": "Free photos with Santa at Old St. Pat's on Dec. 13",
-   "summary": "The Old St. Pat's Family Advisory Board hosts a free morning with Santa on Sunday, Dec. 13, 10:30 a.m. to 12:30 p.m. in Room 10 of the FXW School building, 120 S. Desplaines. Families can enjoy treats and crafts and take their own photos, with professional photos available for purchase.",
-   "published_at": "2026-12-03T20:48:37Z"
   },
   {
    "id": "blockclub-20261203-texas-developer-proposes-34-story-apartm",
@@ -1688,42 +1569,6 @@
    "front_exclude": true
   },
   {
-   "id": "wlco-20261202-randolph-row-holiday-stroll",
-   "category": "civic_org",
-   "source_id": "wlco",
-   "source_name": "West Loop Community Organization",
-   "source_type": "email_newsletter",
-   "title": "Randolph Row Holiday Stroll set for Thursday, Dec. 10",
-   "summary": "The annual Randolph Row Holiday Stroll runs Thursday, Dec. 10 from 3 to 8 p.m., with participating West Loop shops offering deals and festive activities. Highlights include $5 slices at Prince St. Pizza, buy-one-get-one doughnuts at Voodoo Doughnut, open bachata and salsa lessons at Latin Rhythms Academy at 5 and 6 p.m., and crafts and snacks at the West Loop Branch library.",
-   "url": "https://www.westloop.org",
-   "published_at": "2026-12-02T21:57:55Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "wlco-20261202-chicago-artisan-market-holiday",
-   "category": "civic_org",
-   "source_id": "wlco",
-   "source_name": "West Loop Community Organization",
-   "source_type": "email_newsletter",
-   "title": "Chicago Artisan Market holiday edition returns Dec. 13 at 401 N. Morgan",
-   "summary": "About 120 Chicago artisans in food, fashion, home goods and art will be at the Chicago Artisan Market holiday market on Sunday, Dec. 13 from 11 a.m. to 5 p.m. at 401 N. Morgan St. WLCO members, friends and family can use the code WLCOholiday online for free tickets.",
-   "url": "https://chicagoartisanmarket.com/tickets/",
-   "published_at": "2026-12-02T21:57:54Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "wlco-20261202-toys-for-tots-fulton",
-   "category": "civic_org",
-   "source_id": "wlco",
-   "source_name": "West Loop Community Organization",
-   "source_type": "email_newsletter",
-   "title": "Toys for Tots drive and free coffee Saturday at 2105 W. Fulton",
-   "summary": "Midwest Performance Cars hosts a holiday party and Toys for Tots drive on Saturday, Dec. 5 from 8 a.m. to noon at 2105 W. Fulton St. Bring a toy and get a free cappuccino, latte or coffee; toys can also be dropped off now at any Midwest Performance Cars location.",
-   "url": "https://www.midwestperformancecars.com",
-   "published_at": "2026-12-02T21:57:53Z",
-   "flagged_for_review": false
-  },
-  {
    "id": "blockclub-20261202-protesters-move-from-broadview-to-downto",
    "category": "civic_org",
    "source_id": "blockclub",
@@ -1794,18 +1639,6 @@
    "summary": "Regular unleaded in the Chicago metro area averages $3.77 a gallon, down more than $1 since October but still 30 cents above the national average. The Shell station at Jackson and Morgan in the West Loop charged $4.49 on Tuesday, 80 cents less than a week earlier. Indiana's gas tax holiday is set to expire Friday night, which would add more than 60 cents a gallon there.",
    "url": "https://www.axios.com/local/chicago/2026/12/01/why-chicago-gas-prices-are-higher-even-as-prices-fall",
    "published_at": "2026-12-02T12:28:50Z"
-  },
-  {
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "flagged_for_review": false,
-   "id": "axios-20261202-nye-navy-pier-free-tickets",
-   "title": "Free tickets out today for Navy Pier's televised New Year's Eve show",
-   "summary": "The Smashing Pumpkins will perform live from Navy Pier as Chicago's part of the ABC New Year's Eve broadcast, hosted locally by Druski. Free tickets, limited to two per person, become available at 10 a.m. today. Doors open at 6 p.m. Dec. 31, with the celebration starting at 7 p.m. at the Crystal Gardens.",
-   "url": "https://www.axios.com/local/chicago/2026/12/01/chicago-new-years-eve-2026-smashing-pumpkins-navy-pier-free-tickets-abc",
-   "published_at": "2026-12-02T12:28:49Z"
   },
   {
    "id": "cbs-20261202-gun-owner-worries-his-weapons-stolen-fro",
@@ -1939,18 +1772,6 @@
    "summary": "Henry Cai’s new flagship location at From Here On features customer favorites like his triple-pork fried rice, salt-and-pepper fried chicken sandwich and Pocket Donuts.",
    "url": "https://blockclubchicago.org/2026/11/30/mon-3-little-pigs-has-new-home-in-old-post-office-food-hall/",
    "published_at": "2026-11-30T14:45:59.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "igwl-20261130-giving-tuesday-louisiana-phonebanks",
-   "category": "civic_org",
-   "source_id": "igwl",
-   "source_name": "Indivisible Greater West Loop",
-   "source_type": "email_newsletter",
-   "title": "West Loop Indivisible group asks for Giving Tuesday support and runoff phone bank volunteers",
-   "summary": "Indivisible Greater West Loop, an all-volunteer group, is asking supporters to consider a Giving Tuesday donation to cover event, printing and communications costs. It is also promoting virtual phone banks for Louisiana's Dec. 12 congressional runoffs, with DCCC shifts Dec. 1-5 and 8-12 and Grassroots Dems sessions on Dec. 2, 3, 9 and 10 (5-7 p.m. CT) and Dec. 5 and 12 (11 a.m.-1 p.m. CT). Its book club meets in person Dec. 9 to discuss \"Jesus and John Wayne.\"",
-   "url": "https://www.indivisiblegwlchi.org",
-   "published_at": "2026-11-30T13:46:08Z",
    "flagged_for_review": false
   },
   {

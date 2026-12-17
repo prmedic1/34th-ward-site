@@ -133,9 +133,10 @@ Rules:
 - Skip an item only if: it names a specific person tied to an allegation, arrest, lawsuit, or accusation; or it is an event whose date is before ${today}; or it is pure administrative filler.
 - Do not center coverage on Ald. Bill Conway personally; report the community impact.
 - Do not output two items about the same event.
+- If an item is an event, a pop-up, a road or sidewalk closure, a sign-up or ticket window, or anything else that ends on a known date, set "event_date" to the LAST date it happens, as YYYY-MM-DD (use the year that makes the date upcoming relative to ${today}). The site hides the item automatically after that date. Use "" for ordinary news with no end date.
 
 Write the real headline and summary you compose; do NOT copy these field names or placeholders. Return ONLY a JSON object of exactly this shape and nothing else:
-{"items":[{"category":"business","title":"...","summary":"..."}]}
+{"items":[{"category":"business","title":"...","summary":"...","event_date":""}]}
 category must be one of: elected_official, business, civic_org, religious_org, newsletter. If you have no real story to report for this newsletter, return {"items":[]}.
 
 NEWSLETTER TEXT:
@@ -297,6 +298,18 @@ async function callGroq(model, system, user) {
   return JSON.parse(jsonStr);
 }
 
+// Owner rule: never show an event after it has happened. Any feed item can
+// carry "event_date" (YYYY-MM-DD, the LAST day of the event, closure or
+// deadline). Once that date is behind us in Chicago time, the item is dropped.
+function prunePastEvents(feed) {
+  const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Chicago' });
+  const before = (feed.items || []).length;
+  feed.items = (feed.items || []).filter((it) => !(it.event_date && it.event_date < today));
+  const removed = before - feed.items.length;
+  if (removed) console.log(`Removed ${removed} past event item(s).`);
+  return removed;
+}
+
 async function main() {
   if (!APP_PW) {
     console.log('Newsletter refresh skipped: set the GMAIL_APP_PASSWORD repo secret to enable it.');
@@ -346,6 +359,11 @@ async function main() {
       continue;
     }
     const dateStr = (emailBySource[it.source_id] || {}).date || new Date().toISOString();
+    const eventDate = /^\d{4}-\d{2}-\d{2}$/.test(String(it.event_date || '').trim()) ? String(it.event_date).trim() : '';
+    if (eventDate && eventDate < new Date().toLocaleDateString('en-CA', { timeZone: 'America/Chicago' })) {
+      console.log('Skipped past event: ' + JSON.stringify(_t).slice(0, 70));
+      continue;
+    }
     const id = `${it.source_id}-${dateStr.slice(0, 10).replace(/-/g, '')}-${slug(it.title)}`;
     const tk = it.source_id + '|' + it.title.toLowerCase();
     if (existingIds.has(id) || existingTK.has(tk)) continue;
@@ -360,12 +378,14 @@ async function main() {
       summary: it.summary,
       url: src.url,
       published_at: dateStr,
+      ...(eventDate ? { event_date: eventDate } : {}),
       flagged_for_review: false
     });
     added++;
   }
 
-  if (added) {
+  const pruned = prunePastEvents(feed);
+  if (added || pruned) {
     feed.items = fresh.concat(feed.items || []);
     if (feed.items.length > 80) {
       const old = Date.now() - 21 * 24 * 3600 * 1000;

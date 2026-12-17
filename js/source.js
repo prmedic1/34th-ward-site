@@ -1,4 +1,8 @@
-const DATA_V = '20260707a';
+const DATA_V = '20261217a';
+// Owner rule: hide any event item once its event_date (last day, YYYY-MM-DD) has passed in Chicago.
+const TODAY_CHI = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Chicago' });
+const notPastEvent = (it) => !(it && it.event_date && it.event_date < TODAY_CHI);
+
 
 document.getElementById('year').textContent = new Date().getFullYear();
 
@@ -30,7 +34,7 @@ Promise.all([
       ${editor}`;
 
     const items = feedData.items
-      .filter((it) => it.source_id === SID && !it.flagged_for_review)
+      .filter((it) => it.source_id === SID && !it.flagged_for_review && notPastEvent(it))
       .sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
 
     document.getElementById('section-empty').hidden = items.length > 0;

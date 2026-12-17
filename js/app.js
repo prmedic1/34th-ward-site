@@ -1,4 +1,8 @@
-const DATA_V = '20261021c';
+const DATA_V = '20261217a';
+// Owner rule: hide any event item once its event_date (last day, YYYY-MM-DD) has passed in Chicago.
+const TODAY_CHI = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Chicago' });
+const notPastEvent = (it) => !(it && it.event_date && it.event_date < TODAY_CHI);
+
 // Daily-refreshed data must revalidate on every load, so the morning update
 // shows right away instead of a returning browser serving yesterday's copy.
 const NOCACHE = { cache: 'no-cache' };
@@ -165,7 +169,7 @@ Promise.all([
     // Don't repeat the pinned Top Story down in the front page.
     const topStory = featData && featData.current;
     const excludeRe = topStory && topStory.exclude_kw ? new RegExp(topStory.exclude_kw, 'i') : null;
-    const items = feedData.items.sort(
+    const items = feedData.items.filter(notPastEvent).sort(
       (a, b) => new Date(b.published_at) - new Date(a.published_at)
     );
     document.getElementById('last-updated-time').textContent = new Date(

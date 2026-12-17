@@ -175,6 +175,18 @@ async function fetchFeed(feed) {
   }
 }
 
+// Owner rule: never show an event after it has happened. Any feed item can
+// carry "event_date" (YYYY-MM-DD, the LAST day of the event, closure or
+// deadline). Once that date is behind us in Chicago time, the item is dropped.
+function prunePastEvents(feed) {
+  const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Chicago' });
+  const before = (feed.items || []).length;
+  feed.items = (feed.items || []).filter((it) => !(it.event_date && it.event_date < today));
+  const removed = before - feed.items.length;
+  if (removed) console.log(`Removed ${removed} past event item(s).`);
+  return removed;
+}
+
 async function main() {
   const feedPath = join(ROOT, 'data', 'feed.json');
   const spotPath = join(ROOT, 'data', 'spotlight.json');
@@ -238,6 +250,7 @@ async function main() {
       feed.items = feed.items.filter((it, i) => i < 45 || new Date(it.published_at).getTime() > old);
     }
   }
+  prunePastEvents(feed);
   // Always refresh the timestamp so the site's "Last updated" reflects that
   // the site ran today, even on a quiet day with no brand-new stories.
   feed.generated_at = new Date().toISOString();
