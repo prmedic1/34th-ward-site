@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-17T18:48:51.661Z",
+ "generated_at": "2026-12-18T14:00:33.930Z",
  "items": [
+  {
+   "id": "cbs-20261218-construction-to-close-3-cta-stations-in-",
+   "category": "business",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "Construction to close 3 CTA stations in the Loop this weekend",
+   "summary": "Three Loop 'L' stations will be closed for part of the weekend as work continues to rebuild the CTA's State/Lake stop.",
+   "url": "https://www.cbsnews.com/chicago/video/construction-to-close-3-cta-stations-in-the-loop-this-weekend/",
+   "published_at": "2026-12-18T00:20:00.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261217-first-immanuel-church-where-martin-luthe",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "First Immanuel Church, Where Martin Luther King Spoke 60 Years Ago, Now A Chicago Landmark",
+   "summary": "Among the first churches in its denomination to embrace racial integration, the Near West Side congregation continues to serve the neighborhood it committed to decades ago.",
+   "url": "https://blockclubchicago.org/2026/12/17/first-immanuel-church-where-martin-luther-king-spoke-60-years-ago-now-a-chicago-landmark/",
+   "published_at": "2026-12-17T13:31:00.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261218-40-ways-to-celebrate-the-new-year-in-chi",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "40+ Ways To Celebrate The New Year in Chicago: Parties, Fine Dining, Music And Family Fun",
+   "summary": "Celebrate the new year with glamorous parties, decadent dining experiences, daytime family fests, fun brunches and more citywide.",
+   "url": "https://blockclubchicago.org/2026/12/18/40-ways-to-celebrate-the-new-year-in-chicago-parties-fine-dining-music-and-family-fun/",
+   "published_at": "2026-12-18T13:29:00.000Z",
+   "flagged_for_review": false
+  },
   {
    "category": "newsletter",
    "source_id": "politico",
