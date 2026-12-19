@@ -1,6 +1,58 @@
 {
- "generated_at": "2026-12-19T18:03:28.316Z",
+ "generated_at": "2026-12-19T18:58:34.855Z",
  "items": [
+  {
+   "category": "elected_official",
+   "source_id": "conway",
+   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
+   "source_type": "email_newsletter",
+   "url": "https://www.ward34.org/",
+   "flagged_for_review": false,
+   "id": "conway-20261218-canal-night-closures",
+   "title": "Canal Street closed overnight between Adams and Monroe Dec. 21-23",
+   "summary": "Canal Street between Adams and Monroe will close from 8 p.m. to 5 a.m. on Monday, Tuesday and Wednesday, Dec. 21-23, so crews can televise storm catch basins in the northbound lane. Traffic reopens by 5 a.m. each day, eastbound Adams and westbound Monroe stay open, and the west sidewalk remains open.",
+   "published_at": "2026-12-18T18:22:42Z",
+   "event_date": "2026-12-23"
+  },
+  {
+   "category": "elected_official",
+   "source_id": "conway",
+   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
+   "source_type": "email_newsletter",
+   "url": "https://www.ward34.org/",
+   "flagged_for_review": false,
+   "id": "conway-20261218-holiday-garbage-schedule",
+   "title": "No city garbage or recycling pickup on Dec. 25 or Jan. 1",
+   "summary": "There will be no city-collected garbage or recycling on Christmas Day or New Year's Day. Residents with Friday pickup should keep their carts accessible all week. The 34th Ward office is closed Dec. 24, 25 and 31 and Jan. 1.",
+   "published_at": "2026-12-18T18:22:41Z",
+   "event_date": "2027-01-01"
+  },
+  {
+   "category": "elected_official",
+   "source_id": "conway",
+   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
+   "source_type": "email_newsletter",
+   "url": "https://www.ward34.org/",
+   "flagged_for_review": false,
+   "id": "conway-20261218-12th-district-toy-drive",
+   "title": "12th District police collecting toys through Dec. 23",
+   "summary": "The Chicago Police 12th District station at 1412 S. Blue Island is accepting new toy donations for its Christmas Toy Drive through Wednesday, Dec. 23. The toys go to children in the community who need them most.",
+   "published_at": "2026-12-18T18:22:40Z",
+   "event_date": "2026-12-23"
+  },
+  {
+   "category": "elected_official",
+   "source_id": "conway",
+   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
+   "source_type": "email_newsletter",
+   "url": "https://www.ward34.org/",
+   "flagged_for_review": false,
+   "id": "conway-20261218-malcolm-x-kwanzaa",
+   "title": "Malcolm X College hosts seven-day Kwanzaa celebration Dec. 26-Jan. 1",
+   "summary": "Malcolm X College, 1900 W. Jackson, holds its annual Seven-Day Kwanzaa Celebration from Dec. 26 through Jan. 1. This year's theme is Building and Sustaining Community, One Principle at a Time, with each day exploring one of the Nguzo Saba (Seven Principles) through cultural programs, education and community events.",
+   "published_at": "2026-12-18T18:22:39Z",
+   "event_date": "2027-01-01"
+  },
   {
    "id": "abc7-20261219-temporary-elevated-cta-station-closures-",
    "category": "civic_org",
