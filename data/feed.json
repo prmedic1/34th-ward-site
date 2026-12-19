@@ -1,6 +1,18 @@
 {
- "generated_at": "2026-12-18T18:37:17.172Z",
+ "generated_at": "2026-12-19T14:00:24.087Z",
  "items": [
+  {
+   "id": "abc7-20261219-temporary-elevated-cta-station-closures-",
+   "category": "civic_org",
+   "source_id": "abc7",
+   "source_name": "ABC7 Chicago",
+   "source_type": "web_feed",
+   "title": "Temporary elevated CTA station closures will affect Loop train service this weekend",
+   "summary": "Temporary closures will affect elevated CTA service in the Loop this weekend.",
+   "url": "https://abc7chicago.com/post/temporary-elevated-cta-station-closures-affect-orange-green-pink-brown-line-train-service-downtown-chicago-weekend/20176912/",
+   "published_at": "2026-12-19T14:00:24.078Z",
+   "flagged_for_review": false
+  },
   {
    "id": "blockclub-20261218-tis-the-season-for-holiday-markets-and-l",
    "category": "civic_org",

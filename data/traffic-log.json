@@ -1418,5 +1418,16 @@
   "ayala_total": 70,
   "ayala_views": 0,
   "verdict": "bad"
+ },
+ {
+  "date": "2026-12-19",
+  "total": 2536,
+  "visitors": 1531,
+  "views": 6,
+  "article_total": 497,
+  "article_views": 0,
+  "ayala_total": 70,
+  "ayala_views": 0,
+  "verdict": "usual"
  }
 ]
