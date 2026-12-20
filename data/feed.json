@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-19T18:58:34.855Z",
+ "generated_at": "2026-12-20T14:00:27.678Z",
  "items": [
+  {
+   "id": "abc7-20261220-car-keys-stolen-from-valet-podium-at-sou",
+   "category": "business",
+   "source_id": "abc7",
+   "source_name": "ABC7 Chicago",
+   "source_type": "web_feed",
+   "title": "Car keys stolen from valet podium at South Loop restaurant, customer says",
+   "summary": "A customer told ABC7 he is frustrated after it appeared 15 people had their car keys stolen from the valet podium at a South Loop restaurant.",
+   "url": "https://abc7chicago.com/post/chicago-crime-car-keys-stolen-valet-podium-southern-restaurant-wabash-cullerton-south-loop-customer-says/20180371/",
+   "published_at": "2026-12-20T14:00:27.663Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "cbs-20261220-thieves-steal-valet-podium-with-customer",
+   "category": "business",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "Thieves steal valet podium with customers' keys inside from South Loop restaurant",
+   "summary": "Chicago police said the entire valet podium was stolen. Sources told CBS News Chicago that at least 14 keys were stored inside.",
+   "url": "https://www.cbsnews.com/chicago/news/car-keys-stolen-southern-chicago-south-loop/",
+   "published_at": "2026-12-20T06:01:41.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "cbs-20261220-thieves-steal-valet-post-with-customers-",
+   "category": "business",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "Thieves steal valet post with customers’ keys inside at South Loop restaurant",
+   "summary": "Sources told CBS News Chicago that at least 14 keys were inside the podium when thieves stole it from Southern Chicago in the South Loop on Friday night.",
+   "url": "https://www.cbsnews.com/chicago/video/thieves-steal-valet-post-with-customers-keys-inside-at-south-loop-restaurant/",
+   "published_at": "2026-12-20T05:46:00.000Z",
+   "flagged_for_review": false
+  },
   {
    "category": "elected_official",
    "source_id": "conway",
@@ -854,19 +890,6 @@
    "published_at": "2026-12-10T23:06:52Z",
    "flagged_for_review": false,
    "event_date": "2027-01-06"
-  },
-  {
-   "id": "conway-20261210-winter-wonderland",
-   "category": "elected_official",
-   "source_id": "conway",
-   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
-   "source_type": "email_newsletter",
-   "title": "12th District Winter Wonderland at Union Park Gymnasium Dec. 19",
-   "summary": "The 12th Police District hosts a free Winter Wonderland community festival on Saturday, Dec. 19, from 11 a.m. to 2 p.m. at the Union Park Gymnasium, 1541 W. Lake St. Expect food, music, games, prizes and a Care Corner for remembering loved ones.",
-   "url": "https://www.ward34.org/",
-   "published_at": "2026-12-10T23:06:51Z",
-   "flagged_for_review": false,
-   "event_date": "2026-12-19"
   },
   {
    "id": "conway-20261210-tree-recycling",
