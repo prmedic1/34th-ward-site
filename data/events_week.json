@@ -3,7 +3,6 @@
  "updated_at": "2026-12-20",
  "shows": [
   {"title":"Brooklyn Britches & The Whispers","venue":"Tiny Tapp & Cafe","cat":"riverwalk","date":"2026-09-27","time":"5:00 PM","address":"55 W. Riverwalk South, the Loop","note":"Free live music","local":true,"url":"https://www.tinytapp.com/live-music"},
-  {"title":"Fox Crossing Stringband Holiday Bluegrass Brunch","venue":"City Winery Chicago","cat":"concert","date":"2026-12-20","time":"12:00 PM","address":"1200 W. Randolph St, West Loop","local":true,"url":"https://city-winery-gy5d.vivenushop.dev/event/fox-crossing-stringband-holiday-bluegrass-brunch-j4v7lg"},
   {"title":"DL Hughley","venue":"City Winery Chicago","cat":"concert","date":"2026-12-20","time":"5:00 PM","address":"1200 W. Randolph St, West Loop","local":true,"url":"https://city-winery-gy5d.vivenushop.dev/event/dl-hughley-uhdekb"},
   {"title":"Mariachi Herencia De México - A Mariachi Christmas","venue":"Thalia Hall","cat":"concert","date":"2026-12-20","time":"7:00 PM","address":"1807 S. Allport St, Pilsen","local":false,"url":"https://www.ticketweb.com/event/mariachi-herencia-de-mxico-thalia-hall-tickets/15024723"},
   {"title":"Relix Presents: An Intimate Evening with Moe.","venue":"Garcia's Chicago","cat":"concert","date":"2026-12-20","time":"7:00 PM","address":"1001 W. Washington Blvd, West Loop","local":true,"url":"https://www.ticketmaster.com/relix-presents-an-intimate-evening-with-chicago-illinois-12-20-2026/event/0400652A14A0AE31"},
@@ -42,6 +41,7 @@
   {"title":"CusCampbell","venue":"City Winery Chicago","cat":"concert","date":"2027-01-09","time":"6:00 PM","address":"1200 W. Randolph St, West Loop","local":true,"url":"https://city-winery-gy5d.vivenushop.dev/event/cuscampbell-zxsnsb"},
   {"title":"Marcello Hernández","venue":"The Chicago Theatre","cat":"concert","date":"2027-01-09","time":"7:00 PM","address":"175 N. State St, the Loop","local":false,"url":"https://www.ticketmaster.com/marcello-hernandez-chicago-illinois-01-09-2027/event/070065749A9D41FD"},
   {"title":"Terrapin Flyer","venue":"Garcia's Chicago","cat":"concert","date":"2027-01-09","time":"8:00 PM","address":"1001 W. Washington Blvd, West Loop","local":true,"url":"https://www.ticketmaster.com/terrapin-flyer-chicago-illinois-01-09-2027/event/040065799AB638B2"},
+  {"title":"Vintage House Chicago","venue":"Thalia Hall","cat":"concert","date":"2027-01-10","time":"12:00 PM","address":"1807 S. Allport St, Pilsen","local":false,"url":"https://www.ticketweb.com/event/vintage-house-chicago-thalia-hall-tickets/15103673"},
   {"title":"Karaoke Storytellers","venue":"City Winery Chicago","cat":"concert","date":"2027-01-10","time":"7:00 PM","address":"1200 W. Randolph St, West Loop","local":true,"url":"https://city-winery-gy5d.vivenushop.dev/event/karaoke-storytellers-aa60c5"}
  ]
 }
