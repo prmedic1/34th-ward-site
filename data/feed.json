@@ -1,6 +1,18 @@
 {
- "generated_at": "2026-12-21T15:58:16.920Z",
+ "generated_at": "2026-12-21T21:56:01.857Z",
  "items": [
+  {
+   "id": "blockclub-20261221-revolution-s-snow-crusher-joins-chicago-",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "Revolution’s Snow Crusher Joins Chicago’s Delicious Winter Beer Lineup",
+   "summary": "The hazy pale ale is a bright take on cold-weather seasonal beers, which in Chicago can include everything from spiced ales to huge malt liquors and toasty lagers.",
+   "url": "https://blockclubchicago.org/2026/12/21/revolutions-snow-crusher-joins-chicagos-delicious-winter-beer-lineup/",
+   "published_at": "2026-12-21T14:30:00.000Z",
+   "flagged_for_review": false
+  },
   {
    "id": "axios-20261221-mayoral-ballot-unsettled",
    "category": "newsletter",
