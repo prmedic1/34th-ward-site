@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-21T14:00:31.268Z",
+ "generated_at": "2026-12-21T15:58:16.920Z",
  "items": [
+  {
+   "id": "axios-20261221-mayoral-ballot-unsettled",
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "title": "Chicago's mayoral ballot is still unsettled a month before early voting",
+   "summary": "With 109 objection cases filed, the Chicago Board of Elections is still working through candidate challenges, and its hearing schedule already runs through Dec. 31. The board normally certifies the municipal ballot 68 days before the election, which would have been Dec. 17, but state law allows changes while objections are pending. Voters may not know the full field for the Feb. 23 election until a few weeks before early voting starts.",
+   "url": "https://www.axios.com/local/chicago/2026/12/21/chicago-ballot-2027-election-mayor-candidate",
+   "published_at": "2026-12-21T12:28:42Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "axios-20261221-holiday-travel-ohare",
+   "category": "newsletter",
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "source_type": "email_newsletter",
+   "title": "O'Hare braces for its busiest year-end holiday travel season",
+   "summary": "The Chicago Department of Aviation expects more than 5.3 million passengers at O'Hare and Midway through Jan. 4, about 4.5 million of them at O'Hare. AAA forecasts 108.4 million Americans on road trips from Wednesday through Jan. 3, with Wednesday among the worst traffic days. Regular gas averaged $3.78 a gallon in Cook County as of Friday, and travelers are urged to book airport parking early or take the Blue Line.",
+   "url": "https://www.axios.com/local/chicago",
+   "published_at": "2026-12-21T12:28:41Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "wca-20261220-pizzeria-gabbo-open",
+   "category": "business",
+   "source_id": "wca",
+   "source_name": "The WCA Weekly",
+   "source_type": "email_newsletter",
+   "title": "Pizzeria Gabbo opens in Fulton Market with Chicago thin and New York crispy pies",
+   "summary": "Pizzeria Gabbo, a new neighborhood pizzeria and bar in Fulton Market, serves two styles of pizza: Chicago Thin & Crispy and a crispier take on New York style. Weekday lunch starts at 11 a.m. with antipasti, salads, pastas and soft serve gelato. A Cranberry Spiced Spritz is on the menu for the holiday season.",
+   "url": "https://www.wcachicago.org",
+   "published_at": "2026-12-20T21:00:54Z",
+   "flagged_for_review": false
+  },
   {
    "id": "blockclub-20261221-miles-tavern-the-highly-anticipated-foll",
    "category": "business",
@@ -2064,18 +2100,6 @@
    "summary": "David Lisnard, the 57-year-old mayor of Cannes, has climbed into third place in French presidential polling behind Marine Le Pen and Jean-Luc Melenchon, less than five months before the vote. He is running on a sharply free-market platform, including cutting 400,000 civil service jobs and at least 200 billion euros in public spending. Separately, French President Emmanuel Macron told POLITICO that Donald Trump should not interfere in next year's French election.",
    "url": "https://www.politico.com/newsletters/politico-forecast",
    "published_at": "2026-11-30T22:32:38Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261130-3-little-pigs-has-new-home-in-old-post-o",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "3 Little Pigs Has New Home In Old Post Office Food Hall",
-   "summary": "Henry Cai’s new flagship location at From Here On features customer favorites like his triple-pork fried rice, salt-and-pepper fried chicken sandwich and Pocket Donuts.",
-   "url": "https://blockclubchicago.org/2026/11/30/mon-3-little-pigs-has-new-home-in-old-post-office-food-hall/",
-   "published_at": "2026-11-30T14:45:59.000Z",
    "flagged_for_review": false
   }
  ]
