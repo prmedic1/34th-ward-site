@@ -1,6 +1,18 @@
 {
- "generated_at": "2026-12-22T14:09:05.322Z",
+ "generated_at": "2026-12-22T20:11:07.524Z",
  "items": [
+  {
+   "id": "blockclub-20261222-council-bloc-revises-alternative-budget-",
+   "category": "elected_official",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "Council Bloc Revises Alternative Budget That Mayor Said Could Have Forced Library Closures",
+   "summary": "The original proposal from the group that calls itself the Budget Accountability Coalition garnered swift condemnation from progressive alderpeople and the union representing librarians.",
+   "url": "https://blockclubchicago.org/2026/12/22/18-library-branches-would-close-under-council-budget-plan-commissioner-warns/",
+   "published_at": "2026-12-22T17:21:45.000Z",
+   "flagged_for_review": false
+  },
   {
    "category": "newsletter",
    "source_type": "email_newsletter",
@@ -2099,18 +2111,6 @@
    "summary": "The U.S. Supreme Court hears arguments Wednesday on whether the Second Amendment protects the right to own AR-15-style rifles, in challenges to bans in Connecticut and Cook County. Eleven states have their own assault weapons bans after the federal ban lapsed in 2004. Gun-rights advocates argue the rifles are too common to be considered \"unusual\" weapons that can be banned.",
    "url": "https://www.politico.com/newsletters/politico-forecast",
    "published_at": "2026-12-01T23:09:07Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261201-the-incredible-story-of-chicago-s-1st-ch",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "The Incredible Story Of Chicago’s 1st Christmas Tree Lighting",
-   "summary": "A sunken Christmas Tree Ship, a determined widow and a city united made for a legendary start to Chicago's beloved annual tradition.",
-   "url": "https://blockclubchicago.org/2026/12/01/the-incredible-story-of-chicagos-1st-christmas-tree-lighting/",
-   "published_at": "2026-12-01T14:43:06.000Z",
    "flagged_for_review": false
   }
  ]
