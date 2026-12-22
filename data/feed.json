@@ -1,6 +1,91 @@
 {
- "generated_at": "2026-12-22T14:00:27.589Z",
+ "generated_at": "2026-12-22T14:09:05.322Z",
  "items": [
+  {
+   "category": "newsletter",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "id": "axios-20261222-holiday-illness",
+   "title": "Doctors urge sick guests to skip holiday gatherings as flu and respiratory illness rise",
+   "summary": "With flu and other respiratory illnesses increasing in Illinois, UChicago Medicine infectious disease specialist Emily Landon advises retesting 48 hours after a negative home COVID test, since a single test misses more than 20% of cases. She also says to avoid contact with babies under 6 months if you suspect RSV or a cold, and not to cook for others with a stomach illness. New guidance suggests people born from the 1960s through the 1980s may need a second MMR dose as measles cases approach from Wisconsin and Northwest Indiana.",
+   "url": "https://www.axios.com/local/chicago/2026/12/21/navigating-illness-and-holiday-gatherings-in-2026",
+   "published_at": "2026-12-22T12:27:26Z"
+  },
+  {
+   "category": "newsletter",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "id": "axios-20261222-alders-budget-cuts",
+   "title": "Group of alders proposes $100 million in budget cuts and faster bus and bike lane ticketing",
+   "summary": "A group of City Council members opposed to the mayor's budget plan is proposing $100 million in cuts to help close the deficit. The plan also speeds up a program that tickets drivers parked in bus and bike lanes. Axios cited Chicago Tribune reporting.",
+   "url": "https://www.chicagotribune.com/2026/12/21/aldermen-ticketing-motorists/",
+   "published_at": "2026-12-22T12:27:25Z"
+  },
+  {
+   "category": "newsletter",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "id": "axios-20261222-slop-score-app",
+   "title": "Slop Score app rates how local Chicago businesses really are",
+   "summary": "Slop Score, launched in July by Bucktown resident Dan Engels and his friend Connor Miller, lets users look up a business, from coffee shops to veterinarians, and see a 1-10 score for the strength of its local ties. Scores run from slop (1-3, no local ties) to mixed (4-7) to solid (8-10). The app was inspired in part by the wave of East Coast bagel chains that arrived in Chicago this year.",
+   "url": "https://www.axios.com/local/chicago/2026/12/21/chicago-slopscore-app-shop-local-independent-businesses-bagel-chains",
+   "published_at": "2026-12-22T12:27:24Z"
+  },
+  {
+   "category": "civic_org",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "source_id": "wlco",
+   "source_name": "West Loop Community Organization",
+   "url": "https://www.chicago.gov/city/en/sites/chicago-recycles/home/holiday-tree-recycling.html",
+   "id": "wlco-20261221-holiday-tree-recycling",
+   "title": "Holiday tree recycling runs Jan. 9-23 at Sheridan Park and Grant Park",
+   "summary": "Chicago residents can drop off natural holiday trees from Jan. 9 to 23, 2027, 7 a.m. to 11 p.m., and the trees will be turned into mulch for residents and parks. The nearest drop-off sites to the 34th Ward are Sheridan Park, 910 S. Aberdeen St., and Grant Park, 900 S. Columbus Dr. Remove all decorations and lights first.",
+   "published_at": "2026-12-21T20:41:57Z"
+  },
+  {
+   "category": "civic_org",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "source_id": "wlco",
+   "source_name": "West Loop Community Organization",
+   "url": "https://www.westloop.org/",
+   "id": "wlco-20261221-jan13-development-meeting",
+   "title": "Save the date: Jan. 13 community development meeting on four new projects",
+   "summary": "WLCO will hold an in-person community development meeting on Jan. 13, where four new projects coming to the 27th Ward will be presented. More details are to come. WLCO is also recruiting for its Young Professionals Committee and bringing back its Clean & Green community clean-up days in 2027, with a sign-up form on its site.",
+   "published_at": "2026-12-21T20:41:56Z"
+  },
+  {
+   "category": "civic_org",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "source_id": "wlco",
+   "source_name": "West Loop Community Organization",
+   "url": "https://victoryandvicechicago.com/naughty-and-vice",
+   "id": "wlco-20261221-naughty-and-vice",
+   "title": "Victory & Vice turns into holiday pop-up Naughty & Vice, with a Christmas Day Bears watch party",
+   "summary": "West Loop bar Victory & Vice has become Naughty & Vice, a 4,000-square-foot holiday space with thousands of ornaments and a holiday bar, running through Jan. 5. On Friday, Dec. 25, it hosts a Bears vs. Packers watch party, with doors at 11 a.m. and kickoff at noon.",
+   "published_at": "2026-12-21T20:41:55Z"
+  },
+  {
+   "category": "newsletter",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "front_exclude": true,
+   "id": "politico-20261221-forecast-eisenkot-trump",
+   "title": "Israel's new prime minister meets Trump at Mar-a-Lago",
+   "summary": "POLITICO Forecast previews Israeli Prime Minister Gadi Eisenkot's Tuesday meeting with President Trump at Mar-a-Lago, as he works to repair Israel's standing in Washington while leading a fragile minority government. The newsletter also looks at liberal leaders in the U.S., U.K. and Canada adopting a tougher tone on immigration, and the open U.S. ambassador to the U.N. post as Mike Waltz moves to White House press secretary on Jan. 1.",
+   "url": "https://www.politico.com/newsletters/politico-forecast",
+   "published_at": "2026-12-21T21:48:11Z"
+  },
   {
    "id": "blockclub-20261221-revolution-s-snow-crusher-joins-chicago-",
    "category": "civic_org",
@@ -2026,79 +2111,6 @@
    "summary": "A sunken Christmas Tree Ship, a determined widow and a city united made for a legendary start to Chicago's beloved annual tradition.",
    "url": "https://blockclubchicago.org/2026/12/01/the-incredible-story-of-chicagos-1st-christmas-tree-lighting/",
    "published_at": "2026-12-01T14:43:06.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261201-power-act-labor-sticking-point",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Data center bill may stall in veto session as labor pushes back",
-   "summary": "The proposed POWER Act (Protecting Our Water, Energy and Ratepayers) would bar data centers from shifting the cost of their heavy electricity use onto household utility customers and add water-use reporting and payment rules. After about 10 days of near-daily talks among the governor's office, labor and environmental groups, union demands have become a sticking point, and the bill may not pass before the veto session ends Thursday. Labor cites a report projecting more than 120,000 data center jobs in Illinois over the next decade, while supporters warn of higher energy bills for millions.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-12-01T13:01:24Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261201-mayors-race-union-endorsement",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Hospitality workers union endorses Giannoulias in mayor's race",
-   "summary": "UNITE HERE Local 1, which represents hotel, restaurant, airport, stadium and convention workers across the Chicago area, has endorsed Alexi Giannoulias for mayor, and the Chicago Federation of Labor is expected to follow, according to Crain's. Separately, candidate Joe Holberg has a fundraiser scheduled today.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-12-01T13:01:23Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "axios-20261201-hiv-diagnoses-hispanic-risk",
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "title": "New HIV diagnoses fall in Chicago, but risk stays high for Hispanic residents",
-   "summary": "Preliminary Chicago Department of Public Health data shows 504 new HIV diagnoses in 2025, down from 818 the year before. In 2024, Hispanic residents accounted for the largest share of cases (49.8%), a 26.7% increase from 2023. Providers say federal funding uncertainty and fear of immigration enforcement may keep some people from getting tested or treated.",
-   "url": "https://www.axios.com/local/chicago/2026/12/01/chicago-hiv-diagnoses-2025-latino-prep-prevention-funding",
-   "published_at": "2026-12-01T12:27:21Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "axios-20261201-medicaid-work-rules-delayed",
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "title": "Illinois delays Medicaid work requirements by six months",
-   "summary": "Illinois will delay enforcing new federal Medicaid work requirements for six months, so the earliest anyone in the state could lose coverage under the rules is Oct. 1, 2027. The Tribune reports the move could give a reprieve to more than 100,000 residents who otherwise might have lost health coverage early next year.",
-   "url": "https://www.chicagotribune.com/2026/11/30/medicaid-work-requirements-delay/",
-   "published_at": "2026-12-01T12:27:20Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261130-lou-malnati-s-is-coming-to-the-magnifice",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Lou Malnati's Is Coming To The Magnificent Mile",
-   "summary": "The pizza chain is planning to take over a long shuttered storefront along North Michigan Avenue.",
-   "url": "https://blockclubchicago.org/2026/11/30/lou-malnatis-is-coming-to-the-magnificent-mile/",
-   "published_at": "2026-11-30T22:48:11.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261130-france-lisnard-surge",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "front_exclude": true,
-   "title": "Cannes mayor surges in French presidential polling",
-   "summary": "David Lisnard, the 57-year-old mayor of Cannes, has climbed into third place in French presidential polling behind Marine Le Pen and Jean-Luc Melenchon, less than five months before the vote. He is running on a sharply free-market platform, including cutting 400,000 civil service jobs and at least 200 billion euros in public spending. Separately, French President Emmanuel Macron told POLITICO that Donald Trump should not interfere in next year's French election.",
-   "url": "https://www.politico.com/newsletters/politico-forecast",
-   "published_at": "2026-11-30T22:32:38Z",
    "flagged_for_review": false
   }
  ]
