@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-23T14:00:30.189Z",
+ "generated_at": "2026-12-23T18:05:29.055Z",
  "items": [
+  {
+   "category": "newsletter",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "id": "axios-20261223-budget-vote-falls-short",
+   "title": "Push to force a city budget vote falls short with Dec. 29 deadline six days away",
+   "summary": "Axios reported Wednesday morning that at least 29 alders wanted a same-day vote on their alternative plan to close Chicago's $882 million budget gap. The motion to suspend council rules and force that vote failed later in the day, according to CBS Chicago and Fox 32. The group's latest version drops $27.1 million in library cuts and uses social media tax revenue instead, though that tax faces a legal challenge. The city could face a shutdown if no budget passes by Dec. 29.",
+   "url": "https://www.axios.com/local/chicago/2026/12/23/chicago-city-budget-remains-at-a-stalemate-a-week-before-deadline",
+   "published_at": "2026-12-23T12:27:19Z"
+  },
+  {
+   "category": "newsletter",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "id": "axios-20261223-offshore-holiday-popup",
+   "title": "Offshore Rooftop on Navy Pier keeps its holiday decor up through January",
+   "summary": "Axios Chicago's last holiday pop-up review of the year visits Offshore Rooftop, the bar at the far end of Navy Pier, which is decorated for the holidays through January. Seasonal drinks include an $18 Ginger Gold Rush with bourbon and ginger liqueur and an $18 Berry Christmas Smash. The reviewers suggest getting dropped off at the Sable Hotel near the end of the pier to skip the long walk.",
+   "url": "https://www.axios.com/local/chicago/2026/12/21/holiday-pop-up-review-of-off-shore-rooftop-bar",
+   "published_at": "2026-12-23T12:27:18Z"
+  },
+  {
+   "category": "newsletter",
+   "source_type": "email_newsletter",
+   "flagged_for_review": false,
+   "source_id": "axios",
+   "source_name": "Axios Chicago",
+   "id": "axios-20261223-2026-year-in-review",
+   "title": "Chicago's biggest stories of 2026: stadium drama, a new museum and an elected school board",
+   "summary": "Axios Chicago's year-end list includes the Bears stadium fight between Illinois and Northwest Indiana, the June opening of the Obama Presidential Center, the city's first fully elected school board, and playoff trips for the Bears, White Sox and Cubs. Obama Center museum tickets still go quickly. The next batch is released Jan. 13 at 10 a.m.",
+   "url": "https://www.axios.com/local/chicago/2026/12/23/chicago-s-biggest-news-stories-of-2026",
+   "published_at": "2026-12-23T12:27:17Z"
+  },
   {
    "id": "blockclub-20261222-council-bloc-revises-alternative-budget-",
    "category": "elected_official",
@@ -2003,115 +2039,6 @@
    "published_at": "2026-12-02T23:59:25Z",
    "flagged_for_review": false,
    "front_exclude": true
-  },
-  {
-   "id": "blockclub-20261202-protesters-move-from-broadview-to-downto",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Protesters Move From Broadview To Downtown As ICE Shifts Weekend Operations, Organizers Say",
-   "summary": "More detainees are being brought to ICE’s Downtown field office instead of the controversial Broadview facility, drawing weekly protests that organizers say will continue indefinitely.",
-   "url": "https://blockclubchicago.org/2026/12/02/protesters-move-from-broadview-to-downtown-as-ice-shifts-weekend-operations-organizers-say/",
-   "published_at": "2026-12-02T14:32:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "flagged_for_review": false,
-   "id": "politico-20261202-council-stadium-working-group",
-   "title": "City Council forms a sports and stadium working group as veto session talks continue",
-   "summary": "Chicago City Council members are forming a working group on sports and stadium development while Springfield lawmakers negotiate stadium legislation in the final days of the veto session. The group is pushing for site-neutral legislation that gives Chicago the same opportunities as suburban towns, protections for existing Soldier Field debt, and a broader stadium strategy that includes women's professional sports and soccer.",
-   "published_at": "2026-12-02T13:01:06Z"
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "flagged_for_review": false,
-   "id": "politico-20261202-cubs-first-pitch-77-communities",
-   "title": "Cubs to carry a ceremonial baseball through all 77 Chicago communities before the 2027 All-Star Game",
-   "summary": "Through a new initiative called \"Chicago's First Pitch,\" the Cubs plan to pass a ceremonial baseball through every one of Chicago's 77 community areas before it reaches Wrigley Field for the 2027 MLB All-Star Game. Chicagoans can nominate themselves or someone else to represent their neighborhood and help carry the ball.",
-   "published_at": "2026-12-02T13:01:05Z"
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "flagged_for_review": false,
-   "id": "politico-20261202-mayors-race-endorsements",
-   "title": "More union endorsements land in the mayor's race",
-   "summary": "Mayor Brandon Johnson has been endorsed by Workers United, an affiliate of the Service Employees International Union, and by American Postal Workers Union Local 0001. Separately, Axios reports the Chicago Federation of Labor plans to endorse Alexi Giannoulias, its first endorsement in a mayoral race in more than 20 years.",
-   "published_at": "2026-12-02T13:01:04Z"
-  },
-  {
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "flagged_for_review": false,
-   "id": "axios-20261202-scotus-cook-county-assault-weapons-ban",
-   "title": "Supreme Court hears challenge to Cook County's assault weapons ban today",
-   "summary": "The U.S. Supreme Court hears arguments today on whether Cook County's assault weapons ban, in place since 1993, is constitutional, alongside a similar case from Connecticut. A ruling striking down the county ban could also put Illinois' 2023 statewide ban at risk. A decision is expected before the court's term ends in summer 2027.",
-   "url": "https://www.axios.com/local/chicago/2026/12/01/supreme-court-cook-county-illinois-assault-weapons-ban",
-   "published_at": "2026-12-02T12:28:51Z"
-  },
-  {
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "flagged_for_review": false,
-   "id": "axios-20261202-chicago-gas-prices",
-   "title": "Chicago gas prices fall but stay above the national average",
-   "summary": "Regular unleaded in the Chicago metro area averages $3.77 a gallon, down more than $1 since October but still 30 cents above the national average. The Shell station at Jackson and Morgan in the West Loop charged $4.49 on Tuesday, 80 cents less than a week earlier. Indiana's gas tax holiday is set to expire Friday night, which would add more than 60 cents a gallon there.",
-   "url": "https://www.axios.com/local/chicago/2026/12/01/why-chicago-gas-prices-are-higher-even-as-prices-fall",
-   "published_at": "2026-12-02T12:28:50Z"
-  },
-  {
-   "id": "cbs-20261202-gun-owner-worries-his-weapons-stolen-fro",
-   "category": "civic_org",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Gun owner worries his weapons stolen from South Loop storage facility will be used in crime",
-   "summary": "Andre Cunningham says four of his guns were stolen from his storage units at Extra Space in the South Loop on Wabash near Harrison. He says he wasn't notified and made the discovery himself.",
-   "url": "https://www.cbsnews.com/chicago/news/weapons-stolen-south-loop-storage-facility/",
-   "published_at": "2026-12-02T04:16:39.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "category": "newsletter",
-   "source_id": "skyline",
-   "source_name": "Skyline (Inside Publications)",
-   "source_type": "email_newsletter",
-   "id": "skyline-20261202-skyline-out",
-   "title": "The Dec. 2 Skyline is out",
-   "summary": "The Dec. 2 edition of Skyline is out. In his note to readers, editor Tom O'Gorman marks the start of Advent as a fresh season of faith and freedom, and wishes everyone a safe and cozy holiday season. The full issue is available from Inside Publications.",
-   "url": "https://insideonline.com",
-   "published_at": "2026-12-02T01:43:29Z",
-   "flagged_for_review": false
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "front_exclude": true,
-   "id": "politico-20261201-scotus-ar15-cases",
-   "title": "Supreme Court takes up AR-15 bans in landmark gun cases",
-   "summary": "The U.S. Supreme Court hears arguments Wednesday on whether the Second Amendment protects the right to own AR-15-style rifles, in challenges to bans in Connecticut and Cook County. Eleven states have their own assault weapons bans after the federal ban lapsed in 2004. Gun-rights advocates argue the rifles are too common to be considered \"unusual\" weapons that can be banned.",
-   "url": "https://www.politico.com/newsletters/politico-forecast",
-   "published_at": "2026-12-01T23:09:07Z",
-   "flagged_for_review": false
   }
  ]
 }
