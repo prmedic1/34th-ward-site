@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-23T18:05:29.055Z",
+ "generated_at": "2026-12-23T19:46:17.166Z",
  "items": [
+  {
+   "id": "blockclub-20261223-river-north-jimmy-john-s-becomes-tourist",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "River North Jimmy John’s Becomes Tourist Attraction With Massive Griswold Light Display",
+   "summary": "The lights are on display through Saturday, part of a partnership between the sandwich chain and Warner Bros.",
+   "url": "https://blockclubchicago.org/2026/12/23/river-north-jimmy-johns-becomes-tourist-attraction-with-massive-griswold-light-display/",
+   "published_at": "2026-12-23T15:10:00.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261223-magnificent-mile-to-become-illinois-firs",
+   "category": "business",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "Magnificent Mile To Become Illinois’ First Business Improvement District To Help Its Renaissance",
+   "summary": "The district could generate $10.6 million over five years to fund public safety, marketing, beautification and other improvements along the iconic shopping corridor.",
+   "url": "https://blockclubchicago.org/2026/12/23/magnificent-mile-to-become-illinois-first-business-improvement-district-to-help-its-renaissance/",
+   "published_at": "2026-12-23T14:22:00.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261223-20-things-to-do-in-chicago-this-weekend-",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "20 Things To Do In Chicago This Weekend: Christmas Fun, Kwanzaa Celebrations And More",
+   "summary": "A concert and fundraiser with Chance the Rapper, winter fireworks and Bears watch parties are also on deck.",
+   "url": "https://blockclubchicago.org/2026/12/23/20-things-to-do-in-chicago-this-weekend-christmas-fun-kwanzaa-celebrations-and-more/",
+   "published_at": "2026-12-23T14:08:00.000Z",
+   "flagged_for_review": false
+  },
   {
    "category": "newsletter",
    "source_type": "email_newsletter",
