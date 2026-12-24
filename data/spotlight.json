@@ -1,12 +1,12 @@
 {
  "_rotation_note": "The daily job picks the next business each morning - rotating among ward businesses with priority to spotlight requests from owners and newly opened spots. Keep yesterday's entries in history.",
  "current": {
-  "name": "National Hellenic Museum",
-  "address": "333 S. Halsted St, Greektown",
-  "website": "https://www.nationalhellenicmuseum.org/",
-  "image": "images/spotlight/national-hellenic-museum.jpg?v=20260903",
-  "blurb": "Greektown's museum of the Greek American experience, with rotating exhibits, a rooftop with skyline views, and a busy calendar of events.",
-  "date": "2026-12-23"
+  "name": "Sandy's Pet Spa",
+  "address": "1010 W. Monroe St, West Loop",
+  "website": "https://www.sandyspetspa.com/",
+  "image": "images/spotlight/sandys-pet-spa.jpg?v=20261224",
+  "blurb": "A family-owned dog groomer on Monroe Street offering everything from a bath and brush to full haircuts, custom designs, and creative color. The team also runs a mobile grooming service and supports local dog parks and rescues.",
+  "date": "2026-12-24"
  },
  "history": [
   {
@@ -1467,6 +1467,14 @@
    "image": "images/spotlight/kaseys-tavern.jpg?v=20260903",
    "blurb": "A cozy neighborhood bar anchoring Printers Row since 1990, with a solid beer list and an easy after-work crowd.",
    "date": "2026-12-22"
+  },
+  {
+   "name": "National Hellenic Museum",
+   "address": "333 S. Halsted St, Greektown",
+   "website": "https://www.nationalhellenicmuseum.org/",
+   "image": "images/spotlight/national-hellenic-museum.jpg?v=20260903",
+   "blurb": "Greektown's museum of the Greek American experience, with rotating exhibits, a rooftop with skyline views, and a busy calendar of events.",
+   "date": "2026-12-23"
   }
  ]
 }

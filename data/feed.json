@@ -1,6 +1,72 @@
 {
- "generated_at": "2026-12-23T19:46:17.166Z",
+ "generated_at": "2026-12-24T13:47:43.959Z",
  "items": [
+  {
+   "id": "conway-20261223-nye-fireworks-bridges",
+   "category": "elected_official",
+   "source_id": "conway",
+   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
+   "source_type": "email_newsletter",
+   "title": "New Year's Eve river fireworks will close six downtown bridges around midnight",
+   "summary": "The city will launch fireworks from bridges along the Chicago River at midnight on New Year's Eve. The Franklin, LaSalle, Clark, Dearborn, State and Columbus bridges close from 11:45 p.m. to 12:15 a.m., while Wabash and Michigan Avenue stay open. The best viewing is along Upper Wacker Drive from McClurg Court to Franklin Street.",
+   "url": "https://www.ward34.org/",
+   "published_at": "2026-12-23T19:59:12Z",
+   "flagged_for_review": false,
+   "event_date": "2026-12-31"
+  },
+  {
+   "id": "conway-20261223-halsted-reopening",
+   "category": "elected_official",
+   "source_id": "conway",
+   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
+   "source_type": "email_newsletter",
+   "title": "Halsted set to reopen between Huron and the river, #8 bus returns to its normal route",
+   "summary": "Halsted Street between Huron and the Chicago River is scheduled to reopen to northbound and southbound traffic starting around midday on Thursday, Dec. 24. The CTA's #8 Halsted bus will go back to its regular route through the project area.",
+   "url": "https://www.ward34.org/",
+   "published_at": "2026-12-23T19:59:11Z",
+   "flagged_for_review": false,
+   "event_date": "2026-12-31"
+  },
+  {
+   "id": "conway-20261223-hellenic-museum-free",
+   "category": "elected_official",
+   "source_id": "conway",
+   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
+   "source_type": "email_newsletter",
+   "title": "National Hellenic Museum is free through the end of December",
+   "summary": "The National Hellenic Museum, 333 S. Halsted, is offering free admission throughout December. Current exhibitions include The Odyssey Reimagined, with contemporary artists responding to Homer's epic, and Among the Ancients, a hands-on discovery gallery about ancient Greece. Check holiday hours with the museum before visiting.",
+   "url": "https://www.nationalhellenicmuseum.org/",
+   "published_at": "2026-12-23T19:59:10Z",
+   "flagged_for_review": false,
+   "event_date": "2026-12-31"
+  },
+  {
+   "id": "wca-20261223-jan13-community-meeting",
+   "category": "business",
+   "source_id": "wca",
+   "source_name": "The WCA Weekly",
+   "source_type": "email_newsletter",
+   "title": "Jan. 13 community meeting will cover four proposed West Loop and Fulton Market developments",
+   "summary": "The West Central Association will host an in-person community meeting on Jan. 13 at 6 p.m. at 1046 W. Kinzie St., with the 27th Ward office, WLCO and NOWL. Proposed projects at 357 N. Green St., 1152 W. Carroll St., 121 N. Racine Ave. and 1251 W. Adams St. are on the agenda. Questions can go to communitymeetings@wcachicago.org.",
+   "url": "https://www.wcachicago.org/",
+   "published_at": "2026-12-23T18:04:01Z",
+   "flagged_for_review": false,
+   "event_date": "2027-01-13"
+  },
+  {
+   "id": "politico-20261223-forecast-serbia-election",
+   "category": "newsletter",
+   "source_id": "politico",
+   "source_name": "POLITICO Illinois Playbook",
+   "source_type": "email_newsletter",
+   "title": "Serbia votes for president Sunday, two months after a student-led upset",
+   "summary": "Serbians elect a new president on Dec. 27, following the Student List's win in October's parliamentary elections. POLITICO Forecast reports that the party of former leader Aleksandar Vucic is not fielding a candidate, leaving Student List nominee Radomir Saicic, a chemistry professor, expected to win easily. The newsletter returns Jan. 3 after a holiday break.",
+   "url": "https://www.politico.com/newsletters/politico-forecast",
+   "published_at": "2026-12-23T22:30:35Z",
+   "flagged_for_review": false,
+   "front_exclude": true,
+   "event_date": "2026-12-27"
+  },
   {
    "id": "blockclub-20261223-river-north-jimmy-john-s-becomes-tourist",
    "category": "civic_org",
@@ -131,7 +197,8 @@
    "id": "wlco-20261221-holiday-tree-recycling",
    "title": "Holiday tree recycling runs Jan. 9-23 at Sheridan Park and Grant Park",
    "summary": "Chicago residents can drop off natural holiday trees from Jan. 9 to 23, 2027, 7 a.m. to 11 p.m., and the trees will be turned into mulch for residents and parks. The nearest drop-off sites to the 34th Ward are Sheridan Park, 910 S. Aberdeen St., and Grant Park, 900 S. Columbus Dr. Remove all decorations and lights first.",
-   "published_at": "2026-12-21T20:41:57Z"
+   "published_at": "2026-12-21T20:41:57Z",
+   "event_date": "2027-01-23"
   },
   {
    "category": "civic_org",
@@ -143,7 +210,8 @@
    "id": "wlco-20261221-jan13-development-meeting",
    "title": "Save the date: Jan. 13 community development meeting on four new projects",
    "summary": "WLCO will hold an in-person community development meeting on Jan. 13, where four new projects coming to the 27th Ward will be presented. More details are to come. WLCO is also recruiting for its Young Professionals Committee and bringing back its Clean & Green community clean-up days in 2027, with a sign-up form on its site.",
-   "published_at": "2026-12-21T20:41:56Z"
+   "published_at": "2026-12-21T20:41:56Z",
+   "event_date": "2027-01-13"
   },
   {
    "category": "civic_org",
@@ -155,7 +223,8 @@
    "id": "wlco-20261221-naughty-and-vice",
    "title": "Victory & Vice turns into holiday pop-up Naughty & Vice, with a Christmas Day Bears watch party",
    "summary": "West Loop bar Victory & Vice has become Naughty & Vice, a 4,000-square-foot holiday space with thousands of ornaments and a holiday bar, running through Jan. 5. On Friday, Dec. 25, it hosts a Bears vs. Packers watch party, with doors at 11 a.m. and kickoff at noon.",
-   "published_at": "2026-12-21T20:41:55Z"
+   "published_at": "2026-12-21T20:41:55Z",
+   "event_date": "2027-01-05"
   },
   {
    "category": "newsletter",
@@ -285,19 +354,6 @@
    "source_type": "email_newsletter",
    "url": "https://www.ward34.org/",
    "flagged_for_review": false,
-   "id": "conway-20261218-canal-night-closures",
-   "title": "Canal Street closed overnight between Adams and Monroe Dec. 21-23",
-   "summary": "Canal Street between Adams and Monroe will close from 8 p.m. to 5 a.m. on Monday, Tuesday and Wednesday, Dec. 21-23, so crews can televise storm catch basins in the northbound lane. Traffic reopens by 5 a.m. each day, eastbound Adams and westbound Monroe stay open, and the west sidewalk remains open.",
-   "published_at": "2026-12-18T18:22:42Z",
-   "event_date": "2026-12-23"
-  },
-  {
-   "category": "elected_official",
-   "source_id": "conway",
-   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
-   "source_type": "email_newsletter",
-   "url": "https://www.ward34.org/",
-   "flagged_for_review": false,
    "id": "conway-20261218-holiday-garbage-schedule",
    "title": "No city garbage or recycling pickup on Dec. 25 or Jan. 1",
    "summary": "There will be no city-collected garbage or recycling on Christmas Day or New Year's Day. Residents with Friday pickup should keep their carts accessible all week. The 34th Ward office is closed Dec. 24, 25 and 31 and Jan. 1.",
@@ -311,36 +367,11 @@
    "source_type": "email_newsletter",
    "url": "https://www.ward34.org/",
    "flagged_for_review": false,
-   "id": "conway-20261218-12th-district-toy-drive",
-   "title": "12th District police collecting toys through Dec. 23",
-   "summary": "The Chicago Police 12th District station at 1412 S. Blue Island is accepting new toy donations for its Christmas Toy Drive through Wednesday, Dec. 23. The toys go to children in the community who need them most.",
-   "published_at": "2026-12-18T18:22:40Z",
-   "event_date": "2026-12-23"
-  },
-  {
-   "category": "elected_official",
-   "source_id": "conway",
-   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
-   "source_type": "email_newsletter",
-   "url": "https://www.ward34.org/",
-   "flagged_for_review": false,
    "id": "conway-20261218-malcolm-x-kwanzaa",
    "title": "Malcolm X College hosts seven-day Kwanzaa celebration Dec. 26-Jan. 1",
    "summary": "Malcolm X College, 1900 W. Jackson, holds its annual Seven-Day Kwanzaa Celebration from Dec. 26 through Jan. 1. This year's theme is Building and Sustaining Community, One Principle at a Time, with each day exploring one of the Nguzo Saba (Seven Principles) through cultural programs, education and community events.",
    "published_at": "2026-12-18T18:22:39Z",
    "event_date": "2027-01-01"
-  },
-  {
-   "id": "abc7-20261219-temporary-elevated-cta-station-closures-",
-   "category": "civic_org",
-   "source_id": "abc7",
-   "source_name": "ABC7 Chicago",
-   "source_type": "web_feed",
-   "title": "Temporary elevated CTA station closures will affect Loop train service this weekend",
-   "summary": "Temporary closures will affect elevated CTA service in the Loop this weekend.",
-   "url": "https://abc7chicago.com/post/temporary-elevated-cta-station-closures-affect-orange-green-pink-brown-line-train-service-downtown-chicago-weekend/20176912/",
-   "published_at": "2026-12-19T14:00:24.078Z",
-   "flagged_for_review": false
   },
   {
    "id": "blockclub-20261218-tis-the-season-for-holiday-markets-and-l",
@@ -452,30 +483,6 @@
    "published_at": "2026-12-17T20:28:35Z"
   },
   {
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "flagged_for_review": false,
-   "id": "axios-20261217-weekend-holiday-events",
-   "title": "Weekend picks: Manual Cinema's Christmas Carol, Dovetail holiday market, Saba at Thalia Hall",
-   "summary": "Manual Cinema's \"A Christmas Carol\" runs at the Studebaker Theater in the Fine Arts Building through Dec. 27 ($31). Dovetail Brewery hosts a free holiday market with adoptable dogs Saturday from noon to 3pm, Saba and Pivot Gang play Thalia Hall Saturday at 8pm ($40+), and Mariachi Herencia de Mexico plays holiday tunes there Sunday at 7pm ($60). The Letters to Santa fundraiser with Jeff Tweedy and Fred Armisen is sold out Friday but will livestream on YouTube.",
-   "url": "https://www.axios.com/local/chicago/2026/12/17/chicago-weekend-holiday-events-manual-cinema-dovetail-saba-jeff-tweedy",
-   "published_at": "2026-12-17T20:28:34Z"
-  },
-  {
-   "category": "business",
-   "source_id": "wca",
-   "source_name": "The WCA Weekly",
-   "source_type": "email_newsletter",
-   "url": "https://www.wcachicago.org/",
-   "flagged_for_review": false,
-   "id": "wca-20261218-omakai-sushi-grand-opening",
-   "title": "OMAKAI Sushi celebrates its Fulton Market grand opening Saturday",
-   "summary": "Miami-based OMAKAI Sushi opens its first Chicago location at 951 W. Fulton Market, built around approachable, chef-guided omakase with seasonal appetizers, nigiri and hand rolls. The restaurant hosts a ribbon-cutting ceremony and sake toast on Saturday, Dec. 19, at 2 p.m.",
-   "published_at": "2026-12-18T12:31:11Z"
-  },
-  {
    "category": "business",
    "source_id": "wca",
    "source_name": "The WCA Weekly",
@@ -485,7 +492,8 @@
    "id": "wca-20261218-january-networking-publishing-house",
    "title": "WCA January networking event set for The Publishing House B&B",
    "summary": "The WCA Chamber of Commerce kicks off the new year with a networking event on Jan. 21 from 4 to 6 p.m. at The Publishing House Bed & Breakfast, 108 N. May St. Light bites and drinks will be served; registration is through the WCA website. The WCA newsletter is taking a two-week holiday break.",
-   "published_at": "2026-12-18T12:31:10Z"
+   "published_at": "2026-12-18T12:31:10Z",
+   "event_date": "2027-01-21"
   },
   {
    "category": "business",
@@ -498,18 +506,6 @@
    "title": "iCode School brings kids' STEM classes to 219 S. Peoria",
    "summary": "iCode School West Loop, at 219 S. Peoria St., offers hands-on STEM education for kids and teens through after-school classes, camps, school partnerships and community programs. Its curriculum covers coding, robotics, game design and digital creativity alongside problem solving and teamwork. The school is a new member of the WCA Chamber of Commerce.",
    "published_at": "2026-12-18T12:31:09Z"
-  },
-  {
-   "id": "cbs-20261218-construction-to-close-3-cta-stations-in-",
-   "category": "business",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Construction to close 3 CTA stations in the Loop this weekend",
-   "summary": "Three Loop 'L' stations will be closed for part of the weekend as work continues to rebuild the CTA's State/Lake stop.",
-   "url": "https://www.cbsnews.com/chicago/video/construction-to-close-3-cta-stations-in-the-loop-this-weekend/",
-   "published_at": "2026-12-18T00:20:00.000Z",
-   "flagged_for_review": false
   },
   {
    "id": "blockclub-20261217-first-immanuel-church-where-martin-luthe",
@@ -621,18 +617,6 @@
    "url": "https://www.axios.com/local/chicago/2026/12/16/danny-davis-exit-interview-congress-retirement-chicago",
    "title": "Retiring West Side congressman looks back on 46 years in office",
    "summary": "U.S. Rep. Danny Davis, 85, who represents the West Side and Loop area, is retiring after 30 years in Congress and 46 in elected office. He told Axios his proudest accomplishment is the Second Chance Act, which helps formerly incarcerated people reenter society. His biggest regret is a 1998 vote for federal housing reforms that sped the demolition of public housing."
-  },
-  {
-   "id": "blockclub-20261217-26-things-to-do-in-chicago-this-weekend-",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "26 Things To Do In Chicago This Weekend: Bears Watch Parties, Holiday Performances And More",
-   "summary": "There's also a sing-along at the Bean, a tree lighting in Austin and plenty of holiday markets and pop-ups.",
-   "url": "https://blockclubchicago.org/2026/12/17/25-things-to-do-in-chicago-this-weekend-bears-watch-parties-holiday-performances-and-more/",
-   "published_at": "2026-12-17T13:20:00.000Z",
-   "flagged_for_review": false
   },
   {
    "id": "blockclub-20261216-depaul-s-1st-downtown-home-is-officially",
@@ -1351,18 +1335,6 @@
    "flagged_for_review": false
   },
   {
-   "id": "blockclub-20261210-29-things-to-do-in-chicago-this-weekend-",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "29 Things To Do In Chicago This Weekend: A Drive-Thru Light Show, Holiday Markets Galore And More",
-   "summary": "You can also attend a drag brunch, a winter solstice celebration, art shows and more.",
-   "url": "https://blockclubchicago.org/2026/12/10/29-things-to-do-in-chicago-this-weekend-a-drive-thru-light-show-holiday-markets-galore-and-more/",
-   "published_at": "2026-12-10T13:35:00.000Z",
-   "flagged_for_review": false
-  },
-  {
    "category": "newsletter",
    "source_id": "axios",
    "source_name": "Axios Chicago",
@@ -1954,127 +1926,6 @@
    "url": "https://blockclubchicago.org/2026/12/03/meet-the-marshall-fields-fans-determined-to-bring-iconic-brand-back/",
    "published_at": "2026-12-03T14:20:12.000Z",
    "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261203-26-things-to-do-in-chicago-this-weekend-",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "26 Things To Do In Chicago This Weekend: Tree Lightings, Winter Wonderlands And More",
-   "summary": "Holiday markets, free jazz, a bike race, movie nights and a menorah lighting ceremony are also on deck.",
-   "url": "https://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this-weekend-tree-lightings-winter-wonderlands-and-more/",
-   "published_at": "2026-12-03T14:00:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261203-bears-stadium-authority-bill",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Bears stadium authority bill up in Springfield on the last day of veto session",
-   "summary": "HB 881, introduced Wednesday night, would let Chicago and other large Cook County municipalities set up a stadium authority to own a privately financed facility. It would keep options open for the Bears in both Chicago and Arlington Heights as the team also weighs Northwest Indiana. Thursday, Dec. 3 is the final scheduled day of the fall session, and Senate passage would send it to the House.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-12-03T13:01:48Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261203-cfl-endorses-giannoulias",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Chicago Federation of Labor endorses Giannoulias for mayor",
-   "summary": "The Chicago Federation of Labor, which represents about 300 unions and roughly 500,000 workers, endorsed Secretary of State Alexi Giannoulias for mayor on Wednesday. It is the group's first mayoral endorsement since 2003. Mayor Brandon Johnson keeps the backing of the Chicago Teachers Union and Workers United, and candidate Susana Mendoza said the federation decided without a substantive discussion of pensions, jobs or the city's finances.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-12-03T13:01:47Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261203-data-center-moratorium",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "State lawmakers propose pausing new data centers until rate protections are in place",
-   "summary": "A proposed Data Center Moratorium Act would halt construction of new data centers, and expansion of existing ones, until electricity rate structures are approved to shield consumers from higher energy costs. The governor has already paused new state tax incentives for data centers, but that does not stop construction. The bill would make consumer protections a prerequisite for further development.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-12-03T13:01:46Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "axios-20261203-broadview-six-hearing",
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "title": "Federal judge weighs special prosecutor in Broadview Six case",
-   "summary": "The U.S. Attorney for the Northern District of Illinois and three assistant U.S. attorneys testified Wednesday before U.S. District Judge April M. Perry, who is considering whether to appoint a special prosecutor to look into possible criminal contempt. The case involved six protesters outside the Broadview immigration facility; charges were dropped in May. The hearing ended without a ruling, which could come in the coming weeks.",
-   "url": "https://www.axios.com/local/chicago",
-   "published_at": "2026-12-03T12:28:28Z",
-   "flagged_for_review": true
-  },
-  {
-   "id": "axios-20261203-endco-memorial-planning",
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "title": "Chicago startup aims to be a one-stop shop for funeral planning",
-   "summary": "The Endings Company (EndCo), launched in early November, is a Chicago-based marketplace of vetted vendors and venues for memorial planning, from burial or cremation to where to hold a service. Families pay nothing; vendors pay to be featured. The median funeral with viewing and burial costs $8,300 in 2026, per the National Funeral Directors Association.",
-   "url": "https://www.axios.com/local/chicago",
-   "published_at": "2026-12-03T12:28:27Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "axios-20261203-buffett-chicago-ties",
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "title": "Warren Buffett's Chicago ties, from Wrigley Field to the Marmon deal",
-   "summary": "Some formative moments in Warren Buffett's life happened in Chicago, Axios reports. He attended his first Major League game at Wrigley Field in 1939, and in 2007 Berkshire Hathaway agreed to a $4.5 billion deal for a 60% stake in the Pritzker family's Chicago-based Marmon Group.",
-   "url": "https://www.axios.com/local/chicago",
-   "published_at": "2026-12-03T12:28:26Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261203-customers-at-south-loop-storage-facility",
-   "category": "business",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Customers at South Loop storage facility say items were stolen from unit, sold at nearby shop",
-   "summary": "Eric, a Chicago dentist, and his colleague Kelly say they believe the man broke into their storage unit at the Extra Space storage facility, stealing pricey dental equipment and sentimental items.",
-   "url": "https://www.cbsnews.com/chicago/news/south-loop-storage-facility-burglary/",
-   "published_at": "2026-12-03T04:40:31.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261203-more-items-stolen-from-units-at-south-lo",
-   "category": "business",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "More items stolen from units at South Loop storage facility",
-   "summary": "Three large storage bins packed with records were allegedly sold to a shop in the South Loop by a man who broke into the storage facility wearing a shirt that read \"I identify as a problem.\"",
-   "url": "https://www.cbsnews.com/chicago/video/more-items-stolen-from-units-at-south-loop-storage-facility/",
-   "published_at": "2026-12-03T04:33:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261202-uk-eu-reset-vote",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "British lawmakers get first vote Monday on the UK-EU reset deal",
-   "summary": "Parliament takes its first formal vote Monday on the reset deal Britain struck with the EU on Nov. 20. It would scrap most post-Brexit checks on British food and drink exports and let 100,000 young adults from each side live and work in the other for up to three years. Talk of eventually rejoining the EU is already reopening old Brexit divisions.",
-   "url": "https://www.politico.com/newsletters/politico-forecast",
-   "published_at": "2026-12-02T23:59:25Z",
-   "flagged_for_review": false,
-   "front_exclude": true
   }
  ]
 }
