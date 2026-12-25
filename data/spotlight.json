@@ -1,12 +1,12 @@
 {
  "_rotation_note": "The daily job picks the next business each morning - rotating among ward businesses with priority to spotlight requests from owners and newly opened spots. Keep yesterday's entries in history.",
  "current": {
-  "name": "Sandy's Pet Spa",
-  "address": "1010 W. Monroe St, West Loop",
-  "website": "https://www.sandyspetspa.com/",
-  "image": "images/spotlight/sandys-pet-spa.jpg?v=20261224",
-  "blurb": "A family-owned dog groomer on Monroe Street offering everything from a bath and brush to full haircuts, custom designs, and creative color. The team also runs a mobile grooming service and supports local dog parks and rescues.",
-  "date": "2026-12-24"
+  "name": "Lou Mitchell's",
+  "address": "565 W. Jackson Blvd, West Loop",
+  "website": "https://www.loumitchells.com/",
+  "image": "images/lou-mitchells.jpg",
+  "blurb": "A Chicago breakfast landmark at the original starting line of Route 66, serving since 1923. Lou Mitchell's is famous for double-yolk eggs, skillet omelettes served in the pan, and the free Milk Duds and donut holes handed out while you wait.",
+  "date": "2026-12-25"
  },
  "history": [
   {
@@ -1475,6 +1475,14 @@
    "image": "images/spotlight/national-hellenic-museum.jpg?v=20260903",
    "blurb": "Greektown's museum of the Greek American experience, with rotating exhibits, a rooftop with skyline views, and a busy calendar of events.",
    "date": "2026-12-23"
+  },
+  {
+   "name": "Sandy's Pet Spa",
+   "address": "1010 W. Monroe St, West Loop",
+   "website": "https://www.sandyspetspa.com/",
+   "image": "images/spotlight/sandys-pet-spa.jpg?v=20261224",
+   "blurb": "A family-owned dog groomer on Monroe Street offering everything from a bath and brush to full haircuts, custom designs, and creative color. The team also runs a mobile grooming service and supports local dog parks and rescues.",
+   "date": "2026-12-24"
   }
  ]
 }
