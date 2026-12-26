@@ -1,6 +1,18 @@
 {
- "generated_at": "2026-12-25T19:32:33.117Z",
+ "generated_at": "2026-12-26T14:00:27.801Z",
  "items": [
+  {
+   "id": "abc7-20261226-tourists-and-locals-celebrate-christmas-",
+   "category": "civic_org",
+   "source_id": "abc7",
+   "source_name": "ABC7 Chicago",
+   "source_type": "web_feed",
+   "title": "Tourists and locals celebrate Christmas Day in downtown Chicago",
+   "summary": "Tourists and locals spent part of Christmas Day in Millennium Park as crowds gathered downtown and along Michigan Avenue to celebrate and enjoy the holiday.",
+   "url": "https://abc7chicago.com/post/chicago-area-christmas-events-draws-tourists-locals-millennium-park-michigan-avenue-day/20196447/",
+   "published_at": "2026-12-26T14:00:27.787Z",
+   "flagged_for_review": false
+  },
   {
    "id": "abc7-20261225-families-celebrate-christmas-eve-downtow",
    "category": "civic_org",
@@ -1707,78 +1719,6 @@
    "summary": "Chicago Public Schools will lay off 283 employees on Jan. 4 after the state did not provide the $150 million the district had counted on. The cuts include 105 teachers and 26 assistant principals across 155 schools, according to WGN.",
    "url": "https://wgntv.com/news/chicago-news/chicago-public-schools-announces-nearly-300-layoffs/",
    "published_at": "2026-12-07T12:28:22Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261204-undocumented-illinois-students-scramble-",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Undocumented Illinois Students Scramble To Pay For College After Sudden Loss Of Aid",
-   "summary": "After a federal ruling blocked state financial aid and discounted tuition rates for undocumented students, one student was left owing thousands this semester and is uncertain if he can afford to stay in school next year.",
-   "url": "https://blockclubchicago.org/2026/12/04/undocumented-illinois-students-scramble-to-pay-for-college-after-sudden-loss-of-aid/",
-   "published_at": "2026-12-04T21:18:24.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261205-d-amato-s-bakery-in-chicago-fails-health",
-   "category": "business",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "D'Amato's Bakery in Chicago fails health inspection over dogs \"licking breads\"",
-   "summary": "The owners of a family-owned bakery in West Town were speaking out on Friday after going viral for failing a city health inspection this week.",
-   "url": "https://www.cbsnews.com/chicago/news/damatos-bakery-failed-health-inspection-dogs-licking-bread/",
-   "published_at": "2026-12-05T05:14:07.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261205-family-run-business-d-amato-s-bakery-spe",
-   "category": "business",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Family-run business D'Amato's Bakery speaks out after failing health inspection",
-   "summary": "The owners of a family-owned bakery in West Town were speaking out on Friday after going viral for failing a city health inspection this week.",
-   "url": "https://www.cbsnews.com/chicago/video/family-run-business-damatos-bakery-speaks-out-after-failing-health-inspection/",
-   "published_at": "2026-12-05T04:59:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261205-taco-lulu-pulling-its-new-video-gambling",
-   "category": "business",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Taco Lulu Pulling Its New Video Gambling Machines After Burglary: A Short-Lived Experiment'",
-   "summary": "Masked burglars smashed machines and stole thousands of dollars from the West Loop restaurant Wednesday, its owner said. The business was also targeted on Thanksgiving.",
-   "url": "https://blockclubchicago.org/2026/12/04/taco-lulu-pulling-its-new-video-gambling-machines-after-burglary-a-short-lived-experiment/",
-   "published_at": "2026-12-05T00:23:09.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261204-chef-grant-achatz-to-close-next-his-fult",
-   "category": "business",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Chef Grant Achatz To Close Next, His Fulton Market Restaurant, After 2027",
-   "summary": "The Alinea chef wrote in an Instagram post that 2027 will be the \"final chapter\" of his Michelin-starred restaurant after 16 years.",
-   "url": "https://blockclubchicago.org/2026/12/04/chef-grant-achatz-to-close-next-his-fulton-market-restaurant-after-2027/",
-   "published_at": "2026-12-04T14:06:36.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261204-grant-achatz-plans-3-new-chicago-restaur",
-   "category": "business",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Grant Achatz Plans 3 New Chicago Restaurants As Alinea Restaurant Group Evolves",
-   "summary": "The renowned chef also teased big changes - and a possible move - at Alinea, his two-Michelin-star Lincoln Park restaurant.",
-   "url": "https://blockclubchicago.org/2026/12/04/grant-achatz-plans-3-new-chicago-restaurants-as-alinea-restaurant-group-evolves/",
-   "published_at": "2026-12-04T20:03:53.000Z",
    "flagged_for_review": false
   }
  ]
