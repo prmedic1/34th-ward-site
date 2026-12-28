@@ -1,6 +1,56 @@
 {
- "generated_at": "2026-12-28T14:00:32.302Z",
+ "generated_at": "2026-12-28T16:37:17.962Z",
  "items": [
+  {
+   "id": "igwl-20261228-2027-kickoff-meetup",
+   "category": "civic_org",
+   "source_id": "igwl",
+   "source_name": "Indivisible Greater West Loop",
+   "source_type": "email_newsletter",
+   "title": "West Loop civic group opens 2027 with a Jan. 19 meetup at Haymarket Pub & Brewery",
+   "summary": "Indivisible Greater West Loop holds its first chapter meetup of the year on Tuesday, Jan. 19, from 6 to 8 p.m. at Haymarket Pub & Brewery, 737 W. Randolph St. The group plans to welcome new members, share its priorities for the year and go over ways to get involved. RSVPs are being taken online.",
+   "url": "https://www.mobilize.us/indivisiblegwlchi/event/1086638/",
+   "published_at": "2026-12-28T15:25:56Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "igwl-20261228-food-depository-shift",
+   "category": "civic_org",
+   "source_id": "igwl",
+   "source_name": "Indivisible Greater West Loop",
+   "source_type": "email_newsletter",
+   "title": "Volunteers wanted for a Jan. 8 shift at the Greater Chicago Food Depository",
+   "summary": "Indivisible Greater West Loop is organizing a volunteer shift at the Greater Chicago Food Depository, 4100 W. Ann Lurie Pl., on Friday, Jan. 8, from 12:45 to 3:30 p.m. The shift supports neighbors facing food insecurity. Sign-up is online.",
+   "url": "https://www.mobilize.us/indivisiblegwlchi/event/1085396/",
+   "published_at": "2026-12-28T15:25:55Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "igwl-20261228-mayoral-forum-series",
+   "category": "civic_org",
+   "source_id": "igwl",
+   "source_name": "Indivisible Greater West Loop",
+   "source_type": "email_newsletter",
+   "title": "Virtual mayoral candidate forum series starts Monday, Dec. 28 at 6 p.m.",
+   "summary": "Indivisible Greater West Loop and Indivisible Downtown Chicago are hosting a series of online forums with candidates for mayor ahead of the 2027 city election. The first is Monday, Dec. 28, at 6 p.m. with U.S. Rep. Mike Quigley, and registration is required to get the Zoom link. More dates are to be announced, and the chapters say the forums are not an endorsement of any candidate.",
+   "url": "https://www.mobilize.us/indivisiblegwlchi/event/1086351/",
+   "published_at": "2026-12-28T15:25:54Z",
+   "flagged_for_review": false,
+   "front_exclude": true
+  },
+  {
+   "id": "igwl-20261228-federal-plaza-protest",
+   "category": "civic_org",
+   "source_id": "igwl",
+   "source_name": "Indivisible Greater West Loop",
+   "source_type": "email_newsletter",
+   "title": "Protest over Cuba strikes planned for Federal Plaza on Monday, Dec. 28 at 5 p.m.",
+   "summary": "Several organizations are planning a rapid response protest at Federal Plaza in the Loop on Monday, Dec. 28, at 5 p.m., according to the Indivisible Greater West Loop newsletter. The newsletter says the protest is a response to overnight U.S. military strikes on Cuba.",
+   "url": "https://www.indivisiblegwlchi.org",
+   "published_at": "2026-12-28T15:25:53Z",
+   "flagged_for_review": false,
+   "front_exclude": true
+  },
   {
    "id": "blockclub-20261227-lips-chicago-drag-venue-and-restaurant-c",
    "category": "business",
