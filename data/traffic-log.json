@@ -1528,5 +1528,16 @@
   "ayala_total": 71,
   "ayala_views": 1,
   "verdict": "good"
+ },
+ {
+  "date": "2026-12-29",
+  "total": 2650,
+  "visitors": 1631,
+  "views": 24,
+  "article_total": 523,
+  "article_views": 2,
+  "ayala_total": 71,
+  "ayala_views": 0,
+  "verdict": "good"
  }
 ]

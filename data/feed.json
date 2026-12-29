@@ -1,6 +1,18 @@
 {
- "generated_at": "2026-12-28T23:37:40.635Z",
+ "generated_at": "2026-12-29T14:00:32.918Z",
  "items": [
+  {
+   "id": "blockclub-20261229-photos-of-2-bears-fans-who-attacked-pack",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "Photos Of 2 Bears Fans Who Attacked Packers Fan Released By Police",
+   "summary": "The two men punched and kicked the 31-year-old Packers fan outside Soldier Field after the Christmas Day game, police said.",
+   "url": "https://blockclubchicago.org/2026/12/29/photos-of-2-bears-fans-who-attacked-packers-fan-released-by-police/",
+   "published_at": "2026-12-29T13:45:39.000Z",
+   "flagged_for_review": false
+  },
   {
    "id": "igwl-20261228-2027-kickoff-meetup",
    "category": "civic_org",
@@ -1561,151 +1573,6 @@
    "summary": "Chicago police said the officer was following a stolen car with multiple people inside when there was an exchange of gunfire in the 100 block of South Desplaines Street around 2:42 a.m.",
    "url": "https://www.cbsnews.com/chicago/video/copa-investigating-shootout-between-off-duty-officer-car-thieves-in-west-loop/",
    "published_at": "2026-12-08T22:06:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "flagged_for_review": false,
-   "id": "politico-20261208-fitch-downgrade",
-   "title": "Fitch cuts Chicago credit rating to one notch above junk",
-   "summary": "Fitch downgraded the city of Chicago from BBB+ to BBB-, its second downgrade of the city this year, as the 2027 budget remains unsettled between the mayor and a City Council majority. The Civic Federation and the Better Government Association sent a joint memo urging a balanced budget before year end.",
-   "published_at": "2026-12-08T13:01:24Z"
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "flagged_for_review": false,
-   "id": "politico-20261208-911-dispatch-fire-academy",
-   "title": "New 911 dispatch system launches as $33M fire training site sits mostly unused",
-   "summary": "Chicago is launching a new 911 dispatch system Tuesday after years of delays. Separately, a $33 million replica neighborhood built for firefighter training at the West Garfield Park police and fire academy has barely been used because its water pipes are too narrow for fire engine pumping, a union official said.",
-   "published_at": "2026-12-08T13:01:23Z"
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "flagged_for_review": true,
-   "id": "politico-20261208-kelly-residency-hearing",
-   "title": "Election Board hearing on mayoral candidate John Kelly residency heads to closing arguments",
-   "summary": "A 10-plus-hour Chicago Board of Elections hearing Monday examined whether mayoral candidate John Kelly, who owns a Gold Coast condo and a Homer Glen home, meets the one-year city residency requirement. Closing arguments are set for Tuesday, after which hearing officer Joseph Morris will make a recommendation for the Election Board to vote on.",
-   "published_at": "2026-12-08T13:01:22Z"
-  },
-  {
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "url": "https://www.axios.com/local/chicago/2026/12/08/chicago-housing-building-permits-2026",
-   "flagged_for_review": false,
-   "id": "axios-20261208-housing-permits-surge",
-   "title": "Chicago housing permits up 28% this year, led by the Near West and Near North sides",
-   "summary": "Chicago issued permits for a net 3,685 new housing units through September, up 28% from the same period in 2025, according to an Axios analysis of city data. The Near West and Near North sides lead the city, and office-to-residential conversions such as 19 S. LaSalle St. added more than 1,200 net units.",
-   "published_at": "2026-12-08T12:27:17Z"
-  },
-  {
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "url": "https://www.axios.com/local/chicago/2026/12/07/chicago-friends-parks-2026-report-lakefront-parks",
-   "flagged_for_review": false,
-   "id": "axios-20261208-friends-of-parks-report",
-   "title": "Friends of the Parks report calls for elected park commissioners and free beach parking",
-   "summary": "Friends of the Parks released its Park Roots Report 2026, recommending that at least half of Park District commissioners be elected, free parking at parks and beaches, and a mandatory 100-foot setback for lakefront development. The report finds nearly 15% of Latino residents have no park within a 10-minute walk.",
-   "published_at": "2026-12-08T12:27:16Z"
-  },
-  {
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "url": "https://www.axios.com/local/chicago",
-   "flagged_for_review": false,
-   "id": "axios-20261208-racine-green-line",
-   "title": "CTA plans to reopen the Racine Green Line stop in Englewood after 30-plus years",
-   "summary": "The CTA plans to reopen the Racine station on the Green Line in Englewood for the first time in more than 30 years, the Sun-Times reported. Also downtown, Rudolph's Rooftop holiday pop-up at LondonHouse, 85 E. Wacker Drive, runs through Jan. 24.",
-   "published_at": "2026-12-08T12:27:15Z"
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "front_exclude": true,
-   "flagged_for_review": false,
-   "id": "politico-20261207-encryption-panic",
-   "title": "Businesses race to upgrade encryption after AI labs flag cryptography weaknesses",
-   "summary": "Anthropic and OpenAI reported that unreleased AI models found weaknesses in cryptography protecting much of the internet, prompting federal agencies to urge businesses to move to post-quantum encryption. Reuters reported the NSA is weighing restrictions on AI-powered cryptography research.",
-   "url": "https://www.politico.com/newsletters/forecast",
-   "published_at": "2026-12-07T22:16:00Z"
-  },
-  {
-   "id": "abc7-20261208-off-duty-police-officer-involved-in-west",
-   "category": "civic_org",
-   "source_id": "abc7",
-   "source_name": "ABC7 Chicago",
-   "source_type": "web_feed",
-   "title": "Off-duty police officer involved in West Loop shooting: COPA",
-   "summary": "An off-duty police officer was involved in a shooting in the West Loop Tuesday morning, the Civilian Office of Police Accountability said.",
-   "url": "https://abc7chicago.com/post/heavy-chicago-police-activity-reported-monroe-desplaines-streets-west-loop/20131137/",
-   "published_at": "2026-12-08T14:00:27.858Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "abc7-20261208-chicago-businesses-go-cashless-band-toge",
-   "category": "civic_org",
-   "source_id": "abc7",
-   "source_name": "ABC7 Chicago",
-   "source_type": "web_feed",
-   "title": "Chicago businesses go cashless, band together after string of burglaries across city: VIDEO",
-   "summary": "Police reported at least six businesses were burglarized early Sunday from the North Side to Little Italy.",
-   "url": "https://abc7chicago.com/post/chicago-crime-businesses-go-cashless-band-together-burglary-spree-andersonville-galleria-break-caught-video/20129896/",
-   "published_at": "2026-12-08T14:00:27.858Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261208-shooting-involving-off-duty-officer-unde",
-   "category": "civic_org",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Shooting involving off-duty officer under investigation in Chicago's West Loop",
-   "summary": "A shooting involving an off-duty officer is under investigation in Chicago's West Loop early Tuesday morning.",
-   "url": "https://www.cbsnews.com/chicago/news/police-investigation-chicago-near-west-side/",
-   "published_at": "2026-12-08T13:55:12.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261208-by-the-hand-club-takes-150-cps-kids-to-d",
-   "category": "business",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "By The Hand Club takes 150 CPS kids to downtown Chicago for holiday fun",
-   "summary": "For 25 years, By The Hand Club for Kids has sponsored students of all ages to holiday shop downtown and see the festive sights, some for the first time ever. CBS News Chicago photojournalist George Umbenhauer tagged along.",
-   "url": "https://www.cbsnews.com/chicago/video/by-the-hand-club-takes-150-cps-kids-to-downtown-chicago-for-holiday-fun/",
-   "published_at": "2026-12-08T04:53:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261208-5-must-see-art-exhibits-to-check-out-in-",
-   "category": "business",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "5 Must-See Art Exhibits To Check Out In December",
-   "summary": "Catch the opening of Southwest Side artist Tony Lewis' museum show or London-based Raqib Shaw's 100-foot-long masterwork.",
-   "url": "https://blockclubchicago.org/2026/12/08/5-must-see-art-exhibits-to-check-out-in-december/",
-   "published_at": "2026-12-08T13:35:00.000Z",
    "flagged_for_review": false
   }
  ]
