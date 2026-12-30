@@ -1,6 +1,18 @@
 {
- "generated_at": "2026-12-30T16:02:36.772Z",
+ "generated_at": "2026-12-30T20:31:47.695Z",
  "items": [
+  {
+   "id": "cbs-20261230-inside-the-willis-tower-skydeck-s-holida",
+   "category": "civic_org",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "Inside the Willis Tower Skydeck's holiday experience",
+   "summary": "Tom Barnas pays a visit to the Willis Tower Skydeck in all its holiday glory, and talks with general manager Randy Stancik.",
+   "url": "https://www.cbsnews.com/chicago/video/inside-the-willis-tower-skydecks-holiday-experience/",
+   "published_at": "2026-12-30T16:40:00.000Z",
+   "flagged_for_review": false
+  },
   {
    "id": "blockclub-20261229-chicagoans-protest-trump-s-bombing-of-cu",
    "category": "civic_org",
