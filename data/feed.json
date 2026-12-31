@@ -1,6 +1,43 @@
 {
- "generated_at": "2026-12-31T14:00:30.185Z",
+ "generated_at": "2026-12-31T19:23:22.422Z",
  "items": [
+  {
+   "category": "elected_official",
+   "source_id": "conway",
+   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
+   "source_type": "email_newsletter",
+   "id": "conway-20261231-budget-passes",
+   "title": "City Council passes 2027 budget, avoiding a shutdown",
+   "summary": "City Council passed a 2027 budget on Tuesday, Dec. 29. The ward newsletter says missing the deadline would have meant an unprecedented city shutdown and credit downgrades to junk status. It also cautions that heavy debt and pension liabilities remain, with another substantial deficit expected next year.",
+   "url": "https://www.ward34.org/",
+   "published_at": "2026-12-31T16:12:14Z",
+   "flagged_for_review": false
+  },
+  {
+   "category": "elected_official",
+   "source_id": "conway",
+   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
+   "source_type": "email_newsletter",
+   "id": "conway-20261231-ride-safe-app",
+   "title": "Ride Safe app lets CTA, Metra and Pace riders report safety concerns without a call",
+   "summary": "The Northern Illinois Transit Authority recently launched its Ride Safe app for reporting safety concerns on any train, bus or platform in the region without making a phone call. It works the same way on CTA, Metra and Pace, and is designed for time-sensitive concerns that need a prompt response.",
+   "url": "https://www.ward34.org/",
+   "published_at": "2026-12-31T16:12:13Z",
+   "flagged_for_review": false
+  },
+  {
+   "category": "elected_official",
+   "source_id": "conway",
+   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
+   "source_type": "email_newsletter",
+   "id": "conway-20261231-ward-office-closed",
+   "title": "34th Ward office closed for New Year's, reopens Monday, Jan. 4",
+   "summary": "The 34th Ward office is closed Thursday, Dec. 31, and Friday, Jan. 1. It reopens on Monday, Jan. 4, 2027.",
+   "url": "https://www.ward34.org/",
+   "published_at": "2026-12-31T16:12:12Z",
+   "flagged_for_review": false,
+   "event_date": "2027-01-03"
+  },
   {
    "id": "cbs-20261231-crowds-to-flock-to-downtown-chicago-area",
    "category": "civic_org",
@@ -1222,18 +1259,6 @@
    "summary": "The WCA welcomed two new members: NaughtOne, a contract furniture brand with a Fulton Market showroom and hands-on design studio at 1144 W. Fulton Market, and Infinity Transportation, which provides charter bus, shuttle and motorcoach service for groups across the Chicago area.",
    "url": "https://www.wcachicago.org/",
    "published_at": "2026-12-11T12:31:56Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "skyline-20261210-skyline-out",
-   "category": "newsletter",
-   "source_id": "skyline",
-   "source_name": "Skyline (Inside Publications)",
-   "source_type": "email_newsletter",
-   "title": "The Dec. 9 Skyline is out",
-   "summary": "The Dec. 9 edition of Skyline is out. In his note to readers, editor Tom O'Gorman says the Christmas season is moving fast and urges extra generosity, kindness and attention to the needs of others in the lead-up to the holiday.",
-   "url": "https://insideonline.com",
-   "published_at": "2026-12-10T18:12:42Z",
    "flagged_for_review": false
   },
   {
