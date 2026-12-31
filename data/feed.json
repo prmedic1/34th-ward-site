@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:23:22.422Z",
+ "generated_at": "2026-12-31T19:23:32.178Z",
  "items": [
   {
    "category": "elected_official",
@@ -11,18 +11,6 @@
    "summary": "City Council passed a 2027 budget on Tuesday, Dec. 29. The ward newsletter says missing the deadline would have meant an unprecedented city shutdown and credit downgrades to junk status. It also cautions that heavy debt and pension liabilities remain, with another substantial deficit expected next year.",
    "url": "https://www.ward34.org/",
    "published_at": "2026-12-31T16:12:14Z",
-   "flagged_for_review": false
-  },
-  {
-   "category": "elected_official",
-   "source_id": "conway",
-   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
-   "source_type": "email_newsletter",
-   "id": "conway-20261231-ride-safe-app",
-   "title": "Ride Safe app lets CTA, Metra and Pace riders report safety concerns without a call",
-   "summary": "The Northern Illinois Transit Authority recently launched its Ride Safe app for reporting safety concerns on any train, bus or platform in the region without making a phone call. It works the same way on CTA, Metra and Pace, and is designed for time-sensitive concerns that need a prompt response.",
-   "url": "https://www.ward34.org/",
-   "published_at": "2026-12-31T16:12:13Z",
    "flagged_for_review": false
   },
   {
