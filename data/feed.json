@@ -1,6 +1,78 @@
 {
- "generated_at": "2026-12-31T19:23:32.178Z",
+ "generated_at": "2026-12-31T20:46:50.084Z",
  "items": [
+  {
+   "id": "abc7-20261231-downtown-chicago-dive-bar-sky-ride-tap-t",
+   "category": "business",
+   "source_id": "abc7",
+   "source_name": "ABC7 Chicago",
+   "source_type": "web_feed",
+   "title": "Downtown Chicago dive bar Sky Ride Tap to close after nearly 100 years",
+   "summary": "A historic downtown Chicago bar will close its doors Thursday, after 93 years in business.",
+   "url": "https://abc7chicago.com/post/sky-ride-tap-van-buren-clark-streets-loop-close-100-years/20213648/",
+   "published_at": "2026-12-31T20:46:50.074Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "cbs-20261231-new-year-s-eve-marks-last-night-for-sky-",
+   "category": "business",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "New Year's Eve marks last night for Sky-Ride Tap in downtown Chicago",
+   "summary": "This New Year's Eve marks the last night for the downtown Chicago staple Sky-Ride Tap, which is closing after more than 90 years in business.",
+   "url": "https://www.cbsnews.com/chicago/news/new-years-eve-marks-last-night-for-sky-ride-tap-in-downtown-chicago/",
+   "published_at": "2026-12-31T19:53:30.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "cbs-20261231-the-dawson-in-the-fulton-river-district-",
+   "category": "civic_org",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "The Dawson in the Fulton River District keeps the holiday cheer going into January",
+   "summary": "The Dawson, at Milwaukee and Grand avenues and Halsted Street, has a holiday pop-up going on into mid-January. Tom Barnas stopped by and met with manager Aaron Pollack, with a look at the cocktails and food.",
+   "url": "https://www.cbsnews.com/chicago/video/the-dawson-in-the-fulton-river-district-keeps-the-holiday-cheer-going-into-january/",
+   "published_at": "2026-12-31T18:26:00.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "cbs-20261231-thousands-expected-to-ring-in-2027-in-do",
+   "category": "civic_org",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "Thousands expected to ring in 2027 in downtown Chicago",
+   "summary": "Chicago is getting ready to ring in 2027, and New Year's Eve preparations got under way days ahead of time. Asal Rezaei reports.",
+   "url": "https://www.cbsnews.com/chicago/video/thousands-expected-to-ring-in-2027-in-downtown-chicago/",
+   "published_at": "2026-12-31T15:06:00.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261231-20-things-to-do-in-chicago-this-weekend-",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "20 Things To Do In Chicago This Weekend: New Year's Celebrations, Bears Watch Parties And More",
+   "summary": "Ring in the first weekend of 2027 with New Year's activities, a Three Kings Day celebration, a drag brunch and much more.",
+   "url": "https://blockclubchicago.org/2026/12/31/20-things-to-do-in-chicago-this-weekend-new-years-celebrations-bears-watch-parties-and-more/",
+   "published_at": "2026-12-31T14:04:04.000Z",
+   "flagged_for_review": false
+  },
+  {
+   "id": "blockclub-20261231-12-things-to-do-outside-in-chicago-this-",
+   "category": "civic_org",
+   "source_id": "blockclub",
+   "source_name": "Block Club Chicago",
+   "source_type": "web_feed",
+   "title": "12 Things To Do Outside In Chicago This January",
+   "summary": "You can search for snowy owls, go on a group bike ride, take a polar plunge in Lake Michigan and celebrate MLK Day on the trail this month.",
+   "url": "https://blockclubchicago.org/2026/12/31/12-things-to-do-outside-in-chicago-this-january/",
+   "published_at": "2026-12-31T14:00:00.000Z",
+   "flagged_for_review": false
+  },
   {
    "category": "elected_official",
    "source_id": "conway",
