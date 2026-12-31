@@ -1,6 +1,18 @@
 {
- "generated_at": "2026-12-30T20:31:47.695Z",
+ "generated_at": "2026-12-31T14:00:30.185Z",
  "items": [
+  {
+   "id": "cbs-20261231-crowds-to-flock-to-downtown-chicago-area",
+   "category": "civic_org",
+   "source_id": "cbs",
+   "source_name": "CBS News Chicago",
+   "source_type": "web_feed",
+   "title": "Crowds to flock to downtown Chicago area to ring in 2027",
+   "summary": "As of early Thursday morning, security precautions such as fencing, barriers, and signage were already in place ahead of New Year's Eve celebrations. Asal Rezaei reports.",
+   "url": "https://www.cbsnews.com/chicago/video/crowds-to-flock-to-downtown-chicago-area-to-ring-in-2027/",
+   "published_at": "2026-12-31T12:25:00.000Z",
+   "flagged_for_review": false
+  },
   {
    "id": "cbs-20261230-inside-the-willis-tower-skydeck-s-holida",
    "category": "civic_org",
@@ -1282,103 +1294,6 @@
    "summary": "With the click of a shutter, a Chicago man shows a way of life most of us never see. Photojournalist and documentarian Lloyd DeGrane tells stories through his camera.",
    "url": "https://www.cbsnews.com/chicago/video/chicago-photographer-shines-light-on-life-of-homeless-on-lower-wacker-drive/",
    "published_at": "2026-12-11T04:18:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "flagged_for_review": false,
-   "id": "axios-20261210-divvy-sidewalk-scooters",
-   "url": "https://www.axios.com/local/chicago/2026/12/10/alders-delay-divvy-contract-extension-over-sidewalk-riding",
-   "published_at": "2026-12-10T12:27:24Z",
-   "title": "Sidewalk scooter complaints stall the Divvy contract extension",
-   "summary": "A proposed five-year Divvy/Lyft extension running 2028 to 2033 was delayed again this week over illegal sidewalk scooter riding, which alders call one of their top complaints. The deal would give a 50% discount on non-member rides that start or end in South and West Side neighborhoods and keep discounted annual memberships of $99 to $143.90 through 2027. The city says Lyft will start escalating enforcement next year, and a vote could come at next week's City Council meeting."
-  },
-  {
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "flagged_for_review": false,
-   "id": "axios-20261210-holly-dolly-pop-up",
-   "url": "https://www.axios.com/local/chicago/2026/12/09/chicago-holly-dolly-honky-tonk-wrigleyville-christmas-bar",
-   "published_at": "2026-12-10T12:27:21Z",
-   "title": "Dolly Parton-themed holiday pop-up runs at Big Star Wrigleyville through Jan. 4",
-   "summary": "Holly Dolly Honky Tonk at Big Star Wrigleyville, 3640 N. Clark St., serves a glitter-topped Holly Dolly Margarita ($15), a $9 shot-and-Tecate combo and a Sonoran hot dog ($10). It sits across the street from Wrigleyville's Christkindlmarket and runs through Jan. 4.",
-   "event_date": "2027-01-04"
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "flagged_for_review": false,
-   "id": "politico-20261210-quantum-summit",
-   "published_at": "2026-12-10T13:02:34Z",
-   "title": "Chicago Quantum Summit draws 1,100 as local firms announce new research work",
-   "summary": "The three-day Q2B26 x Chicago Quantum Summit wraps up today at the Marriott Marquis and McCormick Place, drawing about 1,100 company leaders, researchers, investors and officials. Chicago-based memQ announced a research collaboration with Nvidia, the University of Oxford and Illinois Institute of Technology, and chose Infleqtion technology for a quantum networking testbed at Hyde Park Labs. The Illinois Economic Development Corporation and Chicago Quantum Exchange will also announce a Google.org grant aimed at opening tech job pathways to more than 18,800 Illinois residents."
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "flagged_for_review": false,
-   "id": "politico-20261210-council-quorum-ig",
-   "published_at": "2026-12-10T13:02:33Z",
-   "title": "Inspector general finds City Council committees often met and voted without a quorum",
-   "summary": "The City Council's inspector general found that more than 70% of committee meetings last July operated without a quorum, and that accurate attendance and voting records were not consistently kept. The findings were reported by the Sun-Times and highlighted in Illinois Playbook and Axios Chicago."
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "flagged_for_review": false,
-   "id": "politico-20261210-lighthouse-museum",
-   "published_at": "2026-12-10T13:02:32Z",
-   "title": "Deal could turn Chicago's 133-year-old harbor lighthouse into a public museum",
-   "summary": "The U.S. Department of the Interior moved to transfer ownership of Chicago's deteriorating 133-year-old lighthouse to a nonprofit group that wants to turn it into a museum, the Sun-Times reported."
-  },
-  {
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "flagged_for_review": false,
-   "id": "politico-20261210-order-of-lincoln",
-   "published_at": "2026-12-10T13:02:31Z",
-   "title": "Order of Lincoln 2027 honorees include Common and the band Chicago",
-   "summary": "The state announced the 2027 recipients of the Order of Lincoln, Illinois' highest honor for professional achievement and public service. Honorees are Sen. Dick Durbin, civic leader A. Steven Crown, former astronaut Sandra Magnus, Discovery Partners Institute CEO Gene Robinson, actor Harry Lennix, singer Common and the rock band Chicago."
-  },
-  {
-   "id": "cbs-20261210-record-store-returns-stolen-vinyls-taken",
-   "category": "business",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Record store returns stolen vinyls taken from South Loop storage facility to owner",
-   "summary": "The suspected thief, wearing a shirt that read \"I identify as a problem,\" sold off three storage bins' worth of records.",
-   "url": "https://www.cbsnews.com/chicago/news/vinyl-records-stolen-from-south-loop-storage-facility-recovered/",
-   "published_at": "2026-12-10T05:05:45.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261210-record-store-returns-vinyls-stolen-from-",
-   "category": "business",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Record store returns vinyls stolen from South Loop storage facility",
-   "summary": "The suspected thief, wearing a shirt that read \"I identify as a problem,\" sold off three storage bins' worth of records to the shop after stealing them from the Extra Space storage facility on Wabash in the South Loop.",
-   "url": "https://www.cbsnews.com/chicago/video/record-store-returns-vinyls-stolen-from-south-loop-storage-facility/",
-   "published_at": "2026-12-10T05:02:00.000Z",
    "flagged_for_review": false
   }
  ]
