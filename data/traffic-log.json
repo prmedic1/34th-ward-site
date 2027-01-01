@@ -1564,11 +1564,11 @@
  },
  {
   "date": "2027-01-01",
-  "total": 2689,
-  "visitors": 1670,
-  "views": 1,
-  "article_total": 529,
-  "article_views": 0,
+  "total": 2691,
+  "visitors": 1672,
+  "views": 3,
+  "article_total": 530,
+  "article_views": 1,
   "ayala_total": 72,
   "ayala_views": 0,
   "verdict": "bad"
