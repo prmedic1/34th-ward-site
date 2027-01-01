@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:46:50.084Z",
+ "generated_at": "2027-01-01T14:00:23.154Z",
  "items": [
   {
    "id": "abc7-20261231-downtown-chicago-dive-bar-sky-ride-tap-t",
@@ -256,45 +256,6 @@
    "url": "https://abc7chicago.com/post/chicago-area-christmas-events-families-celebrate-eve-downtown-traditions-ice-skating-shopping/20193683/",
    "published_at": "2026-12-25T14:00:45.068Z",
    "flagged_for_review": false
-  },
-  {
-   "id": "conway-20261223-nye-fireworks-bridges",
-   "category": "elected_official",
-   "source_id": "conway",
-   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
-   "source_type": "email_newsletter",
-   "title": "New Year's Eve river fireworks will close six downtown bridges around midnight",
-   "summary": "The city will launch fireworks from bridges along the Chicago River at midnight on New Year's Eve. The Franklin, LaSalle, Clark, Dearborn, State and Columbus bridges close from 11:45 p.m. to 12:15 a.m., while Wabash and Michigan Avenue stay open. The best viewing is along Upper Wacker Drive from McClurg Court to Franklin Street.",
-   "url": "https://www.ward34.org/",
-   "published_at": "2026-12-23T19:59:12Z",
-   "flagged_for_review": false,
-   "event_date": "2026-12-31"
-  },
-  {
-   "id": "conway-20261223-halsted-reopening",
-   "category": "elected_official",
-   "source_id": "conway",
-   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
-   "source_type": "email_newsletter",
-   "title": "Halsted set to reopen between Huron and the river, #8 bus returns to its normal route",
-   "summary": "Halsted Street between Huron and the Chicago River is scheduled to reopen to northbound and southbound traffic starting around midday on Thursday, Dec. 24. The CTA's #8 Halsted bus will go back to its regular route through the project area.",
-   "url": "https://www.ward34.org/",
-   "published_at": "2026-12-23T19:59:11Z",
-   "flagged_for_review": false,
-   "event_date": "2026-12-31"
-  },
-  {
-   "id": "conway-20261223-hellenic-museum-free",
-   "category": "elected_official",
-   "source_id": "conway",
-   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
-   "source_type": "email_newsletter",
-   "title": "National Hellenic Museum is free through the end of December",
-   "summary": "The National Hellenic Museum, 333 S. Halsted, is offering free admission throughout December. Current exhibitions include The Odyssey Reimagined, with contemporary artists responding to Homer's epic, and Among the Ancients, a hands-on discovery gallery about ancient Greece. Check holiday hours with the museum before visiting.",
-   "url": "https://www.nationalhellenicmuseum.org/",
-   "published_at": "2026-12-23T19:59:10Z",
-   "flagged_for_review": false,
-   "event_date": "2026-12-31"
   },
   {
    "id": "wca-20261223-jan13-community-meeting",
