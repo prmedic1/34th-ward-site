@@ -1,6 +1,18 @@
 {
- "generated_at": "2027-01-01T14:00:23.154Z",
+ "generated_at": "2027-01-01T20:13:42.907Z",
  "items": [
+  {
+   "id": "skyline-20270101-skyline-out",
+   "category": "newsletter",
+   "source_id": "skyline",
+   "source_name": "Skyline (Inside Publications)",
+   "source_type": "email_newsletter",
+   "title": "The Dec. 30 Skyline is out",
+   "summary": "The Dec. 30 edition of Skyline is out. In his New Year note to readers, editor Tom O'Gorman says the turn to 2027 felt effortless and will take some getting used to, looks back on a marvelous Christmas dinner, and says he would be lost without WFMT.",
+   "url": "https://insideonline.com",
+   "published_at": "2027-01-01T14:33:27Z",
+   "flagged_for_review": false
+  },
   {
    "id": "abc7-20261231-downtown-chicago-dive-bar-sky-ride-tap-t",
    "category": "business",
@@ -35,18 +47,6 @@
    "summary": "The Dawson, at Milwaukee and Grand avenues and Halsted Street, has a holiday pop-up going on into mid-January. Tom Barnas stopped by and met with manager Aaron Pollack, with a look at the cocktails and food.",
    "url": "https://www.cbsnews.com/chicago/video/the-dawson-in-the-fulton-river-district-keeps-the-holiday-cheer-going-into-january/",
    "published_at": "2026-12-31T18:26:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261231-thousands-expected-to-ring-in-2027-in-do",
-   "category": "civic_org",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Thousands expected to ring in 2027 in downtown Chicago",
-   "summary": "Chicago is getting ready to ring in 2027, and New Year's Eve preparations got under way days ahead of time. Asal Rezaei reports.",
-   "url": "https://www.cbsnews.com/chicago/video/thousands-expected-to-ring-in-2027-in-downtown-chicago/",
-   "published_at": "2026-12-31T15:06:00.000Z",
    "flagged_for_review": false
   },
   {
@@ -97,18 +97,6 @@
    "published_at": "2026-12-31T16:12:12Z",
    "flagged_for_review": false,
    "event_date": "2027-01-03"
-  },
-  {
-   "id": "cbs-20261231-crowds-to-flock-to-downtown-chicago-area",
-   "category": "civic_org",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Crowds to flock to downtown Chicago area to ring in 2027",
-   "summary": "As of early Thursday morning, security precautions such as fencing, barriers, and signage were already in place ahead of New Year's Eve celebrations. Asal Rezaei reports.",
-   "url": "https://www.cbsnews.com/chicago/video/crowds-to-flock-to-downtown-chicago-area-to-ring-in-2027/",
-   "published_at": "2026-12-31T12:25:00.000Z",
-   "flagged_for_review": false
   },
   {
    "id": "cbs-20261230-inside-the-willis-tower-skydeck-s-holida",
@@ -674,18 +662,6 @@
    "flagged_for_review": false
   },
   {
-   "id": "blockclub-20261218-40-ways-to-celebrate-the-new-year-in-chi",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "40+ Ways To Celebrate The New Year in Chicago: Parties, Fine Dining, Music And Family Fun",
-   "summary": "Celebrate the new year with glamorous parties, decadent dining experiences, daytime family fests, fun brunches and more citywide.",
-   "url": "https://blockclubchicago.org/2026/12/18/40-ways-to-celebrate-the-new-year-in-chicago-parties-fine-dining-music-and-family-fun/",
-   "published_at": "2026-12-18T13:29:00.000Z",
-   "flagged_for_review": false
-  },
-  {
    "category": "newsletter",
    "source_id": "politico",
    "source_name": "POLITICO Illinois Playbook",
@@ -905,18 +881,6 @@
    "flagged_for_review": false
   },
   {
-   "id": "blockclub-20261210-30-pop-ups-and-bars-in-chicago-to-get-yo",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "30+ Pop-Ups And Bars In Chicago To Get You In The Holiday Spirit",
-   "summary": "From Wrigleyville to Pilsen, here are plenty of ways to feel festive while supporting local businesses and pop-ups.",
-   "url": "https://blockclubchicago.org/2026/12/10/30-pop-ups-and-bars-in-chicago-to-get-you-in-the-holiday-spirit/",
-   "published_at": "2026-12-10T22:44:00.000Z",
-   "flagged_for_review": false
-  },
-  {
    "category": "newsletter",
    "source_id": "politico",
    "source_name": "POLITICO Illinois Playbook",
@@ -1124,115 +1088,6 @@
    "flagged_for_review": false
   },
   {
-   "id": "blockclub-20261211-oh-mary-announces-its-star-for-the-chica",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "‘Oh, Mary!’ Announces Its Star For The Chicago-Bound Tour",
-   "summary": "Actor-comedian Hannah Solow, who arrives in the Land of Lincoln next month, said she'll put her own spin on the \"misunderstood diva,\" Mary Todd Lincoln.",
-   "url": "https://blockclubchicago.org/2026/12/11/oh-mary-announces-its-star-for-the-chicago-bound-tour/",
-   "published_at": "2026-12-11T17:20:09.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "axios-20261211-video-gambling-burglaries",
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "title": "Burglars are targeting the new video gambling machines in Chicago bars",
-   "summary": "Video gambling went live in Chicago this fall, and thieves are already breaking into businesses to smash open the machines' cash boxes. West Loop restaurant Taco Lulú removed its four machines after being burglarized twice, and police reported at least five similar break-ins on the Southwest Side. The city only began issuing its own video gaming licenses in October.",
-   "url": "https://www.axios.com/local/chicago/2026/12/11/chicago-video-gambling-terminals-bar-restaurant-burglaries",
-   "published_at": "2026-12-11T12:28:53Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "axios-20261211-santa-baby-stolen-saddle",
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "title": "Santa Baby holiday pop-up bar runs at Stolen Saddle in Wrigleyville through Jan. 3",
-   "summary": "Wrigleyville's Western-themed Stolen Saddle has turned into the Santa Baby Bar, with about a dozen decorated photo spots. Holiday cocktails run $19 to $60, with nachos, a giant pretzel and festive sliders on the menu. The pop-up runs through Jan. 3.",
-   "url": "https://www.axios.com/local/chicago/2026/12/11/chicago-holiday-pop-up-bars-santa-baby-at-stolen-saddle-",
-   "published_at": "2026-12-11T12:28:52Z",
-   "flagged_for_review": false,
-   "event_date": "2027-01-03"
-  },
-  {
-   "id": "axios-20261211-herb-stone-chinatown",
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "title": "Herb Stone in Chinatown aims to make Chinese medicine more approachable",
-   "summary": "Herb Stone, a Traditional Chinese Medicine store and clinic at Wentworth and Cermak, opened in June with a goal of modernizing the experience. New patients can book a $50 consultation with English-speaking doctors, and herbal prescriptions are filled downstairs.",
-   "url": "https://www.axios.com/local/chicago/2026/12/10/herb-stone-opens-accessiblilty-to-chinese-medicine-in-chicago-",
-   "published_at": "2026-12-11T12:28:51Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "axios-20261211-home-run-inn-pan",
-   "category": "newsletter",
-   "source_id": "axios",
-   "source_name": "Axios Chicago",
-   "source_type": "email_newsletter",
-   "title": "Home Run Inn now sells a frozen pan pizza",
-   "summary": "Home Run Inn, known for tavern-style thin crust, has added a pan pizza, sold only in the freezer aisle for now. Axios' taste test found good crunchy edges but wanted more cheese. It is available at Chicago-area Jewel stores and Tony's Fresh Market locations.",
-   "url": "https://www.axios.com/local/chicago/2026/12/10/home-run-inn-frozen-pan-pizza-chicago-taste-test-jewel",
-   "published_at": "2026-12-11T12:28:50Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261211-head-tax-dropped",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Head tax dropped from the 2027 city budget, rideshare tax goes up instead",
-   "summary": "The per-employee head tax on larger companies has been dropped from the mayor's proposed 2027 budget after a majority of alderpeople opposed it, with a higher rideshare tax proposed in its place, Block Club reported. Budget negotiations with the City Council continue.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-12-11T13:00:27Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261211-state-payments-cyber",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Illinois temporarily unable to pay employees and vendors after a reported cyber threat",
-   "summary": "The state comptroller's office disclosed Wednesday night that a third party reported a security threat, leaving Illinois temporarily unable to process payments to state employees, retirees and vendors. The nature of the threat and how long the outage will last have not been shared, and the office says it is working with other agencies on a payment plan.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-12-11T13:00:26Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261211-nita-budget",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Regional transit authority adopts a $5 billion budget and names a chief safety officer",
-   "summary": "The Northern Illinois Transit Authority board, which oversees CTA, Metra and Pace, adopted a $5 billion transit budget and approved a new chief safety officer position, the Tribune reported.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-12-11T13:00:25Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "politico-20261211-google-quantum-training",
-   "category": "newsletter",
-   "source_id": "politico",
-   "source_name": "POLITICO Illinois Playbook",
-   "source_type": "email_newsletter",
-   "title": "Google.org commits $3 million to train Illinois workers in quantum computing and AI",
-   "summary": "Google.org and a coalition of education and workforce partners announced $3 million at McCormick Place for a statewide initiative to train workers in quantum computing, artificial intelligence and other advanced technologies.",
-   "url": "https://www.politico.com/newsletters/illinois-playbook",
-   "published_at": "2026-12-11T13:00:24Z",
-   "flagged_for_review": false
-  },
-  {
    "id": "conway-20261210-harrison-closure",
    "category": "elected_official",
    "source_id": "conway",
@@ -1244,103 +1099,6 @@
    "published_at": "2026-12-10T23:06:52Z",
    "flagged_for_review": false,
    "event_date": "2027-01-06"
-  },
-  {
-   "id": "conway-20261210-tree-recycling",
-   "category": "elected_official",
-   "source_id": "conway",
-   "source_name": "Conway's Corner (34th Ward Office Newsletter)",
-   "source_type": "email_newsletter",
-   "title": "Holiday tree recycling runs Jan. 9-23 at Grant Park and Sheridan Park",
-   "summary": "Streets and Sanitation and the Park District will take natural holiday trees Jan. 9-23, 2027, from 7 a.m. to 11 p.m., at 27 sites citywide. The nearest drop-offs are Grant Park (900 S. Columbus) and Sheridan Park (910 S. Aberdeen). Remove all lights, ornaments, stands and bags first.",
-   "url": "https://www.ward34.org/",
-   "published_at": "2026-12-10T23:06:49Z",
-   "flagged_for_review": false,
-   "event_date": "2027-01-23"
-  },
-  {
-   "id": "wca-20261211-elizabeth-sidewalk-closure",
-   "category": "business",
-   "source_id": "wca",
-   "source_name": "The WCA Weekly",
-   "source_type": "email_newsletter",
-   "title": "West sidewalk on Elizabeth Street closes between Kinzie and Hubbard starting Dec. 14",
-   "summary": "With vertical construction underway on a 33-story tower at 410 N. Elizabeth St., the west-side sidewalk on Elizabeth between Kinzie and Hubbard closes starting the week of Dec. 14. Pedestrians should use the east-side sidewalk.",
-   "url": "https://www.wcachicago.org/",
-   "published_at": "2026-12-11T12:31:58Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "wca-20261211-new-members-naughtone-infinity",
-   "category": "business",
-   "source_id": "wca",
-   "source_name": "The WCA Weekly",
-   "source_type": "email_newsletter",
-   "title": "NaughtOne and Infinity Transportation join the West Central Association",
-   "summary": "The WCA welcomed two new members: NaughtOne, a contract furniture brand with a Fulton Market showroom and hands-on design studio at 1144 W. Fulton Market, and Infinity Transportation, which provides charter bus, shuttle and motorcoach service for groups across the Chicago area.",
-   "url": "https://www.wcachicago.org/",
-   "published_at": "2026-12-11T12:31:56Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261211-cta-will-test-new-gates-to-stop-growing-",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "CTA Will Test New Gates To Stop Growing Number Of Fare Evaders",
-   "summary": "As fare evasion has spiked across the CTA in recent years, a pilot program will aim to test new fare gate systems at up to 10 stations in 2027.",
-   "url": "https://blockclubchicago.org/2026/12/11/cta-will-test-new-gates-to-stop-growing-number-of-fare-evaders/",
-   "published_at": "2026-12-11T13:51:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261211-warm-weather-slowed-the-start-of-chicago",
-   "category": "civic_org",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Warm Weather Slowed The Start Of Chicago’s Ice Skating Season, But Outdoor Rinks Open Friday",
-   "summary": "Although higher temperatures and rain caused temporary closures at some rinks this year, all of the city's rinks are now slated to be open. Here's where to skate outdoors this season.",
-   "url": "https://blockclubchicago.org/2026/12/11/warm-weather-slowed-the-start-of-chicagos-ice-skating-season-but-outdoor-rinks-open-friday/",
-   "published_at": "2026-12-11T13:44:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "blockclub-20261211-portillo-s-opening-flagship-location-on-",
-   "category": "business",
-   "source_id": "blockclub",
-   "source_name": "Block Club Chicago",
-   "source_type": "web_feed",
-   "title": "Portillo's Opening Flagship Location On Michigan Avenue Tuesday",
-   "summary": "The new location is the hot dog chain's first without a drive-thru and its fourth in the city, with more on the way.",
-   "url": "https://blockclubchicago.org/2026/12/11/portillos-opening-flagship-location-on-michigan-avenue-tuesday/",
-   "published_at": "2026-12-11T13:11:00.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261211-photographer-lloyd-degrane-brings-light-",
-   "category": "civic_org",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Photographer Lloyd DeGrane brings light to underground Chicago on Lower Wacker Drive",
-   "summary": "With the click of a shutter, a Chicago man shows a way of life most of us never see.",
-   "url": "https://www.cbsnews.com/chicago/news/eye-on-chicago-phogographer-lloyd-degrane-lower-wacker-drive/",
-   "published_at": "2026-12-11T04:25:51.000Z",
-   "flagged_for_review": false
-  },
-  {
-   "id": "cbs-20261211-chicago-photographer-shines-light-on-lif",
-   "category": "civic_org",
-   "source_id": "cbs",
-   "source_name": "CBS News Chicago",
-   "source_type": "web_feed",
-   "title": "Chicago photographer shines light on life of homeless on Lower Wacker Drive",
-   "summary": "With the click of a shutter, a Chicago man shows a way of life most of us never see. Photojournalist and documentarian Lloyd DeGrane tells stories through his camera.",
-   "url": "https://www.cbsnews.com/chicago/video/chicago-photographer-shines-light-on-life-of-homeless-on-lower-wacker-drive/",
-   "published_at": "2026-12-11T04:18:00.000Z",
-   "flagged_for_review": false
   }
  ]
 }
